@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pontebba Birth–Death Network Analysis</title>
+
+  <style>
+    :root {
+      --navy: #203748;
+      --blue: #2e74b5;
+      --light-blue: #eaf2f8;
+      --text: #263238;
+      --muted: #60717b;
+      --border: #d9e2e8;
+      --background: #f5f7f9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 70px 24px 60px;
+      color: white;
+      text-align: center;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+    }
+
+    header h1 {
+      max-width: 900px;
+      margin: 0 auto 14px;
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.15;
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 18px;
+      opacity: 0.94;
+    }
+
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 50px 24px 70px;
+    }
+
+    .intro {
+      max-width: 850px;
+      margin: 0 auto 42px;
+      text-align: center;
+    }
+
+    .intro h2 {
+      color: var(--navy);
+      font-size: 28px;
+    }
+
+    .graphs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      padding: 26px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(32, 55, 72, 0.08);
+    }
+
+    .card .number {
+      display: inline-block;
+      width: fit-content;
+      margin-bottom: 14px;
+      padding: 5px 10px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: bold;
+      background: var(--light-blue);
+      border-radius: 20px;
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      color: var(--navy);
+      font-size: 22px;
+    }
+
+    .card p {
+      margin: 0 0 20px;
+      color: var(--muted);
+    }
+
+    .stats {
+      margin-top: auto;
+      margin-bottom: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 17px;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+      background: var(--blue);
+      border-radius: 6px;
+    }
+
+    .button:hover {
+      background: var(--navy);
+    }
+
+    .method {
+      margin-top: 48px;
+      padding: 28px;
+      background: white;
+      border-left: 5px solid var(--blue);
+      border-radius: 8px;
+    }
+
+    .method h2 {
+      margin-top: 0;
+      color: var(--navy);
+    }
+
+    footer {
+      padding: 24px;
+      color: #dce6ec;
+      text-align: center;
+      background: var(--navy);
+    }
+
+    footer a {
+      color: white;
+    }
+
+    @media (max-width: 850px) {
+      .graphs {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Pontebba Birth–Death Network Analysis</h1>
+    <p>
+      Interactive visualisations of the relationships between recorded places
+      of birth and places of death in the Pontebba civil-status death records.
+    </p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Three complementary network views</h2>
+      <p>
+        Each graph represents places as nodes and recorded birth–death
+        relationships as directed edges. Node size reflects weighted degree,
+        while edge thickness represents the number of records sharing the same
+        birth–death pair.
+      </p>
+    </section>
+
+    <section class="graphs">
+      <article class="card">
+        <span class="number">GRAPH 1</span>
+        <h3>Full network</h3>
+        <p>
+          The broadest view of the dataset, retaining all documented
+          birth–death relations except self-loops.
+        </p>
+        <div class="stats">
+          224 nodes · 216 edges · minimum weight 1
+        </div>
+        <a class="button" href="graphs/full-network.html">
+          Open interactive graph
+        </a>
+      </article>
+
+      <article class="card">
+        <span class="number">GRAPH 2</span>
+        <h3>Recurrent relations</h3>
+        <p>
+          A presentation-oriented view showing only birth–death pairs
+          documented by at least two records.
+        </p>
+        <div class="stats">
+          53 nodes · 49 edges · minimum weight 2
+        </div>
+        <a class="button" href="graphs/recurrent-relations.html">
+          Open interactive graph
+        </a>
+      </article>
+
+      <article class="card">
+        <span class="number">GRAPH 3</span>
+        <h3>Deaths outside Italy</h3>
+        <p>
+          A transnational view focusing on records whose documented place of
+          death lies outside present-day Italy.
+        </p>
+        <div class="stats">
+          164 nodes · 165 edges · 11 foreign self-loops
+        </div>
+        <a class="button" href="graphs/deaths-outside-italy.html">
+          Open interactive graph
+        </a>
+      </article>
+    </section>
+
+    <section class="method">
+      <h2>Methodological note</h2>
+      <p>
+        Directed edges connect recorded places of birth to recorded places of
+        death. They represent documented biographical relations and should not
+        automatically be interpreted as direct journeys or complete migration
+        routes. Pontebba's prominence reflects both the historical community
+        under study and the archival structure of the source dataset.
+      </p>
+      <p>
+        Use the controls within each graph to search for places, filter nodes
+        by role, inspect tooltips, zoom, pan and explore connected relations.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      INWOOD · Pontebba Workers Network Analysis ·
+      <a href="https://github.com/vcolaprice1/inwood_pontebba_workers_na">
+        GitHub repository
+      </a>
+    </p>
+  </footer>
+</body>
+</html>
