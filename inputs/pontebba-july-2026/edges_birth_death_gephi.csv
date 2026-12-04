@@ -1,0 +1,233 @@
+﻿Id,Source,Target,Type,Weight,relation,source_label,target_label,year_min,year_max,death_state_most_common,death_region_most_common,self_loop
+E00001,N0001,N0013,Directed,38,birth_to_death,Pontebba,Udine,1874,1915,Italia,Friuli,no
+E00002,N0001,N0084,Directed,17,birth_to_death,Pontebba,Oțelu Roșu,1887,1906,Romania,Banato,no
+E00003,N0001,N0007,Directed,13,birth_to_death,Pontebba,Nădrag,1872,1905,Romania,Banato,no
+E00004,N0001,N0052,Directed,8,birth_to_death,Pontebba,Gemona del Friuli,1883,1915,Italia,Friuli,no
+E00005,N0001,N0034,Directed,7,birth_to_death,Pontebba,Petroșani,1879,1908,Romania,Transilvania,no
+E00006,N0001,N0029,Directed,7,birth_to_death,Pontebba,Tury Remety,1879,1902,Ucraina,Transcarpazia,no
+E00007,N0001,N0162,Directed,6,birth_to_death,Pontebba,Livezeni,1899,1914,Romania,Transilvania,no
+E00008,N0001,N0102,Directed,5,birth_to_death,Pontebba,Villach,1887,1912,Austria,Carinzia,no
+E00009,N0007,N0007,Directed,4,birth_to_death,Nădrag,Nădrag,1885,1887,Romania,Banato,yes
+E00010,N0001,N0108,Directed,4,birth_to_death,Pontebba,Deva,1892,1904,Romania,Transilvania,no
+E00011,N0001,N0119,Directed,4,birth_to_death,Pontebba,Graz,1892,1906,Austria,Stiria,no
+E00012,N0001,N0095,Directed,4,birth_to_death,Pontebba,San Daniele del Friuli,1887,1909,Italia,Friuli,no
+E00013,N0001,N0230,Directed,4,birth_to_death,Pontebba,Sibiu,1906,1912,Romania,Transilvania,no
+E00014,N0001,N0147,Directed,4,birth_to_death,Pontebba,Trieste,1897,1907,Italia,Venezia Giulia,no
+E00015,N0162,N0162,Directed,3,birth_to_death,Livezeni,Livezeni,1899,1902,Romania,Transilvania,yes
+E00016,N0001,N0053,Directed,3,birth_to_death,Pontebba,Iacobeni,1883,1898,Romania,Bucovina,no
+E00017,N0001,N0117,Directed,3,birth_to_death,Pontebba,Malaia,1890,1906,Romania,Oltenia,no
+E00018,N0001,N0076,Directed,3,birth_to_death,Pontebba,Nötsch im Gailtal,1886,1892,Austria,Carinzia,no
+E00019,N0001,N0080,Directed,3,birth_to_death,Pontebba,Ohaba Bistra,1887,1905,Romania,Banato,no
+E00020,N0001,N0030,Directed,3,birth_to_death,Pontebba,San Gallo,1878,1903,Svizzera,San Gallo,no
+E00021,N0001,N0024,Directed,3,birth_to_death,Pontebba,Sankt Michael im Lungau,1875,1885,Austria,Salisburghese,no
+E00022,N0001,N0015,Directed,3,birth_to_death,Pontebba,Schladming,1874,1896,Austria,Stiria,no
+E00023,N0001,N0045,Directed,3,birth_to_death,Pontebba,Skole,1882,1887,Ucraina,Galizia,no
+E00024,N0001,N0189,Directed,3,birth_to_death,Pontebba,Slatina de Mureș,1900,1901,Romania,Banato,no
+E00025,N0001,N0046,Directed,3,birth_to_death,Pontebba,Venezia,1882,1897,Italia,Veneto,no
+E00026,N0001,N0170,Directed,3,birth_to_death,Pontebba,Voineasa,1897,1914,Romania,Oltenia,no
+E00027,N0001,N0207,Directed,3,birth_to_death,Pontebba,Őraljaboldogfalva,1903,1910,Romania,Transilvania,no
+E00028,N0201,N0202,Directed,3,birth_to_death,Ragla,Ragla,1903,1904,Romania,Transilvania,no
+E00029,N0013,N0013,Directed,3,birth_to_death,Udine,Udine,1879,1907,Italia,Friuli,yes
+E00030,N0004,N0004,Directed,2,birth_to_death,Dogna,Dogna,1869,1872,Italia,Friuli,yes
+E00031,N0143,N0114,Directed,2,birth_to_death,Edling,Sankt Stefan im Gailtal,1895,1895,Austria,Carinzia,no
+E00032,N0084,N0084,Directed,2,birth_to_death,Oțelu Roșu,Oțelu Roșu,1886,1899,Romania,Banato,yes
+E00033,N0001,N0081,Directed,2,birth_to_death,Pontebba,Caransebeș,1886,1887,Romania,Banato,no
+E00034,N0001,N0026,Directed,2,birth_to_death,Pontebba,Ciucea,1872,1894,Romania,Transilvania,no
+E00035,N0001,N0004,Directed,2,birth_to_death,Pontebba,Dogna,1878,1878,Italia,Friuli,no
+E00036,N0001,N0141,Directed,2,birth_to_death,Pontebba,Friesach,1895,1907,Austria,Carinzia,no
+E00037,N0001,N0208,Directed,2,birth_to_death,Pontebba,Goidești,1900,1900,Romania,Muntenia,no
+E00038,N0001,N0104,Directed,2,birth_to_death,Pontebba,Judendorf,1891,1905,Austria,Carinzia,no
+E00039,N0001,N0071,Directed,2,birth_to_death,Pontebba,Klokwesi,1880,1894,Ucraina,Užhorod,no
+E00040,N0001,N0008,Directed,2,birth_to_death,Pontebba,Kötschach-Mauthen,1872,1874,Austria,Carinzia,no
+E00041,N0001,N0125,Directed,2,birth_to_death,Pontebba,Leopoli,1893,1893,Ucraina,Leopoli,no
+E00042,N0001,N0033,Directed,2,birth_to_death,Pontebba,Palmanova,1879,1903,Italia,Friuli,no
+E00043,N0001,N0146,Directed,2,birth_to_death,Pontebba,Petrila,1896,1908,Romania,Transilvania,no
+E00044,N0001,N0057,Directed,2,birth_to_death,Pontebba,Piemia,1883,1884,Austria,Stiria,no
+E00045,N0001,N0220,Directed,2,birth_to_death,Pontebba,Pirano,1905,1905,Slovenia,Litorale-Carso,no
+E00046,N0001,N0157,Directed,2,birth_to_death,Pontebba,Sarajevo,1890,1902,Bosnia Erzegovina,Sarajevo,no
+E00047,N0001,N0107,Directed,2,birth_to_death,Pontebba,Silberegg,1891,1897,Italia,Carinzia,no
+E00048,N0001,N0171,Directed,2,birth_to_death,Pontebba,Săvădisla,1901,1901,Romania,Transilvania,no
+E00049,N0001,N0183,Directed,2,birth_to_death,Pontebba,Tazlău,1900,1908,Romania,Moldavia,no
+E00050,N0001,N0041,Directed,2,birth_to_death,Pontebba,Tolmezzo,1880,1901,Italia,Friuli,no
+E00051,N0001,N0016,Directed,2,birth_to_death,Pontebba,Voitsberg,1874,1901,Austria,Stiria,no
+E00052,N0001,N0037,Directed,2,birth_to_death,Pontebba,Wassen,1880,1880,Svizzera,Uri,no
+E00053,N0133,N0134,Directed,2,birth_to_death,Pordenone,Pordenone,1893,1901,Italia,Friuli,no
+E00054,N0140,N0102,Directed,2,birth_to_death,Völkendorf,Villach,1895,1903,Austria,Carinzia,no
+E00055,N0060,N0239,Directed,1,birth_to_death,Austria,Elizabeth,1907,1907,Stati Uniti d'America,New Jersey,no
+E00056,N0060,N0061,Directed,1,birth_to_death,Austria,Raccolana,1883,1883,Italia,Friuli,no
+E00057,N0203,N0023,Directed,1,birth_to_death,Bagnocavallo,Brescia,1905,1905,Italia,Lombardia,no
+E00058,N0185,N0186,Directed,1,birth_to_death,Bergamo,Sforzatica,1904,1904,Italia,Lombardia,no
+E00059,N0204,N0206,Directed,1,birth_to_death,Birkstadt,Passavia,1904,1904,Germania,Baviera,no
+E00060,N0149,N0149,Directed,1,birth_to_death,Boldogfalva,Boldogfalva,1898,1898,Romania,Transilvania,yes
+E00061,N0228,N0228,Directed,1,birth_to_death,Bologna,Bologna,1908,1908,Italia,Emilia Romagna,yes
+E00062,N0248,N0013,Directed,1,birth_to_death,Ceva,Udine,1914,1914,Italia,Friuli,no
+E00063,N0068,N0069,Directed,1,birth_to_death,Codroipo,Schiltach,1885,1885,Germania,Baden-Württemberg,no
+E00064,N0210,N0211,Directed,1,birth_to_death,Como,San Bonifacio,1905,1905,Italia,Veneto,no
+E00065,N0135,N0136,Directed,1,birth_to_death,Dilove,Dilove,1892,1892,Ucraina,Transcarpazia,no
+E00066,N0187,N0013,Directed,1,birth_to_death,Fano,Udine,1904,1904,Italia,Friuli,no
+E00067,N0052,N0013,Directed,1,birth_to_death,Gemona del Friuli,Udine,1894,1894,Italia,Friuli,no
+E00068,N0091,N0092,Directed,1,birth_to_death,Interneppo,Campagnola,1887,1887,Italia,Friuli,no
+E00069,N0142,N0104,Directed,1,birth_to_death,Judendorf,Judendorf,1895,1895,Austria,Carinzia,no
+E00070,N0215,N0013,Directed,1,birth_to_death,Latisana,Udine,1906,1906,Italia,Friuli,no
+E00071,N0218,N0004,Directed,1,birth_to_death,Madonna degli Angeli,Dogna,1906,1906,Italia,Friuli,no
+E00072,N0192,N0192,Directed,1,birth_to_death,Marga,Marga,1901,1901,Romania,Banato,yes
+E00073,N0075,N0213,Directed,1,birth_to_death,Moggio,Gorizia,1905,1905,Italia,Friuli,no
+E00074,N0075,N0074,Directed,1,birth_to_death,Moggio,Târnova,1885,1885,Romania,Banato,no
+E00075,N0031,N0032,Directed,1,birth_to_death,Neudorf Alsazia,Basilea,1879,1879,Svizzera,Basilea,no
+E00076,N0076,N0076,Directed,1,birth_to_death,Nötsch im Gailtal,Nötsch im Gailtal,1893,1893,Austria,Carinzia,yes
+E00077,N0212,N0013,Directed,1,birth_to_death,Orsago,Udine,1905,1905,Italia,Friuli,no
+E00078,N0206,N0206,Directed,1,birth_to_death,Passavia,Passavia,1907,1907,Germania,Baviera,yes
+E00079,N0246,N0235,Directed,1,birth_to_death,Percoto,Ala,1912,1912,Italia,Trentino,no
+E00080,N0034,N0207,Directed,1,birth_to_death,Petroșani,Őraljaboldogfalva,1904,1904,Romania,Transilvania,no
+E00081,N0047,N0149,Directed,1,birth_to_death,Pietratagliata,Boldogfalva,1902,1902,Romania,Transilvania,no
+E00082,N0047,N0209,Directed,1,birth_to_death,Pietratagliata,Câmpina,1904,1904,Romania,Muntenia,no
+E00083,N0047,N0052,Directed,1,birth_to_death,Pietratagliata,Gemona del Friuli,1915,1915,Italia,Friuli,no
+E00084,N0047,N0144,Directed,1,birth_to_death,Pietratagliata,Laglesie-San Leopoldo,1890,1890,Italia,Friuli,no
+E00085,N0047,N0110,Directed,1,birth_to_death,Pietratagliata,Reana del Rojale,1893,1893,Italia,Friuli,no
+E00086,N0047,N0095,Directed,1,birth_to_death,Pietratagliata,San Daniele del Friuli,1902,1902,Italia,Friuli,no
+E00087,N0047,N0064,Directed,1,birth_to_death,Pietratagliata,Schewtschenkowe,1884,1884,Ucraina,Galizia,no
+E00088,N0047,N0048,Directed,1,birth_to_death,Pietratagliata,Łużek Górny,1882,1882,Ucraina,Galizia,no
+E00089,N0001,N0235,Directed,1,birth_to_death,Pontebba,Ala,1913,1913,Italia,Trentino,no
+E00090,N0001,N0224,Directed,1,birth_to_death,Pontebba,Badia Polesine,1907,1907,Italia,Rovigo,no
+E00091,N0001,N0121,Directed,1,birth_to_death,Pontebba,Belgrado,1893,1893,Serbia,Serbia centrale,no
+E00092,N0001,N0222,Directed,1,birth_to_death,Pontebba,Belovo,1906,1906,Bulgaria,Pazardžik,no
+E00093,N0001,N0111,Directed,1,birth_to_death,Pontebba,Berehomet,1892,1892,Ucraina,Bucovina,no
+E00094,N0001,N0180,Directed,1,birth_to_death,Pontebba,Bistricioara,1890,1890,Romania,Moldavia,no
+E00095,N0001,N0149,Directed,1,birth_to_death,Pontebba,Boldogfalva,1897,1897,Romania,Transilvania,no
+E00096,N0001,N0221,Directed,1,birth_to_death,Pontebba,Brașov,1905,1905,Romania,Transilvania,no
+E00097,N0001,N0023,Directed,1,birth_to_death,Pontebba,Brescia,1873,1873,Italia,Lombardia,no
+E00098,N0001,N0106,Directed,1,birth_to_death,Pontebba,Castel Maggiore,1892,1892,Italia,Emilia Romagna,no
+E00099,N0001,N0022,Directed,1,birth_to_death,Pontebba,Chiusaforte,1876,1876,Italia,Friuli,no
+E00100,N0001,N0191,Directed,1,birth_to_death,Pontebba,Clopotiva,1899,1899,Romania,Transilvania,no
+E00101,N0001,N0158,Directed,1,birth_to_death,Pontebba,Codroipo,1900,1900,Italia,Friuli,no
+E00102,N0001,N0093,Directed,1,birth_to_death,Pontebba,Cormons,1887,1887,Italia,Friuli,no
+E00103,N0001,N0044,Directed,1,birth_to_death,Pontebba,Cossila,1882,1882,Italia,Piemonte,no
+E00104,N0001,N0036,Directed,1,birth_to_death,Pontebba,Cucerdea,1880,1880,Romania,Transilvania,no
+E00105,N0001,N0136,Directed,1,birth_to_death,Pontebba,Dilove,1894,1894,Ucraina,Transcarpazia,no
+E00106,N0001,N0129,Directed,1,birth_to_death,Pontebba,Drăgășani,1892,1892,Romania,Oltenia,no
+E00107,N0001,N0156,Directed,1,birth_to_death,Pontebba,Düsseldorf,1897,1897,Germania,Renania Settentrionale-Vestfalia,no
+E00108,N0001,N0113,Directed,1,birth_to_death,Pontebba,Egg Harbor,1892,1892,Stati Uniti d'America,Wisconsin,no
+E00109,N0001,N0217,Directed,1,birth_to_death,Pontebba,Embach,1905,1905,Austria,Salisburghese,no
+E00110,N0001,N0038,Directed,1,birth_to_death,Pontebba,Faido,1880,1880,Svizzera,Ticino,no
+E00111,N0001,N0231,Directed,1,birth_to_death,Pontebba,Fiume,1905,1905,Croazia,Litoraneo-montana,no
+E00112,N0001,N0094,Directed,1,birth_to_death,Pontebba,Fojnica,1887,1887,Bosnia Erzegovina,Bosnia centrale,no
+E00113,N0001,N0009,Directed,1,birth_to_death,Pontebba,Fresach,1873,1873,Austria,Carinzia,no
+E00114,N0001,N0161,Directed,1,birth_to_death,Pontebba,Frohnleiten,1899,1899,Austria,Stiria,no
+E00115,N0001,N0098,Directed,1,birth_to_death,Pontebba,Fusine,1887,1887,Italia,Valcanale,no
+E00116,N0001,N0005,Directed,1,birth_to_death,Pontebba,Galați,1869,1869,Romania,Moldavia,no
+E00117,N0001,N0059,Directed,1,birth_to_death,Pontebba,Gelnica,1884,1884,Slovacchia,Košice,no
+E00118,N0001,N0089,Directed,1,birth_to_death,Pontebba,Gföhl,1887,1887,Austria,Bassa Austria,no
+E00119,N0001,N0164,Directed,1,birth_to_death,Pontebba,Ghelința,1896,1896,Romania,Transilvania,no
+E00120,N0001,N0018,Directed,1,birth_to_death,Pontebba,Gnesau,1874,1874,Austria,Carinzia,no
+E00121,N0001,N0101,Directed,1,birth_to_death,Pontebba,Gravedona,1887,1887,Italia,Lombardia,no
+E00122,N0001,N0139,Directed,1,birth_to_death,Pontebba,Gura Putnei,1895,1895,Romania,Bucovina,no
+E00123,N0001,N0021,Directed,1,birth_to_death,Pontebba,Hamr,1874,1874,Repubblica Ceca,Boemia meridionale,no
+E00124,N0001,N0006,Directed,1,birth_to_death,Pontebba,Hațeg,1872,1872,Romania,Transilvania,no
+E00125,N0001,N0039,Directed,1,birth_to_death,Pontebba,Heidelberg,1880,1880,Germania,Baden-Württemberg,no
+E00126,N0001,N0179,Directed,1,birth_to_death,Pontebba,Herdat Iuravize,1901,1901,Ungheria,,no
+E00127,N0001,N0232,Directed,1,birth_to_death,Pontebba,Himmelberg,1907,1907,Austria,Carinzia,no
+E00128,N0001,N0103,Directed,1,birth_to_death,Pontebba,Ihtiman,1888,1888,Bulgaria,Sofia,no
+E00129,N0001,N0152,Directed,1,birth_to_death,Pontebba,Imeni,1893,1893,Romania,Transilvania,no
+E00130,N0001,N0154,Directed,1,birth_to_death,Pontebba,Kisvásárhely,1897,1897,Ungheria,Transdanubio occidentale,no
+E00131,N0001,N0122,Directed,1,birth_to_death,Pontebba,Klagenfurt,1893,1893,Austria,Carinzia,no
+E00132,N0001,N0099,Directed,1,birth_to_death,Pontebba,Küplü,1887,1887,Turchia,Meriç,no
+E00133,N0001,N0072,Directed,1,birth_to_death,Pontebba,Labientschach,1885,1885,Austria,Carinzia,no
+E00134,N0001,N0148,Directed,1,birth_to_death,Pontebba,Laideregg,1883,1883,Italia,Salisburghese,no
+E00135,N0001,N0109,Directed,1,birth_to_death,Pontebba,Lingolsheim,1892,1892,Francia,Basso Reno,no
+E00136,N0001,N0112,Directed,1,birth_to_death,Pontebba,Lugoj,1883,1883,Romania,Banato,no
+E00137,N0001,N0035,Directed,1,birth_to_death,Pontebba,Magdalensberg,1879,1879,Austria,Carinzia,no
+E00138,N0001,N0105,Directed,1,birth_to_death,Pontebba,Malborghetto,1891,1891,Italia,Friuli,no
+E00139,N0001,N0178,Directed,1,birth_to_death,Pontebba,Margò,1900,1900,Ungheria,,no
+E00140,N0001,N0150,Directed,1,birth_to_death,Pontebba,Mauterndorf,1897,1897,Austria,Salisburghese,no
+E00141,N0001,N0100,Directed,1,birth_to_death,Pontebba,Medzilaborce,1887,1887,Slovacchia,Medzilaborce,no
+E00142,N0001,N0040,Directed,1,birth_to_death,Pontebba,Mehadia,1877,1877,Romania,Banato,no
+E00143,N0001,N0063,Directed,1,birth_to_death,Pontebba,Meidling,1884,1884,Austria,Vienna,no
+E00144,N0001,N0197,Directed,1,birth_to_death,Pontebba,Mestre,1905,1905,Italia,Veneto,no
+E00145,N0001,N0151,Directed,1,birth_to_death,Pontebba,Mitterdorf im Mürztal,1897,1897,Austria,Stiria,no
+E00146,N0001,N0168,Directed,1,birth_to_death,Pontebba,Moggio Udinese,1902,1902,Italia,Friuli,no
+E00147,N0001,N0145,Directed,1,birth_to_death,Pontebba,Mukačevo,1895,1895,Ucraina,Transcarpazia,no
+E00148,N0001,N0233,Directed,1,birth_to_death,Pontebba,Murau,1910,1910,Austria,Stiria,no
+E00149,N0001,N0225,Directed,1,birth_to_death,Pontebba,Mălini,1907,1907,Romania,Moldavia,no
+E00150,N0001,N0190,Directed,1,birth_to_death,Pontebba,Nauderhegg,1901,1901,Ungheria,,no
+E00151,N0001,N0245,Directed,1,birth_to_death,Pontebba,Neulassig,1913,1913,Austria,Stiria,no
+E00152,N0001,N0166,Directed,1,birth_to_death,Pontebba,Osovi,1900,1900,Bosnia Erzegovina,Zenica-Doboj,no
+E00153,N0001,N0090,Directed,1,birth_to_death,Pontebba,Ospedaletto,1887,1887,Italia,Friuli,no
+E00154,N0001,N0070,Directed,1,birth_to_death,Pontebba,Osterwitz,1885,1885,Austria,Stiria,no
+E00155,N0001,N0251,Directed,1,birth_to_death,Pontebba,Padova,1915,1915,Italia,Veneto,no
+E00156,N0001,N0219,Directed,1,birth_to_death,Pontebba,Parigi,1904,1904,Francia,Parigi,no
+E00157,N0001,N0019,Directed,1,birth_to_death,Pontebba,Pfaffenberg,1875,1875,Austria,Carinzia,no
+E00158,N0001,N0116,Directed,1,birth_to_death,Pontebba,Poitschach,1884,1884,Austria,Carinzia,no
+E00159,N0001,N0001,Directed,1,birth_to_death,Pontebba,Pontebba,1880,1880,Italia,Friuli,yes
+E00160,N0001,N0194,Directed,1,birth_to_death,Pontebba,Pângărați,1904,1904,Romania,Moldavia,no
+E00161,N0001,N0250,Directed,1,birth_to_death,Pontebba,Păltineni,1914,1914,Romania,Muntenia,no
+E00162,N0001,N0061,Directed,1,birth_to_death,Pontebba,Raccolana,1897,1897,Italia,Friuli,no
+E00163,N0001,N0042,Directed,1,birth_to_death,Pontebba,Rennweg,1880,1880,Austria,Vienna,no
+E00164,N0001,N0028,Directed,1,birth_to_death,Pontebba,Resia,1875,1875,Italia,Friuli,no
+E00165,N0001,N0073,Directed,1,birth_to_death,Pontebba,Reșița,1895,1895,Romania,Banato,no
+E00166,N0001,N0017,Directed,1,birth_to_death,Pontebba,Sachsenburg,1873,1873,Austria,Carinzia,no
+E00167,N0001,N0176,Directed,1,birth_to_death,Pontebba,San Giorgio di Nogaro,1893,1893,Italia,Friuli,no
+E00168,N0001,N0078,Directed,1,birth_to_death,Pontebba,San Vito al Tagliamento,1887,1887,Italia,Friuli,no
+E00169,N0001,N0252,Directed,1,birth_to_death,Pontebba,Sankt Georgen im Gailtal,1911,1911,Austria,Carinzia,no
+E00170,N0001,N0198,Directed,1,birth_to_death,Pontebba,Sankt Jakob im Rosental,1902,1902,Austria,Carinzia,no
+E00171,N0001,N0062,Directed,1,birth_to_death,Pontebba,Sankt Lorenzen im Mürztal,1884,1884,Austria,Stiria,no
+E00172,N0001,N0114,Directed,1,birth_to_death,Pontebba,Sankt Stefan im Gailtal,1891,1891,Austria,Carinzia,no
+E00173,N0001,N0128,Directed,1,birth_to_death,Pontebba,Santa Caterina,1893,1893,Italia,Friuli,no
+E00174,N0001,N0132,Directed,1,birth_to_death,Pontebba,Sebeș,1901,1901,Romania,Transilvania,no
+E00175,N0001,N0054,Directed,1,birth_to_death,Pontebba,Seckau,1883,1883,Austria,Stiria,no
+E00176,N0001,N0002,Directed,1,birth_to_death,Pontebba,Sedm Dvorů,1871,1871,Repubblica Ceca,Moravia,no
+E00177,N0001,N0077,Directed,1,birth_to_death,Pontebba,Skotarske,1886,1886,Ucraina,Transcarpazia,no
+E00178,N0001,N0003,Directed,1,birth_to_death,Pontebba,St. Walburgen,1869,1869,Austria,Carinzia,no
+E00179,N0001,N0067,Directed,1,birth_to_death,Pontebba,Steinbruch,1886,1886,Austria,,no
+E00180,N0001,N0097,Directed,1,birth_to_death,Pontebba,Székul,1887,1887,Romania,Banato,no
+E00181,N0001,N0193,Directed,1,birth_to_death,Pontebba,Sátoraljaújhely,1902,1902,Ungheria,,no
+E00182,N0001,N0223,Directed,1,birth_to_death,Pontebba,Tablat,1906,1906,Svizzera,San Gallo,no
+E00183,N0001,N0155,Directed,1,birth_to_death,Pontebba,Tamsweg,1897,1897,Austria,Salisburghese,no
+E00184,N0001,N0174,Directed,1,birth_to_death,Pontebba,Tarcău,1901,1901,Romania,Moldavia,no
+E00185,N0001,N0163,Directed,1,birth_to_death,Pontebba,Tarvisio,1899,1899,Italia,Friuli,no
+E00186,N0001,N0244,Directed,1,birth_to_death,Pontebba,Tarvisio,1912,1912,Italia,Friuli,no
+E00187,N0001,N0177,Directed,1,birth_to_death,Pontebba,Tavisio,1901,1901,Italia,Friuli,no
+E00188,N0001,N0184,Directed,1,birth_to_death,Pontebba,Thomatal,1901,1901,Austria,Salisburghese,no
+E00189,N0001,N0043,Directed,1,birth_to_death,Pontebba,Torino,1880,1880,Italia,Piemonte,no
+E00190,N0001,N0086,Directed,1,birth_to_death,Pontebba,Trapani,1888,1888,Italia,Sicilia,no
+E00191,N0001,N0079,Directed,1,birth_to_death,Pontebba,Treffen am Ossiacher See,1883,1883,Austria,Carinzia,no
+E00192,N0001,N0056,Directed,1,birth_to_death,Pontebba,Tröpolach,1883,1883,Austria,Carinzia,no
+E00193,N0001,N0025,Directed,1,birth_to_death,Pontebba,Unterthölau,1876,1876,Germania,Alta Franconia,no
+E00194,N0001,N0049,Directed,1,birth_to_death,Pontebba,Untervellach,1882,1882,Austria,Carinzia,no
+E00195,N0001,N0173,Directed,1,birth_to_death,Pontebba,Valea Arinilor,1900,1900,Romania,Moldavia,no
+E00196,N0001,N0181,Directed,1,birth_to_death,Pontebba,Valgreghentino,1903,1903,Italia,Lombardia,no
+E00197,N0001,N0066,Directed,1,birth_to_death,Pontebba,Velykyi Bereznyi,1885,1885,Ucraina,Rutenia subcarpatica,no
+E00198,N0001,N0096,Directed,1,birth_to_death,Pontebba,Velykyi Bychkiv,1887,1887,Ucraina,Transcarpazia,no
+E00199,N0001,N0138,Directed,1,birth_to_death,Pontebba,Venzone,1896,1896,Italia,Friuli,no
+E00200,N0001,N0014,Directed,1,birth_to_death,Pontebba,Vienna,1873,1873,Austria,,no
+E00201,N0001,N0050,Directed,1,birth_to_death,Pontebba,Vieste,1881,1881,Italia,Puglia,no
+E00202,N0001,N0200,Directed,1,birth_to_death,Pontebba,Villach,1902,1902,Austria,Carinzia,no
+E00203,N0001,N0055,Directed,1,birth_to_death,Pontebba,Viterbo,1884,1884,Italia,Lazio,no
+E00204,N0001,N0118,Directed,1,birth_to_death,Pontebba,Vyzhnytsia,1892,1892,Ucraina,Bucovina,no
+E00205,N0001,N0082,Directed,1,birth_to_death,Pontebba,Vyžnycja,1886,1886,Ucraina,Bucovina,no
+E00206,N0001,N0115,Directed,1,birth_to_death,Pontebba,Vânători-Neamț,1893,1893,Romania,Moldavia,no
+E00207,N0001,N0012,Directed,1,birth_to_death,Pontebba,Văliug,1874,1874,Romania,Banato,no
+E00208,N0001,N0020,Directed,1,birth_to_death,Pontebba,Wald,1875,1875,Svizzera,Zurigo,no
+E00209,N0001,N0175,Directed,1,birth_to_death,Pontebba,Wilmore,1902,1902,Stati Uniti d'America,Pensilvania,no
+E00210,N0001,N0227,Directed,1,birth_to_death,Pontebba,Wolfsberg,1902,1902,Austria,Carinzia,no
+E00211,N0001,N0087,Directed,1,birth_to_death,Pontebba,Zagabria,1887,1887,Croazia,Zagabria,no
+E00212,N0001,N0126,Directed,1,birth_to_death,Pontebba,Zagon,1893,1893,Romania,Transilvania,no
+E00213,N0001,N0083,Directed,1,birth_to_death,Pontebba,Örményes,1886,1886,Romania,Banato,no
+E00214,N0051,N0013,Directed,1,birth_to_death,Preganziol,Udine,1883,1883,Italia,Friuli,no
+E00215,N0061,N0013,Directed,1,birth_to_death,Raccolana,Udine,1915,1915,Italia,Friuli,no
+E00216,N0073,N0074,Directed,1,birth_to_death,Reșița,Târnova,1884,1884,Romania,Banato,no
+E00217,N0247,N0013,Directed,1,birth_to_death,San Daniele del Friuli,Udine,1913,1913,Italia,Friuli,no
+E00218,N0030,N0030,Directed,1,birth_to_death,San Gallo,San Gallo,1899,1899,Svizzera,San Gallo,yes
+E00219,N0236,N0237,Directed,1,birth_to_death,Sarajevo,Hadžići,1902,1902,Bosnia Erzegovina,Sarajevo,no
+E00220,N0159,N0160,Directed,1,birth_to_death,Studena,Conegliano,1900,1900,Italia,Veneto,no
+E00221,N0159,N0229,Directed,1,birth_to_death,Studena,Wełdzirz,1895,1895,Polonia,Galizia,no
+E00222,N0010,N0011,Directed,1,birth_to_death,Tarcento,Vorderberg,1874,1874,Austria,Stiria,no
+E00223,N0010,N0027,Directed,1,birth_to_death,Tarcento,Vorderberg (Sankt Stefan im Gailtal),1877,1877,Austria,Carinzia,no
+E00224,N0226,N0163,Directed,1,birth_to_death,Tarvisio,Tarvisio,1905,1905,Italia,Friuli,no
+E00225,N0167,N0168,Directed,1,birth_to_death,Timau,Moggio Udinese,1900,1900,Italia,Friuli,no
+E00226,N0240,N0242,Directed,1,birth_to_death,Tramoitschig,Innerteuchen,1911,1911,Austria,Carinzia,no
+E00227,N0130,N0132,Directed,1,birth_to_death,Trauzendorf,Sebeș,1893,1893,Romania,Transilvania,no
+E00228,N0147,N0147,Directed,1,birth_to_death,Trieste,Trieste,1904,1904,Italia,Friuli,yes
+E00229,N0029,N0029,Directed,1,birth_to_death,Tury Remety,Tury Remety,1900,1900,Ucraina,Zakarpattia Oblast,yes
+E00230,N0234,N0235,Directed,1,birth_to_death,Vienna,Ala,1909,1909,Italia,Trentino,no
+E00231,N0102,N0102,Directed,1,birth_to_death,Villach,Villach,1901,1901,Austria,Carinzia,yes
+E00232,N0083,N0083,Directed,1,birth_to_death,Örményes,Örményes,1887,1887,Romania,Banato,yes

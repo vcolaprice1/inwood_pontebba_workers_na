@@ -1,0 +1,254 @@
+﻿Id,Label,georef_full,raw_place,latitude,longitude,state_current,region,subregion,roles,birth_count,residence_count,death_count,total_records,first_year,last_year
+N0001,Pontebba,"Pontebba, Udine, Friuli-Venezia Giulia, 33016, Italia",Pontebba,46.50732,13.30607,Italia,Friuli,Valcanale,birth;residence;death,322,56,1,379,1869,1915
+N0002,Sedm Dvorů,"Sedm Dvorů, 793 05 Moravský Beroun, Czechia",Sedm Dvorů,49.776623,17.4382549,Repubblica Ceca,Moravia,Olomouc,death,0,0,1,1,1871,1871
+N0003,St. Walburgen,"St. Walburgen, 9372 Eberstein, Austria",St. Walburgen,46.770649,14.561693,Austria,Carinzia,St. Veit an der Glan,death,0,0,1,1,1869,1869
+N0004,Dogna,"Dogna, Udine, Friuli-Venezia Giulia, 33010, Italia",Dogna,46.44792,13.31483,Italia,Friuli,Canale del Ferro,birth;residence;death,2,2,5,9,1869,1906
+N0005,Galați,"Galați, Romania",Galați,45.4353208,28.0079945,Romania,Moldavia,Galați,death,0,0,1,1,1869,1869
+N0006,Hațeg,"Hațeg, Romania",Hațeg,45.6080983,22.9485072,Romania,Transilvania,Hunedoara,death,0,0,1,1,1872,1872
+N0007,Nădrag,"Nădrag, Romania",Nădrag,45.6527576,22.1812494,Romania,Banato,Timiș,birth;residence;death,4,14,17,35,1872,1905
+N0008,Kötschach-Mauthen,"9640 Kötschach-Mauthen, Austria",Kötschach-Mauthen,46.6711385,12.9994368,Austria,Carinzia,Hermagor,death,0,0,2,2,1872,1874
+N0009,Fresach,"Fresach, Austria",Fresach,46.7129432,13.6895821,Austria,Carinzia,Villach-Land,death,0,0,1,1,1873,1873
+N0010,Tarcento,"Tarcento, Udine, Friuli-Venezia Giulia, 33017, Italia",Tarcento,46.21381,13.22222,,,,birth,2,0,0,2,1874,1877
+N0011,Vorderberg,"8794 Vordernberg, Austria",Vorderberg,47.48904779999999,14.9929158,Austria,Stiria,Leoben,death,0,0,1,1,1874,1874
+N0012,Văliug,"327415 Văliug, Romania",Văliug,45.2255518,22.0291188,Romania,Banato,Caraș-Severin,death,0,0,1,1,1874,1874
+N0013,Udine,"33100 Udine, Province of Udine, Italy",Udine,46.0652851,13.2373414,Italia,Friuli,,birth;residence;death,3,2,49,54,1874,1915
+N0014,Vienna,"Neulerchenfeld, Wien, Austria",Vienna,48.20707030000001,16.3327939,Austria,,Neulerchenfeld,death,0,0,1,1,1873,1873
+N0015,Schladming,"Schladming, Austria",Schladming,47.3939887,13.6861309,Austria,Stiria,Liezen,death,0,0,3,3,1874,1896
+N0016,Voitsberg,"8570 Voitsberg, Austria",Voitsberg,47.043268,15.153633,Austria,Stiria,Voitsberg,death,0,0,2,2,1874,1901
+N0017,Sachsenburg,"9751 Sachsenburg, Austria",Sachsenburg,46.8293641,13.353288,Austria,Carinzia,Spittal an der Drau,death,0,0,1,1,1873,1873
+N0018,Gnesau,"9563 Gnesau, Austria",Gnesau,46.7756707,13.9622388,Austria,Carinzia,Feldkirchen,death,0,0,1,1,1874,1874
+N0019,Pfaffenberg,"9821 Pfaffenberg, Austria",Pfaffenberg,46.9288697,13.2321771,Austria,Carinzia,Spittal an der Drau,death,0,0,1,1,1875,1875
+N0020,Wald,"Wald, Switzerland",Wald,47.27713749999999,8.9155608,Svizzera,Zurigo,Hinwil,death,0,0,1,1,1875,1875
+N0021,Hamr,"Hamr, Czechia",Hamr,48.9494057,14.913429,Repubblica Ceca,Boemia meridionale,Jindřichův Hradec,death,0,0,1,1,1874,1874
+N0022,Chiusaforte,"33010 Chiusaforte, Province of Udine, Italy",Chiusaforte,46.4089224,13.3113946,Italia,Friuli,Canale del Ferro,death,0,0,1,1,1876,1876
+N0023,Brescia,"Brescia, Province of Brescia, Italy",Brescia,45.5415526,10.2118019,Italia,Lombardia,,death,0,0,2,2,1873,1905
+N0024,Sankt Michael im Lungau,"5582 Sankt Michael im Lungau, Austria",Sankt Michael im Lungau,47.0960691,13.6369194,Austria,Salisburghese,Tamsweg,death,0,0,3,3,1875,1885
+N0025,Unterthölau,"Miedelmühle, Oberredwitz, Oberthölau, Marktredwitz, Landkreis Wunsiedel im Fichtelgebirge, Baviera, 95615, Germania",Unterthölau,50.02969,12.07612,Germania,Alta Franconia,Marktredwitz,death,0,0,1,1,1876,1876
+N0026,Ciucea,"407225 Ciucea, Romania",Ciucea,46.9543006,22.8130342,Romania,Transilvania,Cluj,death,0,0,2,2,1872,1894
+N0027,Vorderberg (Sankt Stefan im Gailtal),"Vorderberg, Gailtal, 9614, Austria",Vorderberg (Sankt Stefan im Gailtal),46.5753461,13.4954432,Austria,Carinzia,Hermagor,death,0,0,1,1,1877,1877
+N0028,Resia,"Resia / Rezija, Udine, Friuli-Venezia Giulia, 33010, Italia",Resia,46.3739,13.3034,Italia,Friuli,Canale del Ferro,death,0,0,1,1,1875,1875
+N0029,Tury Remety,"Tur'i Remety, Zakarpattia Oblast, Ukraine, 89221",Tury Remety,48.7131377,22.5959178,Ucraina,Zakarpattia Oblast,Uzhhorod Raion,birth;residence;death,1,4,8,13,1879,1902
+N0030,San Gallo,"St Gallen, Switzerland",San Gallo,47.4244818,9.3767173,Svizzera,San Gallo,San Gallo,birth;residence;death,1,2,4,7,1878,1903
+N0031,Neudorf Alsazia,"Neudorf, Strasbourg, France",Neudorf Alsazia,48.5148,7.7618,,,,birth,1,0,0,1,1879,1879
+N0032,Basilea,"Basel, Switzerland",Basilea,47.5595986,7.5885761,Svizzera,Basilea,Basilea,death,0,0,1,1,1879,1879
+N0033,Palmanova,"33057 Palmanova, Province of Udine, Italy",Palmanova,45.9067948,13.3100707,Italia,Friuli,,death,0,0,2,2,1879,1903
+N0034,Petroșani,"Petroșani, Romania",Petroșani,45.4088946,23.3754021,Romania,Transilvania,Hunedoara,birth;residence;death,1,1,7,9,1879,1908
+N0035,Magdalensberg,"9064 Magdalensberg, Austria",Magdalensberg,46.7242823,14.428711,Austria,Carinzia,Klagenfurt-Land,death,0,0,1,1,1879,1879
+N0036,Cucerdea,"Cucerdea, Romania",Cucerdea,46.4006357,24.2650039,Romania,Transilvania,Mureș,death,0,0,1,1,1880,1880
+N0037,Wassen,"Wassen, Switzerland",Wassen,46.7069939,8.599938400000001,Svizzera,Uri,,death,0,0,2,2,1880,1880
+N0038,Faido,"Faido, Switzerland",Faido,46.47821769999999,8.8009636,Svizzera,Ticino,Leventina,death,0,0,1,1,1880,1880
+N0039,Heidelberg,"69 Heidelberg, Germany",Heidelberg,49.3987524,8.6724335,Germania,Baden-Württemberg,,death,0,0,1,1,1880,1880
+N0040,Mehadia,"327270 Mehadia, Romania",Mehadia,44.9038774,22.3640996,Romania,Banato,Caraș-Severin,death,0,0,1,1,1877,1877
+N0041,Tolmezzo,"33028 Tolmezzo, Province of Udine, Italy",Tolmezzo,46.4059105,13.0147625,Italia,Friuli,Carnia,death,0,0,2,2,1880,1901
+N0042,Rennweg,"Rennweg, Wien, Austria",Rennweg,48.1930888,16.3919994,Austria,Vienna,,death,0,0,1,1,1880,1880
+N0043,Torino,"Turin, Metropolitan City of Turin, Italy",Torino,45.0703155,7.6868552,Italia,Piemonte,,death,0,0,1,1,1880,1880
+N0044,Cossila,"Cossila, 13900 Biella, Province of Biella, Italy",Cossila,45.5775717,8.041680699999999,Italia,Piemonte,Biella,death,0,0,1,1,1882,1882
+N0045,Skole,"Skole, Skole Urban Hromada, Stryi Raion, Oblast' di Leopoli, 82600, Ucraina",Skole,49.0381,23.51383,Ucraina,Galizia,Stryj,death,0,0,3,3,1882,1887
+N0046,Venezia,"Venice, Metropolitan City of Venice, Italy",Venezia,45.440379,12.3159547,Italia,Veneto,,death,0,0,3,3,1882,1897
+N0047,Pietratagliata,"Pietratagliata, Pontebba, Udine, Friuli-Venezia Giulia, 33016, Italia",Pietratagliata,46.47943,13.29912,,,,birth;residence,8,2,0,10,1882,1915
+N0048,Łużek Górny,"Verkhnii Luzhok, Strilky Rural Hromada, Sambir Raion, Oblast' di Leopoli, 82074, Ucraina",Łużek Górny,49.35997,23.01713,Ucraina,Galizia,Sambir Raion,death,0,0,1,1,1882,1882
+N0049,Untervellach,"Untervellach, 9620, Austria",Untervellach,46.6274959,13.4153459,Austria,Carinzia,Hermagor,death,0,0,1,1,1882,1882
+N0050,Vieste,"71019 Vieste, Province of Foggia, Italy",Vieste,41.8818815,16.1733917,Italia,Puglia,Foggiano,death,0,0,1,1,1881,1881
+N0051,Preganziol,"Preganziol, Treviso, Veneto, 31022, Italia",Preganziol,45.60276,12.23474,,,,birth,1,0,0,1,1883,1883
+N0052,Gemona del Friuli,"33013 Gemona del Friuli, Province of Udine, Italy",Gemona del Friuli,46.2743334,13.1258078,Italia,Friuli,,birth;death,1,0,9,10,1883,1915
+N0053,Iacobeni,"727315 Iacobeni, Romania",Iacobeni,47.41975739999999,25.3053617,Romania,Bucovina,Suceava,death,0,0,3,3,1883,1898
+N0054,Seckau,"8732 Seckau, Austria",Seckau,47.2745711,14.7855551,Austria,Stiria,Murtal,death,0,0,1,1,1883,1883
+N0055,Viterbo,"01100 Viterbo, VT, Italy",Viterbo,42.4204278,12.1075465,Italia,Lazio,,death,0,0,1,1,1884,1884
+N0056,Tröpolach,"9631 Tröpolach, Austria",Tröpolach,46.61510000000001,13.2804201,Austria,Carinzia,Hermagor,death,0,0,1,1,1883,1883
+N0057,Piemia,"Styria, Austria",Piemia,,,Austria,Stiria,Signoria Faas Oregni,death,0,0,2,2,1883,1884
+N0058,Grassenberg,"Gressenberg, Bad Schwanberg, Bezirk Deutschlandsberg, Stiria, 8541, Austria",Grassenberg,46.80006,15.11674,Austria,Stiria,Deutschlandsberg,death,0,0,1,1,1883,1883
+N0059,Gelnica,"056 01 Gelnica, Slovakia",Gelnica,48.8518665,20.9333079,Slovacchia,Košice,Gelnica,death,0,0,1,1,1884,1884
+N0060,Austria,,Austria,,,,,,birth,2,0,0,2,1883,1907
+N0061,Raccolana,"Raccolana, Chiusaforte, Udine, Friuli-Venezia Giulia, 33010, Italia",Raccolana,46.40733,13.31406,Italia,Friuli,Canale del Ferro,birth;death,1,0,2,3,1883,1915
+N0062,Sankt Lorenzen im Mürztal,"Sankt Lorenzen im Mürztal, Austria",Sankt Lorenzen im Mürztal,47.4831701,15.3695528,Austria,Stiria,Bruck an der Mur,death,0,0,1,1,1884,1884
+N0063,Meidling,"Meidling, Meidling, Vienna, 1120, Austria",Meidling,48.18342,16.32779,Austria,Vienna,Sechshaus,death,0,0,1,1,1884,1884
+N0064,Schewtschenkowe,"Shevchenkove, Vyhoda Settlement Hromada, Kalush Raion, Oblast' di Ivano-Frankivs'k, 77556, Ucraina",Schewtschenkowe,48.89988,23.92136,Ucraina,Galizia,Iwano-Frankiwsk,death,0,0,1,1,1884,1884
+N0065,Ĉornoholova,"Chornoholova, Дубриницько-Малоберезнянська сільська громада, Uzhhorod Raion, Oblast' di Transcarpazia, 89042, Ucraina",Ĉornoholova,48.85094,22.60506,,,,residence,0,1,0,1,1885,1885
+N0066,Velykyi Bereznyi,"Velykyi Bereznyi, Zakarpattia Oblast, Ukraine",Velykyi Bereznyi,48.88968999999999,22.4577464,Ucraina,Rutenia subcarpatica,Uzhhorod Raion,death,0,0,1,1,1885,1885
+N0067,Steinbruch,"4120 Steinbruch, Austria",Steinbruch,48.50019,14.02775,Austria,,,death,0,0,1,1,1886,1886
+N0068,Codroipo,"Codroipo / Codroip, Udine, Friuli-Venezia Giulia, 33033, Italia",Codroipo,45.96561,12.9767,,,,birth;residence,1,1,0,2,1885,1900
+N0069,Schiltach,"77761 Schiltach, Germany",Schiltach,48.2917596,8.3468916,Germania,Baden-Württemberg,,death,0,0,1,1,1885,1885
+N0070,Osterwitz,"8530 Osterwitz, Austria",Osterwitz,46.8597699,15.0914462,Austria,Stiria,Deutschlandsberg,death,0,0,1,1,1885,1885
+N0071,Klokwesi,"Uzhhorod, Zakarpattia Oblast, Ukraine",Klokwesi,48.6208,22.287883,Ucraina,Užhorod,Szobreniz,death,0,0,2,2,1880,1894
+N0072,Labientschach,"Labientschach, 9612, Austria",Labientschach,46.6003919,13.606937,Austria,Carinzia,Gailtal,death,0,0,1,1,1885,1885
+N0073,Reșița,"Reșița, Romania",Reșița,45.3049703,21.8821033,Romania,Banato,Caraș-Severin,birth;death,1,0,1,2,1884,1895
+N0074,Târnova,"327385 Târnova, Romania",Târnova,45.33907,22.0000035,Romania,Banato,Caraș-Severin,death,0,0,2,2,1884,1885
+N0075,Moggio,"Moggio Udinese, Udine, Friuli-Venezia Giulia, 33015, Italia",Moggio,46.41,13.1932,,,,birth;residence,2,1,0,3,1885,1905
+N0076,Nötsch im Gailtal,"9611 Nötsch im Gailtal, Austria",Nötsch im Gailtal,46.58884680000001,13.6215106,Austria,Carinzia,Villach-Land,birth;death,1,0,4,5,1886,1893
+N0077,Skotarske,"Skotars'ke, Zakarpattia Oblast, Ukraine",Skotarske,48.7331916,23.2667152,Ucraina,Transcarpazia,Voloveț,death,0,0,1,1,1886,1886
+N0078,San Vito al Tagliamento,"33078 San Vito al Tagliamento, Province of Pordenone, Italy",San Vito al Tagliamento,45.917978,12.857311,Italia,Friuli,,death,0,0,1,1,1887,1887
+N0079,Treffen am Ossiacher See,"Treffen am Ossiacher See, Austria",Treffen am Ossiacher See,46.6677914,13.8557152,Austria,Carinzia,Villach-Land,death,0,0,1,1,1883,1883
+N0080,Ohaba Bistra,"Oțelu Roșu, Caraș-Severin, 325701, Romania",Ohaba Bistra,45.51667,22.35,Romania,Banato,Caraș-Severin,residence;death,0,1,3,4,1886,1905
+N0081,Caransebeș,"325400 Caransebeș, Romania",Caransebeș,45.413619,22.2218641,Romania,Banato,Caraș-Severin,death,0,0,2,2,1886,1887
+N0082,Vyžnycja,"Vyzhnytsia, Vyzhnytsia Urban Hromada, Vyzhnytsia Raion, Oblast' di Černivci, 59200, Ucraina",Vyžnycja,48.24766,25.18942,Ucraina,Bucovina,Černivci,death,0,0,1,1,1886,1886
+N0083,Örményes,"327005 Armeniș, Romania",Örményes,45.2096841,22.3091321,Romania,Banato,Caraș-Severin,birth;residence;death,1,2,2,5,1886,1887
+N0084,Oțelu Roșu,"Oțelu Roșu, Romania",Oțelu Roșu,45.5164244,22.3528911,Romania,Banato,Caraș-Severin,birth;residence;death,2,7,19,28,1886,1906
+N0085,Trapani,"Trápani, Sicilia, 91100, Italia",Trapani,38.0157,12.5134,,,,residence,0,1,0,1,1888,1888
+N0086,Trapani,"Trapani, Free municipal consortium of Trapani, Italy",Trapani,38.0174282,12.5364464,Italia,Sicilia,,death,0,0,1,1,1888,1888
+N0087,Zagabria,"Zagreb, Croatia",Zagabria,45.8150108,15.981919,Croazia,Zagabria,,death,0,0,1,1,1887,1887
+N0088,Moritzreith,"Moritzreith, Gföhl, Bezirk Krems, Bassa Austria, 3542, Austria",Moritzreith,48.52809,15.41983,,,,residence,0,1,0,1,1887,1887
+N0089,Gföhl,"Gföhl, Austria",Gföhl,48.5168177,15.4904222,Austria,Bassa Austria,Krems-Land,death,0,0,1,1,1887,1887
+N0090,Ospedaletto,"33013 Ospedaletto UD, Italy",Ospedaletto,46.2976939,13.1190245,Italia,Friuli,Gemona del Friuli,death,0,0,1,1,1887,1887
+N0091,Interneppo,"Interneppo, Bordano, Udine, Friuli-Venezia Giulia, 33010, Italia",Interneppo,46.32453,13.08223,,,,birth;residence,1,1,0,2,1887,1887
+N0092,Campagnola,"Via S. Pietro, 97, 33013 Gemona UD, Italy",Campagnola,46.2865784,13.1142302,Italia,Friuli,Gemona del Friuli,death,0,0,1,1,1887,1887
+N0093,Cormons,"34071 Cormons, Province of Gorizia, Italy",Cormons,45.9558594,13.4677301,Italia,Friuli,,death,0,0,1,1,1887,1887
+N0094,Fojnica,"71270 Fojnica, Bosnia and Herzegovina",Fojnica,43.9628433,17.8982875,Bosnia Erzegovina,Bosnia centrale,,death,0,0,1,1,1887,1887
+N0095,San Daniele del Friuli,"33038 San Daniele del Friuli, Province of Udine, Italy",San Daniele del Friuli,46.1532477,13.0090332,Italia,Friuli,,death,0,0,5,5,1887,1909
+N0096,Velykyi Bychkiv,"Velykyi Bychkiv, Zakarpattia Oblast, Ukraine",Velykyi Bychkiv,47.9691322,24.0065287,Ucraina,Transcarpazia,Maramureș,residence;death,0,1,1,2,1887,1887
+N0097,Székul,"320005 Secu, Romania",Székul,45.2712461,21.9793796,Romania,Banato,Caraș-Severin,death,0,0,1,1,1887,1887
+N0098,Fusine,"Fusine in Valromana, Tarvisio, Udine, Friuli-Venezia Giulia, 33018, Italia",Fusine,46.49556,13.653,Italia,Valcanale,,death,0,0,1,1,1887,1887
+N0099,Küplü,"Küplü, 22610 Küplü/Meriç/Edirne, Türkiye",Küplü,41.110062,26.3517977,Turchia,Meriç,Edirne,death,0,0,1,1,1887,1887
+N0100,Medzilaborce,"068 01 Medzilaborce, Slovakia",Medzilaborce,49.27211399999999,21.9025781,Slovacchia,Medzilaborce,,death,0,0,1,1,1887,1887
+N0101,Gravedona,"22015 Gravedona ed Uniti, Province of Como, Italy",Gravedona,46.1476797,9.3028976,Italia,Lombardia,Como,death,0,0,1,1,1887,1887
+N0102,Villach,"Villach, Austria",Villach,46.6084959,13.8506159,Austria,Carinzia,Villach,birth;death,1,0,8,9,1887,1912
+N0103,Ihtiman,"Ihtiman, Bulgaria",Ihtiman,42.4377012,23.8162903,Bulgaria,Sofia,,death,0,0,1,1,1888,1888
+N0104,Judendorf,"Warmbad-Judendorf, 9500 Villach, Austria",Judendorf,46.60051319999999,13.8228628,Austria,Carinzia,Villach,death,0,0,3,3,1891,1905
+N0105,Malborghetto,"Piazza Palazzo Veneziano, 7, 33010 Malborghetto UD, Italy",Malborghetto,46.50712739999999,13.4398008,Italia,Friuli,Valcanale,death,0,0,1,1,1891,1891
+N0106,Castel Maggiore,"40013 Castel Maggiore, Metropolitan City of Bologna, Italy",Castel Maggiore,44.5751454,11.363753,Italia,Emilia Romagna,Bologna,death,0,0,1,1,1892,1892
+N0107,Silberegg,"9321 Silberegg, Austria",Silberegg,46.85182,14.4909301,Italia,Carinzia,St. Veit an der Glan,death,0,0,2,2,1891,1897
+N0108,Deva,"Deva, Romania",Deva,45.86625739999999,22.9143737,Romania,Transilvania,Hunedoara,death,0,0,4,4,1892,1904
+N0109,Lingolsheim,"Lingolsheim, France",Lingolsheim,48.554457,7.681749000000001,Francia,Basso Reno,,death,0,0,1,1,1892,1892
+N0110,Reana del Rojale,"33010 Reana del Rojale, Province of Udine, Italy",Reana del Rojale,46.1443417,13.233455,Italia,Friuli,,death,0,0,1,1,1893,1893
+N0111,Berehomet,"Berehomet, Berehomet Settlement Hromada, Vyzhnytsia Raion, Oblast' di Černivci, 59233, Ucraina",Berehomet,48.16312,25.31061,Ucraina,Bucovina,Ivano-Frankivs'k,death,0,0,1,1,1892,1892
+N0112,Lugoj,"305500 Lugoj, Romania",Lugoj,45.6909898,21.9034608,Romania,Banato,Timiș,death,0,0,1,1,1883,1883
+N0113,Egg Harbor,"Egg Harbor, WI, USA",Egg Harbor,45.0497781,-87.28050809999999,Stati Uniti d'America,Wisconsin,Door,death,0,0,1,1,1892,1892
+N0114,Sankt Stefan im Gailtal,"9623 Sankt Stefan im Gailtal, Austria",Sankt Stefan im Gailtal,46.617995,13.515902,Austria,Carinzia,Hermagor,death,0,0,3,3,1891,1895
+N0115,Vânători-Neamț,"Vânători-Neamț, Romania",Vânători-Neamț,47.21480469999999,26.3162469,Romania,Moldavia,Neamț,death,0,0,1,1,1893,1893
+N0116,Poitschach,"Poitschach, 9560 Feldkirchen in Kärnten, Austria",Poitschach,46.75185,14.09366,Austria,Carinzia,Feldkirchen,death,0,0,1,1,1884,1884
+N0117,Malaia,"Malaia, Romania",Malaia,45.3519532,24.0440494,Romania,Oltenia,Vâlcea,death,0,0,3,3,1890,1906
+N0118,Vyzhnytsia,"Vyzhnytsya, Chernivtsi Oblast, Ukraine",Vyzhnytsia,48.246534,25.186291,Ucraina,Bucovina,Chernivtsi,death,0,0,1,1,1892,1892
+N0119,Graz,"Graz, Austria",Graz,47.0678961,15.4417305,Austria,Stiria,,death,0,0,4,4,1892,1906
+N0120,Belgrado,"Belgrado, Central Serbia, Serbia",Belgrado,44.8194,20.4579,,,,residence,0,1,0,1,1893,1893
+N0121,Belgrado,"Belgrade, Serbia",Belgrado,44.8125449,20.46123,Serbia,Serbia centrale,,death,0,0,1,1,1893,1893
+N0122,Klagenfurt,"Klagenfurt am Wörthersee, Austria",Klagenfurt,46.625704,14.3137371,Austria,Carinzia,,death,0,0,1,1,1893,1893
+N0123,Malaia,"Mălaia, Vâlcea, 247335, Romania",Malaia,45.35197,24.04401,,,,residence,0,2,0,2,1893,1906
+N0124,Leopoli,"Leopoli, Oblast' di Leopoli, Ucraina",Leopoli,49.8431,24.0312,,,,residence,0,1,0,1,1893,1893
+N0125,Leopoli,"Lviv, Lviv Oblast, Ukraine, 79000",Leopoli,49.839683,24.029717,Ucraina,Leopoli,Leopoli,death,0,0,2,2,1893,1893
+N0126,Zagon,"Zagon, Romania",Zagon,45.76856890000001,26.1086252,Romania,Transilvania,Covasna,death,0,0,1,1,1893,1893
+N0127,Santa Caterina,,Santa Caterina,,,,,,residence,0,1,0,1,1893,1893
+N0128,Santa Caterina,"33010 Santa Caterina, Province of Udine, Italy",Santa Caterina,46.502431,13.4006172,Italia,Friuli,Valcanale,death,0,0,1,1,1893,1893
+N0129,Drăgășani,"Drăgășani, Vâlcea, 245703, Romania",Drăgășani,44.66012,24.26451,Romania,Oltenia,Vâlcea,death,0,0,1,1,1892,1892
+N0130,Trauzendorf,"Hercegkút, Sárospataki járás, Borsod-Abaúj-Zemplén, North Hungary, Great Plain and North, 3958, Ungheria",Trauzendorf,48.33623,21.52848,,,,birth,1,0,0,1,1893,1893
+N0131,Sebeș,"Sebeș, Alba, Romania",Sebeș,45.9586,23.5677,,,,residence,0,2,0,2,1893,1901
+N0132,Sebeș,"Sebeș, Romania",Sebeș,45.9595588,23.5663758,Romania,Transilvania,Alba,death,0,0,2,2,1893,1901
+N0133,Pordenone,"Pordenone, Friuli-Venezia Giulia, 33170, Italia",Pordenone,45.955,12.6607,,,,birth,2,0,0,2,1893,1901
+N0134,Pordenone,"33170 Pordenone, Province of Pordenone, Italy",Pordenone,45.9626498,12.6551574,Italia,Friuli,,death,0,0,2,2,1893,1901
+N0135,Dilove,"Dilove, Rakhiv Urban Hromada, Rakhiv Raion, Oblast' di Transcarpazia, 90625, Ucraina",Dilove,47.93602,24.17378,,,,birth,1,0,0,1,1892,1892
+N0136,Dilove,"Dilove, Zakarpattia Oblast, Ukraine, 90625",Dilove,47.9359496,24.1736813,Ucraina,Transcarpazia,Rachiv,death,0,0,2,2,1892,1894
+N0137,Venzone,"Venzone, Udine, Friuli-Venezia Giulia, 33010, Italia",Venzone,46.33438,13.13913,,,,residence,0,1,0,1,1896,1896
+N0138,Venzone,"33010 Venzone, Province of Udine, Italy",Venzone,46.33369769999999,13.139444,Italia,Friuli,,death,0,0,1,1,1896,1896
+N0139,Gura Putnei,"727456 Gura Putnei, Romania",Gura Putnei,47.8991975,25.5881174,Romania,Bucovina,Suceava,death,0,0,1,1,1895,1895
+N0140,Völkendorf,"Völkendorf, Villaco, Carinzia, 9500, Austria",Völkendorf,46.6093,13.83419,,,,birth;residence,2,1,0,3,1895,1903
+N0141,Friesach,"9360 Friesach, Austria",Friesach,46.9514451,14.4116247,Austria,Carinzia,St. Veit an der Glan,death,0,0,2,2,1895,1907
+N0142,Judendorf,"Judendorf, Warmbad-Judendorf, Villaco, Carinzia, 9500, Austria",Judendorf,46.59969,13.82346,,,,birth,1,0,0,1,1895,1895
+N0143,Edling,,Edling,,,,,,birth,2,0,0,2,1895,1895
+N0144,Laglesie-San Leopoldo,"33016 Laglesie-San Leopoldo, Province of Udine, Italy",Laglesie-San Leopoldo,46.5086441,13.3482815,Italia,Friuli,Valcanale,death,0,0,1,1,1890,1890
+N0145,Mukačevo,"Mukachevo, Zakarpattia Oblast, Ukraine, 89611",Mukačevo,48.4493055,22.7117106,Ucraina,Transcarpazia,Mukačevo,death,0,0,1,1,1895,1895
+N0146,Petrila,"Petrila, Romania",Petrila,45.4437689,23.4093784,Romania,Transilvania,Hunedoara,death,0,0,2,2,1896,1908
+N0147,Trieste,"Trieste, Province of Trieste, Italy",Trieste,45.65083420000001,13.7674486,Italia,Venezia Giulia,,birth;death,1,0,5,6,1897,1907
+N0148,Laideregg,"Laideregg, 5500 Bischofshofen, Austria",Laideregg,47.41338,13.19841,Italia,Salisburghese,St. Johann im Pongau,death,0,0,1,1,1883,1883
+N0149,Boldogfalva,"Sântămărie, Romania",Boldogfalva,46.2425975,24.1454649,Romania,Transilvania,Alba,birth;residence;death,1,2,3,6,1897,1902
+N0150,Mauterndorf,"5570 Mauterndorf, Austria",Mauterndorf,47.134432,13.6839228,Austria,Salisburghese,Tamsweg,death,0,0,1,1,1897,1897
+N0151,Mitterdorf im Mürztal,"Mitterdorf im Mürztal, 8662 Sankt Barbara im Mürztal, Austria",Mitterdorf im Mürztal,47.5394941,15.5119475,Austria,Stiria,Bruck-Mürzzuschlag,death,0,0,1,1,1897,1897
+N0152,Imeni,"527067 Imeni, Romania",Imeni,45.9428294,26.1700742,Romania,Transilvania,Covasna,death,0,0,1,1,1893,1893
+N0153,Cireșa,"Cireșa, Oțelu Roșu, Caraș-Severin, 325701, Romania",Cireșa,45.52584,22.38808,,,,residence,0,1,0,1,1897,1897
+N0154,Kisvásárhely,"Kisvásárhely, 8341 Hungary",Kisvásárhely,46.9944431,17.1986619,Ungheria,Transdanubio occidentale,Zala,death,0,0,1,1,1897,1897
+N0155,Tamsweg,"5580 Tamsweg, Austria",Tamsweg,47.12954999999999,13.81036,Austria,Salisburghese,Tamsweg,death,0,0,1,1,1897,1897
+N0156,Düsseldorf,"40 Düsseldorf, Germany",Düsseldorf,51.2230411,6.7824545,Germania,Renania Settentrionale-Vestfalia,,death,0,0,1,1,1897,1897
+N0157,Sarajevo,"Sarajevo, Bosnia and Herzegovina",Sarajevo,43.8562586,18.4130763,Bosnia Erzegovina,Sarajevo,,residence;death,0,1,2,3,1890,1902
+N0158,Codroipo,"Codroipo, Province of Udine, Italy",Codroipo,45.9613597,12.9770065,Italia,Friuli,,death,0,0,1,1,1900,1900
+N0159,Studena,,Studena,,,,,,birth;residence,2,1,0,3,1895,1900
+N0160,Conegliano,"31015 Conegliano, Province of Treviso, Italy",Conegliano,45.8890423,12.3005572,Italia,Veneto,Trevigiano,death,0,0,1,1,1900,1900
+N0161,Frohnleiten,"Frohnleiten, Austria",Frohnleiten,47.2695796,15.3219916,Austria,Stiria,Graz-Umgebung,death,0,0,1,1,1899,1899
+N0162,Livezeni,"Livezeni, Romania",Livezeni,46.5470668,24.6367548,Romania,Transilvania,Mureș,birth;residence;death,3,4,10,17,1899,1914
+N0163,Tarvisio,"33018 Tarvisio, Province of Udine, Italy",Tarvisio,46.5054233,13.5720263,Italia,Friuli,,death,0,0,2,2,1899,1905
+N0164,Ghelința,"527090 Ghelința, Romania",Ghelința,45.94098959999999,26.2422934,Romania,Transilvania,Covasna,death,0,0,1,1,1896,1896
+N0165,Žepče,"Žepče, Zepce municipality, Zenica-Doboj Canton, Federazione di Bosnia ed Erzegovina, 72230, Bosnia ed Erzegovina",Žepče,44.42325,18.03749,,,,residence,0,1,0,1,1900,1900
+N0166,Osovi,"Zenica-Doboj Canton, Bosnia and Herzegovina",Osovi,44.2127109,18.1604625,Bosnia Erzegovina,Zenica-Doboj,,death,0,0,1,1,1900,1900
+N0167,Timau,"Timau, Paluzza, Udine, Friuli-Venezia Giulia, 33026, Italia",Timau,46.58265,13.00438,,,,birth,1,0,0,1,1900,1900
+N0168,Moggio Udinese,"Moggio Udinese, Udine, Friuli-Venezia Giulia, 33015, Italia",Moggio Udinese,46.4095,13.196,Italia,Friuli,Canale del Ferro,death,0,0,2,2,1900,1902
+N0169,Voineasa,,Voineasa,,,,,,residence,0,1,0,1,1897,1897
+N0170,Voineasa,"Voineasa, Olt, Romania",Voineasa,45.4148,23.9639,Romania,Oltenia,Vâlcea,death,0,0,3,3,1897,1914
+N0171,Săvădisla,"407505 Săvădisla, Romania",Săvădisla,46.6747139,23.453722,Romania,Transilvania,Cluj,death,0,0,2,2,1901,1901
+N0172,Valea Arinilor,,Valea Arinilor,,,,,,residence,0,1,0,1,1900,1900
+N0173,Valea Arinilor,"607304 Valea Arinilor, Romania",Valea Arinilor,46.49892850000001,26.5113599,Romania,Moldavia,Bacău,death,0,0,1,1,1900,1900
+N0174,Tarcău,"617445 Tarcău, Romania",Tarcău,46.8902149,26.1327373,Romania,Moldavia,Neamț,death,0,0,1,1,1901,1901
+N0175,Wilmore,"Wilmore, PA, USA",Wilmore,40.3886848,-78.7186311,Stati Uniti d'America,Pensilvania,Cambria,death,0,0,1,1,1902,1902
+N0176,San Giorgio di Nogaro,"33058 San Giorgio di Nogaro, Province of Udine, Italy",San Giorgio di Nogaro,45.8325808,13.2078172,Italia,Friuli,,death,0,0,1,1,1893,1893
+N0177,Tavisio,"Via Valcanale, 33018 Tarvisio UD, Italy",Tavisio,46.5087899,13.5258235,Italia,Friuli,Valcanale,death,0,0,1,1,1901,1901
+N0178,Margò,"Vama Marga, Marga, Caraș-Severin, 327261, Romania",Margò,45.50311,22.51888,Ungheria,,Rusz Rabanya,death,0,0,1,1,1900,1900
+N0179,Herdat Iuravize,"Rusca Montană, Caraș-Severin, Romania",Herdat Iuravize,45.56732,22.45811,Ungheria,,Rusz Rabanya,death,0,0,1,1,1901,1901
+N0180,Bistricioara,"Bistricioara, Romania",Bistricioara,47.05312139999999,25.9229085,Romania,Moldavia,Neamț,death,0,0,1,1,1890,1890
+N0181,Valgreghentino,"Valgreghentino, Province of Lecco, Italy",Valgreghentino,45.7700095,9.411811499999999,Italia,Lombardia,Lecco,death,0,0,1,1,1903,1903
+N0182,Tazlău,"Tazlău, Neamț, 617460, Romania",Tazlău,46.7171,26.4795,,,,residence,0,1,0,1,1900,1900
+N0183,Tazlău,"Tazlău, Romania",Tazlău,46.72323720000001,26.4677995,Romania,Moldavia,Neamț,death,0,0,2,2,1900,1908
+N0184,Thomatal,"5592 Thomatal, Austria",Thomatal,47.0707633,13.7483779,Austria,Salisburghese,,death,0,0,1,1,1901,1901
+N0185,Bergamo,"Bergamo, Lombardia, 24100, Italia",Bergamo,45.69492,9.67003,,,,birth,1,0,0,1,1904,1904
+N0186,Sforzatica,"Sforzatica, Brembo, Dalmine, Bergamo, Lombardia, 24044, Italia",Sforzatica,45.6527792,9.6059794,Italia,Lombardia,Bergamo,death,0,0,1,1,1904,1904
+N0187,Fano,"Fano, Pesaro e Urbino, Marche, 61032, Italia",Fano,43.8435,13.0126,,,,birth,1,0,0,1,1904,1904
+N0188,Slatina de Mureș,"Slatina de Mureș, Bârzava, Arad, 317038, Romania",Slatina de Mureș,46.15612,22.18414,,,,residence,0,1,0,1,1900,1900
+N0189,Slatina de Mureș,"317038 Slatina de Mureș, Romania",Slatina de Mureș,46.1526296,22.1784056,Romania,Transilvania,Arad,death,0,0,3,3,1900,1901
+N0190,Nauderhegg,Hungary,Nauderhegg,,,Ungheria,,,death,0,0,1,1,1901,1901
+N0191,Clopotiva,"337382 Clopotiva, Romania",Clopotiva,45.495606,22.8232849,Romania,Transilvania,Hunedoara,death,0,0,1,1,1899,1899
+N0192,Marga,"Marga, Romania",Marga,45.5046249,22.5189122,Romania,Banato,Caraș-Severin,birth;residence;death,1,1,1,3,1901,1901
+N0193,Sátoraljaújhely,"Sátoraljaújhely, Hungary",Sátoraljaújhely,48.3960601,21.6551122,Ungheria,,Borsod-Abaúj-Zemplén,death,0,0,1,1,1902,1902
+N0194,Pângărați,"617305 Pângărați, Romania",Pângărați,46.9279824,26.1906911,Romania,Moldavia,Neamț,death,0,0,1,1,1904,1904
+N0195,Aliverschein,,Aliverschein,,,,,,residence,0,1,0,1,1903,1903
+N0196,San Giorgio della Richinvelda,"San Giorgio della Richinvelda, Pordenone, Friuli-Venezia Giulia, 33095, Italia",San Giorgio della Richinvelda,46.04537,12.86774,,,,residence,0,1,0,1,1905,1905
+N0197,Mestre,"Mestre, Venice, Metropolitan City of Venice, Italy",Mestre,45.4934881,12.2463181,Italia,Veneto,,death,0,0,1,1,1905,1905
+N0198,Sankt Jakob im Rosental,"9184 Sankt Jakob im Rosental, Austria",Sankt Jakob im Rosental,46.5494339,14.0737216,Austria,Carinzia,Villach-Land,death,0,0,1,1,1902,1902
+N0199,Finchenstein am Faaker See,"Finkenstein am Faaker See, Bezirk Villach-Land, Carinzia, 9584, Austria",Finchenstein am Faaker See,46.5656,13.87007,,,,residence,0,1,0,1,1902,1902
+N0200,Villach,"Villach, 9500 Villach, Austria",Villach,46.6188492,13.82479,Austria,Carinzia,Villach-Land,death,0,0,1,1,1902,1902
+N0201,Ragla,"Ragla, Dumitrița, Bistrița-Năsăud, 427041, Romania",Ragla,47.07065,24.62242,,,,birth,3,0,0,3,1903,1904
+N0202,Ragla,"Ragla, Romania",Ragla,47.0710503,24.6196233,Romania,Transilvania,Bistrița-Năsăud,residence;death,0,1,3,4,1903,1904
+N0203,Bagnocavallo,"Bagnacavallo, Unione dei comuni della Bassa Romagna, Ravenna, Emilia-Romagna, 48012, Italia",Bagnocavallo,44.4171,11.9751,,,,birth,1,0,0,1,1905,1905
+N0204,Birkstadt,,Birkstadt,,,,,,birth,1,0,0,1,1904,1904
+N0205,Erlau,"Eger, Egri járás, Heves, North Hungary, Great Plain and North, Ungheria",Erlau,47.8991,20.3735,,,,residence,0,1,0,1,1904,1904
+N0206,Passavia,"Passau, Germany",Passavia,48.5667364,13.4319466,Germania,Baviera,,birth;death,1,0,2,3,1904,1907
+N0207,Őraljaboldogfalva,"337440 Sântămăria-Orlea, Romania",Őraljaboldogfalva,45.5888234,22.9700367,Romania,Transilvania,Hunedoara,residence;death,0,1,5,6,1903,1910
+N0208,Goidești,"127097 Goidești, Romania",Goidești,45.4676587,26.498852,Romania,Muntenia,Buzău,death,0,0,2,2,1900,1900
+N0209,Câmpina,"105600 Câmpina, Romania",Câmpina,45.1369957,25.742141,Romania,Muntenia,Prahova,residence;death,0,1,1,2,1904,1904
+N0210,Como,"Como, Lombardia, 22100, Italia",Como,45.81182,9.08209,,,,birth,1,0,0,1,1905,1905
+N0211,San Bonifacio,"37047 San Bonifacio, VR, Italy",San Bonifacio,45.4005247,11.2785197,Italia,Veneto,,death,0,0,1,1,1905,1905
+N0212,Orsago,"Orsago, Treviso, Veneto, 31010, Italia",Orsago,45.93086,12.42331,,,,birth,1,0,0,1,1905,1905
+N0213,Gorizia,"34170 Gorizia, Province of Gorizia, Italy",Gorizia,45.9400855,13.6203249,Italia,Friuli,,death,0,0,1,1,1905,1905
+N0214,Katszeg,,Katszeg,,,,,,residence,0,1,0,1,1904,1904
+N0215,Latisana,"Latisana, Udine, Friuli-Venezia Giulia, 33053, Italia",Latisana,45.7783,12.9955,,,,birth,1,0,0,1,1906,1906
+N0216,Roma,"Rome, Metropolitan City of Rome Capital, Italy",Roma,41.8967068,12.4822025,Italia,Lazio,,death,0,0,1,1,1906,1906
+N0217,Embach,"5651 Embach, Austria",Embach,47.29018,13.00194,Austria,Salisburghese,Zell am See,death,0,0,1,1,1905,1905
+N0218,Madonna degli Angeli,,Madonna degli Angeli,,,,,,birth,1,0,0,1,1906,1906
+N0219,Parigi,"Paris, France",Parigi,48.8575475,2.3513765,Francia,Parigi,,death,0,0,1,1,1904,1904
+N0220,Pirano,"Piran, Slovenia",Pirano,45.528319,13.5682895,Slovenia,Litorale-Carso,,death,0,0,2,2,1905,1905
+N0221,Brașov,"Brașov, Romania",Brașov,45.6426802,25.5887252,Romania,Transilvania,Brașov,death,0,0,1,1,1905,1905
+N0222,Belovo,"Belovo, Bulgaria",Belovo,42.2147479,24.0180793,Bulgaria,Pazardžik,,residence;death,0,1,1,2,1906,1906
+N0223,Tablat,"Tablat, 9016 St Gallen, Switzerland",Tablat,47.436384,9.418607,Svizzera,San Gallo,,death,0,0,1,1,1906,1906
+N0224,Badia Polesine,"Badia Polesine, Province of Rovigo, Italy",Badia Polesine,45.092988,11.4930528,Italia,Rovigo,,death,0,0,1,1,1907,1907
+N0225,Mălini,"727350 Mălini, Romania",Mălini,47.4536485,26.087231,Romania,Moldavia,Suceava,death,0,0,1,1,1907,1907
+N0226,Tarvisio,"Tarvisio, Udine, Friuli-Venezia Giulia, 33018, Italia",Tarvisio,46.5055,13.5764,,,,birth,1,0,0,1,1905,1905
+N0227,Wolfsberg,"Wolfsberg, Austria",Wolfsberg,46.8401,14.84277,Austria,Carinzia,Wolfsberg,death,0,0,1,1,1902,1902
+N0228,Bologna,"Bologna, Metropolitan City of Bologna, Italy",Bologna,44.494887,11.3426163,Italia,Emilia Romagna,,birth;death,1,0,1,2,1908,1908
+N0229,Wełdzirz,"Shevchenkove, Vyhoda Settlement Hromada, Kalush Raion, Oblast' di Ivano-Frankivs'k, 77556, Ucraina",Wełdzirz,48.900547,23.920973,Polonia,Galizia,Dolina,death,0,0,1,1,1895,1895
+N0230,Sibiu,"Sibiu, Romania",Sibiu,45.80347889999999,24.1449997,Romania,Transilvania,Sibiu,death,0,0,4,4,1906,1912
+N0231,Fiume,"Rijeka, Croatia",Fiume,45.3270631,14.442176,Croazia,Litoraneo-montana,,death,0,0,1,1,1905,1905
+N0232,Himmelberg,"Himmelberg, Austria",Himmelberg,46.7461662,14.0378839,Austria,Carinzia,Feldkirchen,death,0,0,1,1,1907,1907
+N0233,Murau,"8850 Murau, Austria",Murau,47.11304,14.16904,Austria,Stiria,Murau,death,0,0,1,1,1910,1910
+N0234,Vienna,"Vienna, Austria",Vienna,48.2069,16.3717,,,,birth,1,0,0,1,1909,1909
+N0235,Ala,"38061 Ala, Autonomous Province of Trento, Italy",Ala,45.7625503,11.0051619,Italia,Trentino,,residence;death,0,3,3,6,1909,1913
+N0236,Sarajevo,"Sarajevo, Sarajevo Canton, Federazione di Bosnia ed Erzegovina, 71000, Bosnia ed Erzegovina",Sarajevo,43.8559,18.4124,,,,birth,1,0,0,1,1902,1902
+N0237,Hadžići,"71240 Hadžići, Bosnia and Herzegovina",Hadžići,43.8223165,18.2038961,Bosnia Erzegovina,Sarajevo,,residence;death,0,1,1,2,1902,1902
+N0238,Busovača,"Busovača, Bosnia and Herzegovina",Busovača,44.0993424,17.8800683,Bosnia Erzegovina,Bosnia centrale,,death,0,0,1,1,1911,1911
+N0239,Elizabeth,"Elizabeth, NJ, USA",Elizabeth,40.663624,-74.2116825,Stati Uniti d'America,New Jersey,,death,0,0,1,1,1907,1907
+N0240,Tramoitschig,"Tramoitschig, Markstein, Feldkirchen in Kärnten, Bezirk Feldkirchen, Carinzia, 9560, Austria",Tramoitschig,46.69367,14.1043,,,,birth,1,0,0,1,1911,1911
+N0241,Algringen,"Algrange, Thionville, Moselle, Grande Est, Francia metropolitana, 57440, Francia",Algringen,49.3574,6.04609,,,,residence,0,1,0,1,1911,1911
+N0242,Innerteuchen,"9543 Innerteuchen, Austria",Innerteuchen,46.73244,13.93253,Austria,Carinzia,Villach-Land,death,0,0,1,1,1911,1911
+N0243,Feldkirchen,"Feldkirchen, Austria",Feldkirchen,46.7221,14.09563,Austria,Carinzia,Feldkirchen,death,0,0,1,1,1910,1910
+N0244,Tarvisio,"Via Valcanale, 33018 Tarvisio UD, Italy",Tarvisio,46.5011958,13.5002806,Italia,Friuli,Valcanale,death,0,0,1,1,1912,1912
+N0245,Neulassig,"Neulassing, Selzthal, Bezirk Liezen, Austria",Neulassig,47.54606,14.30596,Austria,Stiria,Liezen,death,0,0,1,1,1913,1913
+N0246,Percoto,"Percoto, Pavia di Udine, Udine, Friuli-Venezia Giulia, 33050, Italia",Percoto,45.97425,13.32264,,,,birth,1,0,0,1,1912,1912
+N0247,San Daniele del Friuli,"San Daniele del Friuli, Udine, Friuli-Venezia Giulia, 33038, Italia",San Daniele del Friuli,46.1615,13.0061,,,,birth,1,0,0,1,1913,1913
+N0248,Ceva,"Ceva, Coni, Piemonte, 12073, Italia",Ceva,44.38756,8.03307,,,,birth,1,0,0,1,1914,1914
+N0249,Vulkan,"507270 Vulcan, Romania",Vulkan,45.63480879999999,25.4181031,Romania,Transilvania,Brașov,death,0,0,1,1,1910,1910
+N0250,Păltineni,"Păltineni, Romania",Păltineni,45.3961817,26.3193091,Romania,Muntenia,Buzău,death,0,0,1,1,1914,1914
+N0251,Padova,"Padua, Province of Padua, Italy",Padova,45.4105029,11.8782071,Italia,Veneto,,death,0,0,1,1,1915,1915
+N0252,Sankt Georgen im Gailtal,"Wertschach 6, 9612 St. Georgen im Gailtal, Austria",Sankt Georgen im Gailtal,46.6092628,13.5909762,Austria,Carinzia,Gailtal,death,0,0,1,1,1911,1911
+N0253,Mogliano Veneto,"Mogliano Veneto, Treviso, Veneto, 31021, Italia",Mogliano Veneto,45.56179,12.23722,,,,residence,0,1,0,1,1915,1915
