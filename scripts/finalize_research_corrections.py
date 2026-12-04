@@ -16,6 +16,8 @@ for name in ['index.html','map.html']:
  s=s[:a]+'''<div class="key"><span class="swatch" style="background:#8DB9F4"></span>Origin / birthplace<br><span class="swatch" style="background:#D65F5F"></span>Death place / residence / workplace<br><span class="swatch" style="background:#7A5195"></span>Both origin and destination<br><span class="swatch" style="background:#dca044"></span>Uncertain identification<br>Thick node border: evidence from multiple selected corpora.<br>Node size: weighted strength on the same scale for every place. Lines represent documented associations.</div>'''+s[b:]
  s=s.replace('#view{height:78vh;min-height:500px}','#view{height:78vh;min-height:500px;background:#fff}')
  s=s.replace('Political boundaries: Europe in 1900.','Political boundaries: Europe in 1900, overlaid with the crown lands of Austria-Hungary in 1910.')
+ for old,new in [('Birth to death','Place of birth → place of death'),('Birth to residence','Place of birth → recorded residence'),('Residence to death','Recorded residence → place of death'),('Origin to workplace / residence','Place of origin → workplace or residence')]:s=s.replace('>'+old+'</option>','>'+new+'</option>')
+ if name=='map.html' and 'Click a place to highlight' not in s:s=s.replace('<p id="stats"></p>','<p id="stats"></p><p><small>Click a place to highlight its connections and neighbours. Click the background or close the popup to restore all connections.</small></p>')
  p.write_text(s,encoding='utf-8')
 if MAP:shutil.copytree(DEST,MAP/'december-2026',dirs_exist_ok=True)
 rootmap=(DEST/'map.html').read_text(encoding='utf-8').replace('href="../index.html"','href="https://vcolaprice1.github.io/inwood_pontebba_workers_na/"')
