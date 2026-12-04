@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Interactive network and cartographic visualisations of the Pontebba death records.">
-  <title>Pontebba Workers Network Analysis | INWOOD</title>
+  <meta name="description" content="Places, skills and documented connections between the Eastern Alps and Transylvanian forestry settlements.">
+  <title>Forestry Labour Mobility across the Timber Frontier | INWOOD</title>
   <style>
     :root {
       --forest: #40503d;
@@ -178,18 +178,13 @@
     }
   </style>
 </head>
-<body><div style="position:relative;z-index:2000;padding:12px 20px;background:#40503d;color:white;font:16px Arial"><a style="color:white" href="december-2026/index.html">December 2026 update: Pontebba, Moggio Udinese and Transylvanian archives — open integrated analysis</a></div>
+<body>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="https://inwood.unito.it/" target="_blank" rel="noopener" aria-label="Visit the INWOOD project website">
         <img src="assets/inwood-logo-snow.png" alt="INWOOD — European Industrialisation as Seen from the Forests (1870–1914)">
       </a>
-      <h1>Pontebba Workers Network Analysis</h1>
-      <p>
-        Interactive network and cartographic visualisations of the relationships
-        between recorded places of birth and places of death in the Pontebba
-        civil-status death records.
-      </p>
+      <h1>Forestry Labour Mobility across the Timber Frontier</h1><p>Tracing the mobility of workers and families from the Eastern Alps to Central and Eastern Europe, with a focus on Transylvanian forestry settlements and the skills required for timber extraction, processing and transport.</p>
     </div>
   </header>
 
@@ -197,16 +192,16 @@
     <section class="intro">
       <h2>Explore the visualisations</h2>
       <p>
-        The three network graphs provide complementary views of the same source
-        material. The cartographic interface offers a spatial reading of the
-        workers' origins and destinations.
+        Explore the evidence from the Pontebba and Moggio civil registers alongside the Transylvanian archives. Read the network through its places of origin, documented workplaces and receiving communities. The earlier Pontebba graphs remain available below for comparison.
       </p>
     </section>
 
-    <section class="visualisations" aria-label="Available visualisations">
+    <section class="visualisations" aria-label="Available visualisations"><article class="card"><span class="eyebrow">Documentary evidence</span><h3>Explore the dataset</h3><p>Search places and original toponyms, filter by corpus, country, relation and uncertainty, inspect source references and download your selection.</p><div class="stats">Place repertory and documented relations</div><a class="button" href="december-2026/dataset.html">Browse and filter data</a></article>
+<article class="card"><span class="eyebrow">Integrated network</span><h3>Places across the timber frontier</h3><p>Compare the three corpora, identify shared places and examine weighted connections between origins, residences, workplaces and death places.</p><div class="stats">Weights represent documentary attestations</div><a class="button" href="december-2026/index.html">Explore the integrated graph</a></article>
+<article class="card map-card"><span class="eyebrow">Geographic analysis</span><h3>Labour mobility and receiving communities</h3><p>A weighted map with a natural OSM background and Europe in 1900. Explore multiple centres and the convergence of evidence between departure and arrival regions.</p><div class="stats">Comparable node sizes across all places</div><a class="button" href="https://vcolaprice1.github.io/inwood_workers/">Open the weighted map</a></article>
       <article class="card">
         <span class="eyebrow">Network graph 01</span>
-        <h3>Full birth–death network</h3>
+        <h3>Pontebba: full birth–death network</h3>
         <p>
           The broadest view of the dataset, retaining all documented birth–death
           relations except self-loops.
@@ -217,7 +212,7 @@
 
       <article class="card">
         <span class="eyebrow">Network graph 02</span>
-        <h3>Recurrent relations</h3>
+        <h3>Pontebba: recurrent relations</h3>
         <p>
           A clearer presentation view showing only birth–death pairs documented
           by at least two records.
@@ -228,7 +223,7 @@
 
       <article class="card">
         <span class="eyebrow">Network graph 03</span>
-        <h3>Deaths outside Italy</h3>
+        <h3>Pontebba: deaths outside Italy</h3>
         <p>
           A transnational view focusing on records whose documented place of
           death lies outside present-day Italy.
@@ -237,23 +232,13 @@
         <a class="button" href="graphs/deaths-outside-italy.html">Open interactive graph</a>
       </article>
 
-      <article class="card map-card">
-        <span class="eyebrow">Cartographic visualisation</span>
-        <h3>INWOOD workers map</h3>
-        <p>
-          Explore the network through a geographic interface, connecting the
-          historical records to their spatial distribution and place-based context.
-        </p>
-        <div class="stats">External interactive map · opens in a new tab</div>
-        <a class="button" href="https://vcolaprice1.github.io/inwood_workers/" target="_blank" rel="noopener">Open cartographic view</a>
-      </article>
+
     </section>
 
     <section class="method">
       <h2>Methodological note</h2>
       <p>
-        Directed edges connect recorded places of birth to recorded places of
-        death. They represent documented biographical relations and should not
+        Typed edges distinguish birth–death, birth–residence, residence–death and origin–workplace/residence associations. They represent documented biographical relations and should not
         automatically be interpreted as direct journeys or complete migration
         routes. Pontebba's prominence reflects both the historical community
         under study and the archival structure of the source dataset.
