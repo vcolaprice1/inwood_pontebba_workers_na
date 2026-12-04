@@ -47,3 +47,29 @@ The previous GIS remains in the map repository at `legacy-map.html`, preserving
 its original temporal interface and KDE heatmap. The new main map uses the
 multicorpus model. Downloaded historical geometry is cached at
 `docs/december-2026/assets/europe1900.js`.
+
+## Full records and historical layers correction
+
+`build_full_archive.py` extracts every primary cell from 405 Pontebba,
+223 Moggio and 89 Transylvanian observations. It preserves 97 source-specific
+columns using corpus, original column letter and label, so duplicate headers
+cannot overwrite one another. It aligns shared fields separately and preserves
+raw values, source highlighting, cell comments and formula text/cache metadata.
+Birthplace and origin are distinct; residence and workplace/residence are also
+distinct. The complete JSON is cached in `inputs/december-2026/full_archive.json`.
+Summary and helper sheets are not appended as additional people.
+
+The exact historical sources are `EU_1900_rect.shp` and
+`Austro_Hungarian_Empire_Lands.shp`, transformed from ETRS89-LAEA to WGS84.
+Draw order: natural OSM, Europe 1900 (34 features), Austria-Hungary lands
+(18 features), relations, points. Point labels are hover-only.
+
+Run `python scripts/build_full_archive.py` with the original files available;
+set `INWOOD_SOURCE_DATA` and `INWOOD_HISTORICAL_BASEMAPS` for alternate input
+directories. Run `python scripts/finalize_research_corrections.py` after the
+base generation/update to apply the complete dataset and corrected layers.
+Set `INWOOD_MAP_REPO` to synchronize another local map checkout.
+
+The integrated graph uses the earlier blue/red/purple role palette and stops
+physics after initial stabilization (including the iteration-limit event).
+Nodes remain draggable without a continuously running simulation.
