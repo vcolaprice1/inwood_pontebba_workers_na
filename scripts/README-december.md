@@ -73,3 +73,33 @@ Set `INWOOD_MAP_REPO` to synchronize another local map checkout.
 The integrated graph uses the earlier blue/red/purple role palette and stops
 physics after initial stabilization (including the iteration-limit event).
 Nodes remain draggable without a continuously running simulation.
+
+## Dogna addition — 7 December 2026
+
+Dogna Stato civile Morti (1).xlsx, Data Entry, contributes 117 primary
+observations. The unified archive now has 834 observations and 133 raw source
+columns. All 717 prior observations, prior edge evidence and existing node
+identities are preserved unchanged. The inherited Conti summary is not used.
+
+After rebuilding the full archive, run `python scripts/include_dogna.py`,
+then `python scripts/report_four_corpora.py`, followed by
+`python scripts/finalize_research_corrections.py`. These steps preserve the
+retained three-corpus graph and add Dogna idempotently; later reruns replace
+only Dogna relations and source-specific node references.
+
+Dogna contributes 115 birth–death, 14 birth–residence and 15 residence–death
+attestations before filters. The primary view excludes self-loops and explicit
+geographic uncertainty, leaving 104 Dogna birth–death attestations.
+Six uncertain geographic identifications remain separate. Existing compatible
+coordinates locate 24 places also attested in Dogna; new unresolved places
+remain in the graph and full dataset without fabricated coordinates.
+
+The current integrated comparison has 418 nodes, 458 unique directed pairs
+and documentary weight 716. Do not compare this primary-relation measure
+with the all-relation selector without accounting for repeated biographies.
+Earlier Pontebba-only visualisations retain their historical scope.
+
+Audit outputs include `dogna_audit.json`, `dogna_place_decisions.csv`,
+`dogna_mentions.csv`, `dogna_relations.csv` and `dogna_review.csv`.
+The integrated data snapshot is retained in
+`inputs/december-2026/integrated_with_dogna.json`.

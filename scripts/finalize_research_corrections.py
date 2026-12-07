@@ -7,6 +7,8 @@ MAP=Path(os.environ['INWOOD_MAP_REPO']) if os.environ.get('INWOOD_MAP_REPO') els
 SOURCE=ROOT/('scripts' if IN_REPO else 'work');DEST=REPO/'docs/december-2026'
 archive=json.loads((DEST/'data/full_archive.json').read_text(encoding='utf-8'))
 page=(SOURCE/'full-dataset.html').read_text(encoding='utf-8').replace('__ARCHIVE__',json.dumps(archive,ensure_ascii=False).replace('</','<\\/'))
+if any(r['corpus']=='Dogna' for r in archive['records']):
+ page=page.replace('<option>Moggio</option>','<option>Moggio</option><option>Dogna</option>').replace('Pontebba, Moggio Udinese and the Transylvanian archives.','Pontebba, Moggio Udinese, Dogna and the Transylvanian archives.')
 (DEST/'dataset.html').write_text(page,encoding='utf-8')
 for name in ['research-runtime.js','full-dataset-runtime.js']:shutil.copy2(SOURCE/name,DEST/'assets'/name)
 for name in ['index.html','map.html']:
@@ -27,6 +29,9 @@ for name in ['index.html','dataset.html','report.html']:rootmap=rootmap.replace(
 rootmap=rootmap.replace('</aside>','<p><a href="legacy-map.html">Earlier Pontebba GIS, timeline and heatmap</a></p></aside>')
 if MAP:(MAP/'index.html').write_text(rootmap,encoding='utf-8')
 home=REPO/'docs/index.html';s=home.read_text(encoding='utf-8').replace('Search places and original toponyms, filter by corpus, country, relation and uncertainty, inspect source references and download your selection.','Search all 717 original archival observations, including names, occupations, family information, transcriptions and notes. Filter and export the complete records, with source columns preserved.').replace('Place repertory and documented relations','717 source observations · all original fields preserved')
+s=re.sub(r'Search all \d+ original archival',f'Search all {len(archive["records"])} original archival',s)
+s=re.sub(r'\d+ source observations · all original fields preserved',f'{len(archive["records"])} source observations · all original fields preserved',s)
+if any(r['corpus']=='Dogna' for r in archive['records']):s=s.replace('Pontebba and Moggio civil registers','Pontebba, Moggio Udinese and Dogna civil registers').replace('Compare the three corpora','Compare the four corpora')
 home.write_text(s,encoding='utf-8')
 shutil.copy2(DEST/'data/full_archive.json',REPO/'inputs/december-2026/full_archive.json')
 if not IN_REPO:
