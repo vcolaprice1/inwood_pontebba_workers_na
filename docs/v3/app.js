@@ -73,23 +73,26 @@ drawMap=function(){
 };
 drawGraph=function(){
  const mode=$('mode').value,shared=$('shared').checked,min=Math.max(1,Number($('weight').value)||1),ns=new Map(),es=new Map(),sources=new Map();
- const eligible=filtered.filter(r=>r.destination_usable&&(mode!=='surname'||r.surname_key));
- eligible.forEach(r=>{const key=mode==='surname'?r.surname_key:r.destination_id;if(!sources.has(key))sources.set(key,new Set());sources.get(key).add(r.corpus)});
- eligible.forEach(r=>{if(shared&&(sources.get(mode==='surname'?r.surname_key:r.destination_id)?.size||0)<2)return;
-  const a=mode==='destination'?'source:'+r.corpus:'surname:'+r.surname_key,b='dest:'+r.destination_id;
-  if(!ns.has(a))ns.set(a,{id:a,label:mode==='destination'?r.corpus:r.surname,color:mode==='destination'?colors[r.corpus]:'#8DB9F4',value:0,shape:mode==='destination'?'box':'dot'});
+ const eligible=filtered.filter(r=>r.destination_usable&&(mode==='surname'?r.surname_key:r.origin&&!/^(not recorded|unknown|not applicable|\?)$/i.test(r.origin.trim())));
+ const placeLabel=id=>V3.nodes.find(n=>n.id===id)?.label;
+ const endpoints=r=>mode==='surname'?['surname:'+r.surname_key,'dest:'+r.destination_id]:['place:'+r.origin_id,'place:'+r.destination_id];
+ eligible.forEach(r=>{for(const key of mode==='surname'?[r.surname_key]:endpoints(r)){if(!sources.has(key))sources.set(key,new Set());sources.get(key).add(r.corpus)}});
+ eligible.forEach(r=>{const [a,b]=endpoints(r);if(shared&&(mode==='surname'?(sources.get(r.surname_key)?.size||0)<2:!([a,b].some(id=>(sources.get(id)?.size||0)>1))))return;
+  if(!ns.has(a))ns.set(a,{id:a,label:mode==='destination'?(placeLabel(r.origin_id)||r.origin):r.surname,color:'#8DB9F4',value:0,shape:'dot'});
   if(!ns.has(b))ns.set(b,{id:b,label:r.destination_label,color:'#D65F5F',value:0,shape:'dot'});
   const key=[a,b,r.destination_type,r.corpus].join('|');if(!es.has(key))es.set(key,{from:a,to:b,kind:r.destination_type,corpus:r.corpus,refs:[],color:colors[r.corpus]});es.get(key).refs.push(r.record_id);
  });
- activeEdges=[...es.values()].filter(e=>e.refs.length>=min).map((e,i)=>({...e,id:i,width:1+Math.log2(e.refs.length),title:esc(e.kind+' | '+e.corpus+' | '+e.refs.length+' records'),dashes:e.kind.startsWith('Recorded')}));
+ activeEdges=[...es.values()].filter(e=>e.refs.length>=min).map((e,i)=>({...e,id:i,width:1+Math.log2(e.refs.length),title:esc(ns.get(e.from).label+' → '+ns.get(e.to).label+' | '+e.kind+' | '+e.corpus+' | '+e.refs.length+' records'+(e.from===e.to?' | Same-place attestation, not a movement':'')),dashes:e.kind.startsWith('Recorded'),arrows:mode==='destination'?{to:{enabled:true,scaleFactor:.6}}:{to:{enabled:false}}}));
  const ids=new Set(activeEdges.flatMap(e=>[e.from,e.to]));activeNodes=[...ns.values()].filter(n=>ids.has(n.id));activeEdges.forEach(e=>{ns.get(e.from).value+=e.refs.length;ns.get(e.to).value+=e.refs.length});
  // Stable radial clusters; no ongoing physics and no long vertical columns.
- const left=activeNodes.filter(n=>!n.id.startsWith('dest:')).sort((a,b)=>a.label.localeCompare(b.label));
- const right=activeNodes.filter(n=>n.id.startsWith('dest:')).sort((a,b)=>{const ca=activeEdges.filter(e=>e.to===a.id).map(e=>e.corpus).sort()[0]||'',cb=activeEdges.filter(e=>e.to===b.id).map(e=>e.corpus).sort()[0]||'';return ca.localeCompare(cb)||a.label.localeCompare(b.label)});
+ const outgoing=new Set(activeEdges.map(e=>e.from)),incoming=new Set(activeEdges.map(e=>e.to));
+ const left=activeNodes.filter(n=>mode==='destination'?outgoing.has(n.id):!n.id.startsWith('dest:')).sort((a,b)=>b.value-a.value||a.label.localeCompare(b.label));
+ const right=activeNodes.filter(n=>mode==='destination'?!outgoing.has(n.id):n.id.startsWith('dest:')).sort((a,b)=>a.label.localeCompare(b.label));
  const ring=(nodes,cx,cy,inner=200)=>{let offset=0,radius=inner;while(offset<nodes.length){const count=Math.min(nodes.length-offset,Math.max(8,Math.floor(2*Math.PI*radius/100)));for(let i=0;i<count;i++){const angle=2*Math.PI*i/count-Math.PI/2;const n=nodes[offset+i];n.x=cx+radius*Math.cos(angle);n.y=cy+radius*Math.sin(angle);}offset+=count;radius+=170;}};
  if(mode==='destination'){
-  const groups=Object.keys(colors).filter(c=>left.some(n=>n.id==='source:'+c));const spacing=groups.length>1?1050:0;
-  groups.forEach((c,i)=>{const angle=2*Math.PI*i/groups.length-Math.PI/2,cx=spacing*Math.cos(angle),cy=spacing*Math.sin(angle);const subset=right.filter(n=>(activeEdges.filter(e=>e.to===n.id).map(e=>e.corpus).sort()[0])===c);ring(subset,cx,cy);const n=ns.get('source:'+c);n.x=cx;n.y=cy;n.font={size:26,color:'#fff',strokeWidth:0};});
+  left.forEach((n,i)=>{const angle=i*2.399963229728653,d=left.length===1?0:250*Math.sqrt(i);n.x=d*Math.cos(angle);n.y=d*Math.sin(angle);const corpus=Object.entries(municipalNames).find(([c,name])=>name===n.label)?.[0];n.color=incoming.has(n.id)?'#7A5195':corpus?colors[corpus]:'#8DB9F4';n.font={size:n.value>=15?24:18,strokeWidth:5,strokeColor:'#fff'};});
+  const leaves=new Map(left.map(n=>[n.id,[]]));right.forEach(n=>{const links=activeEdges.filter(e=>e.to===n.id).sort((a,b)=>b.refs.length-a.refs.length);if(links[0])leaves.get(links[0].from).push(n);});left.forEach(n=>ring(leaves.get(n.id),n.x,n.y,220));
+  activeNodes.forEach(n=>{const count=sources.get(n.id)?.size||0;n.borderWidth=count>1?3:1;n.title=esc(n.label+' | '+count+' source collections');});
  }else{
   const neighbours=new Map(left.map(n=>[n.id,[]]));right.forEach(n=>{const edges=activeEdges.filter(e=>e.to===n.id).sort((a,b)=>b.refs.length-a.refs.length);if(edges[0])neighbours.get(edges[0].from).push(n);});
   const ranked=[...left].sort((a,b)=>b.value-a.value||a.label.localeCompare(b.label));const radius=Math.max(700,Math.sqrt(activeNodes.length)*80);
@@ -97,9 +100,10 @@ drawGraph=function(){
  }
  const options={nodes:{font:{size:18,strokeWidth:5,strokeColor:'#fff'},scaling:{min:6,max:26},borderWidth:1},edges:{smooth:{type:'continuous'},color:{inherit:false,opacity:.35},selectionWidth:3},physics:{enabled:false},interaction:{hover:true,navigationButtons:true,hideEdgesOnDrag:true},layout:{improvedLayout:false}};
  if(!graph){graph=new vis.Network($('graph'),{nodes:[],edges:[]},options);graph.on('click',p=>{const rs=p.edges.length?activeEdges.filter(e=>p.edges.includes(e.id)).flatMap(e=>e.refs):activeEdges.filter(e=>p.nodes.includes(e.from)||p.nodes.includes(e.to)).flatMap(e=>e.refs);if(rs.length)showRecords(rs);else $('detail').hidden=true;});}
- graph.setOptions(options);graph.setData({nodes:activeNodes,edges:activeEdges});graph.fit();
- $('network-note').textContent=mode==='surname'?'Surnames and destinations form radial clusters. Shared surnames do not establish kinship. Zoom for labels or filter to explore a smaller network.':'Destinations are arranged radially around collection centres. Shared destinations connect to multiple collections. Zoom or filter to explore the links; Fit graph restores the overview.';
- $('graph-legend').innerHTML=(mode==='surname'?swatch('#8DB9F4','Surname'):Object.entries(colors).map(([c,color])=>swatch(color,c+' collection','square')).join(''))+swatch('#D65F5F','Destination')+'<div class="legend-lines">'+Object.entries(colors).map(([c,color])=>'<span style="border-color:'+color+'">'+esc(c)+' links</span>').join('')+'</div><p>Solid line: recorded death place. Dashed line: recorded workplace/residence (Transylvanian sources). Line width and node size reflect record counts. Click a node or line for its supporting records.</p>';
+ graph.setOptions(options);graph.setData({nodes:activeNodes,edges:activeEdges});
+ if(mode==='destination'){graph.setOptions({physics:{enabled:true,solver:'forceAtlas2Based',forceAtlas2Based:{gravitationalConstant:-100,centralGravity:.01,springLength:180,avoidOverlap:1},stabilization:{iterations:220,fit:true}}});graph.once('stabilizationIterationsDone',()=>{graph.stopSimulation();graph.setOptions({physics:{enabled:false}});graph.fit();});graph.once('stabilized',()=>graph.setOptions({physics:{enabled:false}}));graph.stabilize(220);}else graph.fit();
+ $('network-note').textContent=mode==='surname'?'Surnames and destinations form radial clusters. Shared surnames do not establish kinship. Zoom for labels or filter to explore a smaller network.':'Each node is a place. Arrows connect origin → death place or recorded workplace/residence. A place shared by different sources is one node, including when it is both origin and destination. Sources colour the links; they are not nodes. These attestations indicate plausible mobility, not complete individual itineraries. Same-place loops are not movements.';
+ $('graph-legend').innerHTML=(mode==='surname'?swatch('#8DB9F4','Surname'):swatch('#8DB9F4','Origin')+Object.entries(municipalNames).map(([c,name])=>swatch(colors[c],name+' (origin)')).join('')+swatch('#7A5195','Both origin and destination'))+swatch('#D65F5F','Destination')+'<div class="legend-lines">'+Object.entries(colors).map(([c,color])=>'<span style="border-color:'+color+'">'+esc(c)+' links</span>').join('')+'</div><p>Solid line: recorded death place. Dashed line: recorded workplace/residence (Transylvanian sources). Line width and node size reflect record counts. Thick node borders indicate multiple source collections. Click a node or line for its supporting records.</p>';
  $('metrics').textContent=activeNodes.length+' nodes; '+activeEdges.length+' source/type-specific links; '+activeEdges.reduce((s,e)=>s+e.refs.length,0)+' record–relation attestations.';
 };
 $('map-source').onchange=()=>{$('source').value='all';$('column-value').value='';columns();update();};

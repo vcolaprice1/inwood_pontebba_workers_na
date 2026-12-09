@@ -1,5 +1,11 @@
 # Version 3: source collections, death destinations and cross-source associations
 
+## Place-to-place network revision
+
+The main network now connects analytical origins to destinations directly. Both endpoint roles use the same `place:` namespace and reconciled locality identifiers, so a locality can receive and originate links from multiple collections. Source collections are edge attributes only. Unreconciled/uncertain place identifiers remain separate rather than merging uncertain homonyms. Missing/non-geographic origins are excluded from this network, but their records remain in the dataset and surname view. Same-place loops are explicitly labelled non-movements.
+
+Links retain corpus and destination type and show direction. Blue marks origins, the three municipal colours identify principal origin nodes when not also destinations, red marks destinations, and purple marks places in both roles. Source colours remain on edges. Layout begins radially and runs a bounded force stabilization, then freezes. The surname network, map and source records are unchanged. Tests assert a single Pontebba node with incoming links and outgoing links from both Pontebba and Transylvanian evidence.
+
 ## Interface revision
 
 Latest correction: the supplied `con semplificazione origine` workbook inserts column D. All 89 rows are checked against the previous workbook with the one-column shift. Nonempty D values replace 69 analytical origins; 20 previous origins remain. The revised original workbook and all 15 columns remain downloadable/browsable. The prior origin and correction reference are retained. Birth/infant classifications are not reinterpreted as Italian birthplaces solely because a simplified family origin is provided.
