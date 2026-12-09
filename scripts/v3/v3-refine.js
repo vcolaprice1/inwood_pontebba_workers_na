@@ -57,6 +57,7 @@ drawMap=function(){
 };
 const drawMapWithSourceCoordinates=drawMap;
 drawMap=function(){drawMapWithSourceCoordinates();
+ if($('map-source').value!=='all')highlight(null,$('map-source').value);
  $('regions').querySelectorAll('[data-record]').forEach(button=>{const r=recordIndex[button.dataset.record];if(r?.mapping_reason){button.title=r.mapping_reason;const reason=document.createElement('span');reason.className='small';reason.textContent=' — '+r.mapping_reason;button.after(reason);}});
  mapMarkers.filter(m=>!m.municipal).forEach(m=>{const rs=filtered.filter(r=>r.destination_id===m.id);if(rs.some(r=>r.death_place_uncertain||['approximate','probable'].includes(r.destination_geocoding?.status))){m.marker.setStyle({color:'#a46b00',dashArray:'3 3',weight:2.5});m.marker.bindTooltip(esc(rs[0].destination_label)+' — geographic review available; see supporting records');}});
  $('coverage').innerHTML+=' <a href="v3/geocoding-review.csv" download>Download locality identifications and sources (CSV)</a> · <a href="v3/geocoding-review.json" download>JSON</a>. Points represent localities, not exact death addresses. Ochre dashed outlines mark source flags, probable identifications or approximate historical locations.';
