@@ -61,6 +61,29 @@ def match(s,country=''):
  positions={tuple(n['coords']) for n in candidates if n.get('coords')}
  if len(positions)>1:return None
  return next((n for n in candidates if n.get('coords')),candidates[0] if candidates else None)
+
+def rawcell(r,col):
+ return next((v for k,v in r['raw'].items() if k.split(' | ')[1]==col),None)
+def parse_coords(value):
+ if not isinstance(value,str):return None
+ try:
+  parts=[float(x.strip()) for x in value.split(',')]
+  if len(parts)==2 and -90<=parts[0]<=90 and -180<=parts[1]<=180:return parts
+ except ValueError:pass
+ return None
+def death_flag(r):
+ cols=['Z','AA','AB','AC','AD','AG'] if r['corpus']=='Pontebba' else ['S','T','U','V']
+ return any(col+str(r['row']) in r['highlighted_cells'].split('; ') for col in cols)
+
+# Use existing source coordinates, not newly inferred geocodes. Share a coordinate
+# only for an exact locality/country pair with a single unflagged coordinate.
+source_locations=collections.defaultdict(dict)
+for source_record in archive['records']:
+ if source_record['corpus']!='Pontebba':continue
+ coords=parse_coords(rawcell(source_record,'AD'))
+ if coords and not death_flag(source_record):
+  key=(norm(source_record['death_place']),norm(source_record['current_country']))
+  source_locations[key][tuple(coords)]=rawcell(source_record,'AG') or source_record['death_place']
 records=[]
 for r in archive['records']:
  r=dict(r);italian=r['corpus']!='Transylvania';raworigin=r['birth_place'] if italian else r['origin_place']
@@ -68,6 +91,29 @@ for r in archive['records']:
  destination=r['death_place'] if italian else r['workplace_or_residence']
  a=match(origin);b=match(destination,r['current_country'] if italian else '')
  r.update(origin=origin,origin_basis='Explicit source field' if raworigin else 'Assumed from register municipality' if italian else 'Unknown',destination=destination,destination_type='Death place (plausible destination)' if italian else 'Recorded workplace/residence',origin_id=a['id'] if a else 'origin:'+norm(origin),destination_id=b['id'] if b else 'destination:'+norm(destination),origin_coords=a.get('coords') if a else None,destination_coords=b.get('coords') if b and not r['uncertain'] else None,destination_label=b['label'] if b else destination)
+ if italian:
+  r['death_place_uncertain']=death_flag(r)
+  r['destination_coords']=b.get('coords') if b and not r['death_place_uncertain'] else None
+  r['mapping_reason']='Matched existing place repertory' if r['destination_coords'] else 'No unambiguous coordinate match in the existing repertory'
+  supplied=parse_coords(rawcell(r,'AD')) if r['corpus']=='Pontebba' else None
+  coordinate_flag=any(c+str(r['row']) in r['highlighted_cells'].split('; ') for c in ['AD','AG'])
+  geocoded_name=rawcell(r,'AG') if supplied else None
+  if supplied and not coordinate_flag:
+   r['destination_coords']=supplied;r['mapping_reason']='Coordinates supplied in original death record (AD)'
+   if r['death_place_uncertain']:r['mapping_reason']+='; place name/region flagged in source'
+  elif not r['destination_coords'] and not r['death_place_uncertain']:
+   candidates=source_locations.get((norm(destination),norm(r['current_country'])),{})
+   if len(candidates)==1:
+    coords,geocoded_name=next(iter(candidates.items()));r['destination_coords']=list(coords);r['mapping_reason']='Exact locality and country matched to unique existing source coordinates'
+   elif len(candidates)>1:r['mapping_reason']='Several source coordinates for this locality; identification requires review'
+  if not r['destination_coords'] and r['death_place_uncertain']:r['mapping_reason']='Death locality or its coordinates flagged for review in the source'
+  if r['destination_coords']:
+   # Prefer the source's geocoded locality when the broad historical name is ambiguous.
+   exact=match(str(geocoded_name),r['current_country']) if geocoded_name else None
+   if exact and exact.get('coords')==r['destination_coords']:
+    r['destination_id']=exact['id'];r['destination_label']=exact['label']
+   elif not b or b.get('coords')!=r['destination_coords']:
+    r['destination_id']='geocoded:'+','.join(str(v) for v in r['destination_coords']);r['destination_label']=destination
  if r.get('origin_correction_source'):r['origin_basis']='User-supplied simplified origin (column D); not necessarily birthplace'
  age=None
  try:age=float(r['age_years'])
@@ -78,7 +124,7 @@ for r in archive['records']:
  same=a and b and a['id']==b['id']
  locally_born=child and (same or (not italian and baby and bool(re.search(r'date of birth',r['notes'],re.I))))
  r['life_stage']='Child born at recorded destination' if locally_born else 'Child / infant (under 18)' if child else 'Adult (18+)' if age is not None and age>=18 else 'Age unknown'
- if r['uncertain']:r['destination_id']='uncertain:'+r['record_id']
+ if r.get('death_place_uncertain',r['uncertain']):r['destination_id']='uncertain:'+r['record_id']
  r['destination_usable']=bool(destination) and not bool(re.search(r'newborn|infant|young child|not applicable|not recorded|\(1912\);',destination,re.I))
  r['surname_key']=norm(r['surname'])
  occ=norm(r['occupation'])
@@ -103,7 +149,8 @@ home=(ROOT/'v3-index.html').read_text(encoding='utf-8')
 for url,local in [('https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css','maplibre-gl.css'),('https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js','maplibre-gl.js'),('https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js','leaflet-maplibre-gl.js'),('https://unpkg.com/vis-network@9.1.9/dist/vis-network.min.js','vis-network.min.js')]:home=home.replace(url,'december-2026/assets/'+local)
 home=home.replace('Source collections and destinations','Origins and destinations across sources').replace('Only destinations / surnames attested in multiple sources','Only links involving shared places / surnames')
 home=home.replace('Its links connect the collection (or a surname) to recorded workplaces and residences.','Its links connect the recorded or simplified origin to a workplace/residence; in the surname view, they connect a surname to that locality.')
-for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=place-network-1"')
+home=re.sub(r'<p><strong>What does Transylvania mean here\?</strong>.*?</p>','',home,flags=re.S)
+for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=death-coordinates-1"')
 (DOC/'index.html').write_text(home,encoding='utf-8')
 print('Records',len(records),'mapped death records',sum(bool(r['destination_coords']) for r in records if r['corpus']!='Transylvania'))
 print('Cross-source named-relative candidates',len(family_candidates))

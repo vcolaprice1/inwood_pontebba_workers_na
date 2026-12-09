@@ -51,6 +51,11 @@ drawMap=function(){
  $('regions').innerHTML='<table><tr><th>Recorded region</th><th>Pontebba</th><th>Dogna</th><th>Moggio Udinese</th><th>Total</th></tr>'+Object.entries(counts).sort((a,b)=>Object.values(b[1]).reduce((s,v)=>s+v,0)-Object.values(a[1]).reduce((s,v)=>s+v,0)).map(([k,c])=>'<tr><td>'+esc(k)+'</td>'+['Pontebba','Dogna','Moggio'].map(s=>'<td>'+(c[s]||0)+'</td>').join('')+'<td>'+Object.values(c).reduce((s,v)=>s+v,0)+'</td></tr>').join('')+'</table><details class="unmapped"><summary><strong>Unmapped evidence</strong></summary><p>These records have no reliable destination coordinates or contain an uncertain place identification. They remain in the totals but are not drawn as points on the map.</p><p>Click a reference below to open its original fields in “Records supporting your selection”, then check the place name, notes and source reference.</p>'+rs.filter(r=>!r.destination_coords).map(r=>'<button data-record="'+r.record_id+'">'+esc(r.record_id+': '+r.destination)+'</button> ').join('')+'</details>';
  $('regions').querySelectorAll('[data-record]').forEach(b=>b.onclick=()=>showRecords([b.dataset.record]));
 };
+const drawMapWithSourceCoordinates=drawMap;
+drawMap=function(){drawMapWithSourceCoordinates();
+ $('regions').querySelectorAll('[data-record]').forEach(button=>{const r=recordIndex[button.dataset.record];if(r?.mapping_reason){button.title=r.mapping_reason;const reason=document.createElement('span');reason.className='small';reason.textContent=' — '+r.mapping_reason;button.after(reason);}});
+ mapMarkers.filter(m=>!m.municipal).forEach(m=>{const rs=filtered.filter(r=>r.destination_id===m.id);if(rs.some(r=>r.death_place_uncertain)){m.marker.setStyle({color:'#a46b00',dashArray:'3 3',weight:2.5});m.marker.bindTooltip(esc(rs[0].destination_label)+' — source-supplied coordinates; place identification flagged');}});
+};
 drawGraph=function(){
  const mode=$('mode').value,shared=$('shared').checked,min=Math.max(1,Number($('weight').value)||1),ns=new Map(),es=new Map(),sources=new Map();
  const eligible=filtered.filter(r=>r.destination_usable&&(mode==='surname'?r.surname_key:r.origin&&!/^(not recorded|unknown|not applicable|\?)$/i.test(r.origin.trim())));

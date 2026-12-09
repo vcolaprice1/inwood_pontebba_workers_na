@@ -1,5 +1,9 @@
 # Version 3: source collections, death destinations and cross-source associations
 
+## Death-coordinate recovery
+
+The map now reads the explicit death coordinates from the retained Pontebba source fields (AD), preferring the geocoded locality (AG) when a broad historical name matches several locations. Birthplace uncertainty no longer suppresses an independently located death place. A single unflagged locality/country coordinate in the source can also be reused for exact matching records. No new external geocoding is introduced. Coordinates whose own source cells are flagged remain excluded; three records with unflagged supplied coordinates but flagged locality identification are shown with a dashed ochre border and warning. Each unmapped record exposes a specific mapping reason. This recovers 73 previously omitted records, bringing mapped death records from 439 to 512; 228 usable death records still have no accepted coordinates. The explanatory Transylvania paragraph below the graphs has been removed.
+
 ## Place-to-place network revision
 
 The main network now connects analytical origins to destinations directly. Both endpoint roles use the same `place:` namespace and reconciled locality identifiers, so a locality can receive and originate links from multiple collections. Source collections are edge attributes only. Unreconciled/uncertain place identifiers remain separate rather than merging uncertain homonyms. Missing/non-geographic origins are excluded from this network, but their records remain in the dataset and surname view. Same-place loops are explicitly labelled non-movements.
