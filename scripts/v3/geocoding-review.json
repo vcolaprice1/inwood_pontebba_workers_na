@@ -1,0 +1,4119 @@
+[
+  {
+    "record_ids": [
+      "Moggio-9"
+    ],
+    "field": "destination",
+    "identified_name": "Magnano in Riviera",
+    "coordinates": [
+      46.2313297,
+      13.1767687
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179198"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-11"
+    ],
+    "field": "destination",
+    "identified_name": "Arnoldstein",
+    "coordinates": [
+      46.548718,
+      13.7071246
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106122"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-12"
+    ],
+    "field": "destination",
+    "identified_name": "Hieflau",
+    "coordinates": [
+      47.6070992,
+      14.7443848
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Liezen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/201839673"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-13"
+    ],
+    "field": "destination",
+    "identified_name": "Zhlobin",
+    "coordinates": [
+      52.8909181,
+      30.0368186
+    ],
+    "country_code": "by",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [[\"Homel'\", 'Žlobin']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/5598358"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-16"
+    ],
+    "field": "destination",
+    "identified_name": "Versbichl",
+    "coordinates": [
+      47.532901,
+      14.3258639
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Liezen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240093126"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-18"
+    ],
+    "field": "destination",
+    "identified_name": "Trasaghis",
+    "coordinates": [
+      46.2821797,
+      13.0754453
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179106"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-19"
+    ],
+    "field": "destination",
+    "identified_name": "Vordernberg",
+    "coordinates": [
+      47.4883966,
+      14.9940399
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Leoben']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/49970"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-23"
+    ],
+    "field": "destination",
+    "identified_name": "Bad Goisern am Hallstättersee",
+    "coordinates": [
+      47.6408949,
+      13.61648
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Alta Austria', 'Gmunden']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/546231"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-25",
+      "Moggio-27",
+      "Moggio-112"
+    ],
+    "field": "destination",
+    "identified_name": "Amaro",
+    "coordinates": [
+      46.3740306,
+      13.0953599
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', 'Carnia']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179286"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-26"
+    ],
+    "field": "destination",
+    "identified_name": "Tainach",
+    "coordinates": [
+      46.6353811,
+      14.5392904
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Völkermarkt']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240084900"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-34"
+    ],
+    "field": "destination",
+    "identified_name": "Polcenigo",
+    "coordinates": [
+      46.0306995,
+      12.5016263
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179102"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-35"
+    ],
+    "field": "destination",
+    "identified_name": "Ostbach",
+    "coordinates": [
+      47.3587151,
+      11.134175
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Tirolo', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/2422741707"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-36"
+    ],
+    "field": "destination",
+    "identified_name": "Bruckmühl",
+    "coordinates": [
+      47.8828325,
+      11.914614
+    ],
+    "country_code": "de",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Baviera', 'Alta Baviera']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2190662"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-37",
+      "Dogna-73"
+    ],
+    "field": "destination",
+    "identified_name": "Celje",
+    "coordinates": [
+      46.2293889,
+      15.2616828
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Savinjska', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/30483320"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-38"
+    ],
+    "field": "destination",
+    "identified_name": "Landl",
+    "coordinates": [
+      47.6474826,
+      14.7777165
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Liezen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3841990"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-41"
+    ],
+    "field": "destination",
+    "identified_name": "Zolochiv",
+    "coordinates": [
+      49.8056522,
+      24.8988858
+    ],
+    "country_code": "ua",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Leopoli', 'Zoločiv']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/7992888"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-44"
+    ],
+    "field": "destination",
+    "identified_name": "Knittelfeld",
+    "coordinates": [
+      47.2147399,
+      14.8297233
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Murtal']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3887065"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-45"
+    ],
+    "field": "destination",
+    "identified_name": "Steinakirchen am Forst",
+    "coordinates": [
+      48.0674438,
+      15.0488188
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Bassa Austria', 'Scheibbs']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/129607"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-46"
+    ],
+    "field": "destination",
+    "identified_name": "Feldkirchen in Kärnten",
+    "coordinates": [
+      46.7229178,
+      14.0964965
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Feldkirchen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106206"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-47",
+      "Moggio-111",
+      "Moggio-120",
+      "Moggio-146",
+      "Dogna-85"
+    ],
+    "field": "destination",
+    "identified_name": "Sofia",
+    "coordinates": [
+      42.6977028,
+      23.3217359
+    ],
+    "country_code": "bg",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/4283101"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-49"
+    ],
+    "field": "destination",
+    "identified_name": "Caserta",
+    "coordinates": [
+      41.0720517,
+      14.3312907
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Campania', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/41056"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-50"
+    ],
+    "field": "destination",
+    "identified_name": "Važec",
+    "coordinates": [
+      49.059109,
+      19.9814759
+    ],
+    "country_code": "sk",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Žilina', 'Liptovský Mikuláš']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2169298"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-53"
+    ],
+    "field": "destination",
+    "identified_name": "Aflenz Kurort",
+    "coordinates": [
+      47.5438784,
+      15.2386756
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck an der Mur']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/148389059"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-55"
+    ],
+    "field": "destination",
+    "identified_name": "Schela Cladovei",
+    "coordinates": [
+      44.6283647,
+      22.6134261
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Mehedinți', 'Drobeta-Turnu Severin']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/460204724"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-56",
+      "Moggio-101"
+    ],
+    "field": "destination",
+    "identified_name": "Neuhaus",
+    "coordinates": [
+      46.6428848,
+      14.8873265
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Völkermarkt']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/313463"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-57"
+    ],
+    "field": "destination",
+    "identified_name": "Feistritz im Rosental",
+    "coordinates": [
+      46.5231129,
+      14.1691062
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Klagenfurt-Land']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/357370"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-58"
+    ],
+    "field": "destination",
+    "identified_name": "Ouled Rahmoun",
+    "coordinates": [
+      36.1788485,
+      6.701422
+    ],
+    "country_code": "dz",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Costantina', 'El Khroub']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/4437575"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-60"
+    ],
+    "field": "destination",
+    "identified_name": "Fluntern",
+    "coordinates": [
+      47.3767769,
+      8.5587745
+    ],
+    "country_code": "ch",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Zurigo', 'Zurigo']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1700586"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-62",
+      "Dogna-40"
+    ],
+    "field": "destination",
+    "identified_name": "Kapfenberg",
+    "coordinates": [
+      47.4405481,
+      15.2901669
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck-Mürzzuschlag']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3912402"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-63"
+    ],
+    "field": "destination",
+    "identified_name": "Gräbern",
+    "coordinates": [
+      46.9071771,
+      14.8234372
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Wolfsberg']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1029854896"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-64"
+    ],
+    "field": "destination",
+    "identified_name": "Leutschach an der Weinstraße",
+    "coordinates": [
+      46.66735,
+      15.4681947
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Leibnitz']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3820032"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-65"
+    ],
+    "field": "destination",
+    "identified_name": "Sankt Marein im Mürztal",
+    "coordinates": [
+      47.4419748,
+      15.3648695
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck-Mürzzuschlag']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3906361"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-66",
+      "Moggio-117"
+    ],
+    "field": "destination",
+    "identified_name": "Trofaiach",
+    "coordinates": [
+      47.4251065,
+      15.0065515
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Leoben']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2661048"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-68"
+    ],
+    "field": "destination",
+    "identified_name": "Miskolc",
+    "coordinates": [
+      48.1030643,
+      20.7900429
+    ],
+    "country_code": "hu",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Ungheria Settentrionale', 'Borsod-Abaúj-Zemplén']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1440895"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-69",
+      "Dogna-9",
+      "Dogna-35"
+    ],
+    "field": "destination",
+    "identified_name": "Leoben",
+    "coordinates": [
+      47.3805128,
+      15.0947756
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Leoben']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/49984"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-70",
+      "Moggio-125"
+    ],
+    "field": "destination",
+    "identified_name": "Finkenstein am Faaker See",
+    "coordinates": [
+      46.5659297,
+      13.8713597
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Villach-Land']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106114"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-72",
+      "Moggio-84",
+      "Moggio-102",
+      "Moggio-103",
+      "Moggio-104",
+      "Moggio-105",
+      "Moggio-204",
+      "Moggio-205",
+      "Dogna-111"
+    ],
+    "field": "destination",
+    "identified_name": "Tiffen",
+    "coordinates": [
+      46.7079623,
+      14.0589226
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Feldkirchen'], ['Carinzia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/598838561"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-73"
+    ],
+    "field": "destination",
+    "identified_name": "Cacak",
+    "coordinates": [
+      43.8914332,
+      20.3491624
+    ],
+    "country_code": "rs",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Serbia Centrale', 'Moravica']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/8055886"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-75"
+    ],
+    "field": "destination",
+    "identified_name": "Buchach",
+    "coordinates": [
+      49.0630503,
+      25.389969
+    ],
+    "country_code": "ua",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [[\"Ternopil'\", 'Čortkiv']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2697563"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-76"
+    ],
+    "field": "destination",
+    "identified_name": "Mürzzuschlag",
+    "coordinates": [
+      47.6053538,
+      15.6723805
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck-Mürzzuschlag']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3908721"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-77",
+      "Moggio-137"
+    ],
+    "field": "destination",
+    "identified_name": "Radlje ob Dravi",
+    "coordinates": [
+      46.5902289,
+      15.2501134
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1676294"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-78"
+    ],
+    "field": "destination",
+    "identified_name": "Laipacco",
+    "coordinates": [
+      46.1502248,
+      13.2153676
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address. Notification explicitly issued by the municipality of Tricesimo.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1604956061"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-79"
+    ],
+    "field": "destination",
+    "identified_name": "Muscoli",
+    "coordinates": [
+      45.8405874,
+      13.3320377
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/523339035"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-80"
+    ],
+    "field": "destination",
+    "identified_name": "Spittal an der Drau",
+    "coordinates": [
+      46.7982211,
+      13.4963308
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Spittal an der Drau']]. Coordinates represent a locality, not an exact death address. Source country Italia conflicts with the named municipality and Carinthia/Spittal district; reviewed modern country is Austria.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/108847"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-82"
+    ],
+    "field": "destination",
+    "identified_name": "Brăila",
+    "coordinates": [
+      45.2716092,
+      27.9742932
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Muntenia', 'Brăila']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/7509955"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-85"
+    ],
+    "field": "destination",
+    "identified_name": "Železná Ruda",
+    "coordinates": [
+      49.1374249,
+      13.2350287
+    ],
+    "country_code": "cz",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Plzeň', 'Klatovy']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/438302"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-90"
+    ],
+    "field": "destination",
+    "identified_name": "Massawa",
+    "coordinates": [
+      15.6031828,
+      39.4636974
+    ],
+    "country_code": "er",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Mar Rosso Settentrionale', 'Massaua']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/288517213"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-92"
+    ],
+    "field": "destination",
+    "identified_name": "Počitelj",
+    "coordinates": [
+      43.1345841,
+      17.7319573
+    ],
+    "country_code": "ba",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Erzegovina-Narenta', 'Čapljina']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/416898221"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-94"
+    ],
+    "field": "destination",
+    "identified_name": "Deutschlandsberg",
+    "coordinates": [
+      46.8146272,
+      15.2137799
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Deutschlandsberg']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3778257"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-97"
+    ],
+    "field": "destination",
+    "identified_name": "Portogruaro",
+    "coordinates": [
+      45.7577387,
+      12.7691166
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Veneto', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/45870"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-106"
+    ],
+    "field": "destination",
+    "identified_name": "Yambol",
+    "coordinates": [
+      42.483935,
+      26.5105553
+    ],
+    "country_code": "bg",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Jambol', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/31058176"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-107",
+      "Moggio-133"
+    ],
+    "field": "destination",
+    "identified_name": "Târgu Jiu",
+    "coordinates": [
+      45.0422947,
+      23.2728118
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Oltenia', 'Gorj']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/9717305"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-108"
+    ],
+    "field": "destination",
+    "identified_name": "Caporiacco",
+    "coordinates": [
+      46.1446958,
+      13.0914888
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1329738846"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-110"
+    ],
+    "field": "destination",
+    "identified_name": "Segnacco",
+    "coordinates": [
+      46.2028481,
+      13.2148134
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1465067637"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-113"
+    ],
+    "field": "destination",
+    "identified_name": "Caneva",
+    "coordinates": [
+      46.4090707,
+      13.0016345
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', 'Carnia']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/298240038"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-115"
+    ],
+    "field": "destination",
+    "identified_name": "Metnitz",
+    "coordinates": [
+      46.9972209,
+      14.1339456
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Sankt Veit an der Glan']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/105920"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-116"
+    ],
+    "field": "destination",
+    "identified_name": "Chiavenna",
+    "coordinates": [
+      46.3200662,
+      9.4007426
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Lombardia', 'Sondrio']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/47116"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-119"
+    ],
+    "field": "destination",
+    "identified_name": "Fidenza",
+    "coordinates": [
+      44.866522,
+      10.0611939
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Emilia Romagna', 'Parma']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/43602"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-121"
+    ],
+    "field": "destination",
+    "identified_name": "Daruvar",
+    "coordinates": [
+      45.5928272,
+      17.2237617
+    ],
+    "country_code": "hr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Bjelovar e Bilogora', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/19450548"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-122",
+      "Moggio-138"
+    ],
+    "field": "destination",
+    "identified_name": "Resiutta",
+    "coordinates": [
+      46.393086,
+      13.218578
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', 'Canale del Ferro']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179165"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-123",
+      "Moggio-226",
+      "Dogna-87"
+    ],
+    "field": "destination",
+    "identified_name": "Bruck an der Mur",
+    "coordinates": [
+      47.4121987,
+      15.2721668
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck-Mürzzuschlag'], ['Stiria', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3904390"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-126"
+    ],
+    "field": "destination",
+    "identified_name": "Constanța",
+    "coordinates": [
+      44.1767161,
+      28.6507598
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Dubrigia', 'Costanza']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/10487782"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-128"
+    ],
+    "field": "destination",
+    "identified_name": "Jaffa",
+    "coordinates": [
+      32.0443395,
+      34.7509908
+    ],
+    "country_code": "il",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Tel Aviv', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2589843"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-132"
+    ],
+    "field": "destination",
+    "identified_name": "Asmara",
+    "coordinates": [
+      15.3389667,
+      38.9326763
+    ],
+    "country_code": "er",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/5621920820"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-134",
+      "Moggio-171",
+      "Moggio-175"
+    ],
+    "field": "destination",
+    "identified_name": "Athens",
+    "coordinates": [
+      37.9755648,
+      23.7348324
+    ],
+    "country_code": "gr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/441183"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-135"
+    ],
+    "field": "destination",
+    "identified_name": "Ptuj",
+    "coordinates": [
+      46.4198096,
+      15.8717378
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Oltredrava', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/35526498"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-139"
+    ],
+    "field": "destination",
+    "identified_name": "Glarus",
+    "coordinates": [
+      47.0422116,
+      9.0674041
+    ],
+    "country_code": "ch",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Glarona', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1683142"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-140",
+      "Moggio-150",
+      "Moggio-163",
+      "Dogna-109",
+      "Dogna-120"
+    ],
+    "field": "destination",
+    "identified_name": "Zurich",
+    "coordinates": [
+      47.3744489,
+      8.5410422
+    ],
+    "country_code": "ch",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', ''], ['Zurigo', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1682248"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-142",
+      "Moggio-220",
+      "Moggio-224"
+    ],
+    "field": "destination",
+    "identified_name": "Obodnica Donja",
+    "coordinates": [
+      44.6116807,
+      18.6398499
+    ],
+    "country_code": "ba",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Tuzla', 'Tuzla']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1437792295"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-144",
+      "Moggio-217",
+      "Dogna-98",
+      "Dogna-114"
+    ],
+    "field": "destination",
+    "identified_name": "Bucharest",
+    "coordinates": [
+      44.4361414,
+      26.102684
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/377733"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-153"
+    ],
+    "field": "destination",
+    "identified_name": "Villach",
+    "coordinates": [
+      46.6167284,
+      13.8500268
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106163"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-154"
+    ],
+    "field": "destination",
+    "identified_name": "Lamia",
+    "coordinates": [
+      38.8993832,
+      22.433582
+    ],
+    "country_code": "gr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/286542728"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-155"
+    ],
+    "field": "destination",
+    "identified_name": "Zammelsberg",
+    "coordinates": [
+      46.8293248,
+      14.1543023
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Sankt Veit and der Glan']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240030139"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-156"
+    ],
+    "field": "destination",
+    "identified_name": "Krumpendorf am Wörthersee",
+    "coordinates": [
+      46.6257965,
+      14.2145188
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Klagenfurt Land']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/105933"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-158"
+    ],
+    "field": "destination",
+    "identified_name": "Waltendorf",
+    "coordinates": [
+      47.0677409,
+      15.4771718
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Graz']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/102614"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-159"
+    ],
+    "field": "destination",
+    "identified_name": "Schalkendorf",
+    "coordinates": [
+      48.8334871,
+      7.5629084
+    ],
+    "country_code": "fr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Grand Est', 'Basso Reno']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1163652"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-160"
+    ],
+    "field": "destination",
+    "identified_name": "Edessa",
+    "coordinates": [
+      40.8008523,
+      22.0503508
+    ],
+    "country_code": "gr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Macedonia Centrale', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/130167081"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-161",
+      "Moggio-167"
+    ],
+    "field": "destination",
+    "identified_name": "Klein Sankt Paul",
+    "coordinates": [
+      46.8520078,
+      14.5883434
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Sankt Veit and der Glan']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/105572"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-162"
+    ],
+    "field": "destination",
+    "identified_name": "Foggia",
+    "coordinates": [
+      41.4620482,
+      15.5432595
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Puglia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/41243"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-166"
+    ],
+    "field": "destination",
+    "identified_name": "Thörl",
+    "coordinates": [
+      47.5183601,
+      15.2197291
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck-Mürzzuschlag']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3906328"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-169",
+      "Moggio-206"
+    ],
+    "field": "destination",
+    "identified_name": "Villach",
+    "coordinates": [
+      46.6167284,
+      13.8500268
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106163"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-170"
+    ],
+    "field": "destination",
+    "identified_name": "Perast",
+    "coordinates": [
+      42.4862681,
+      18.6988592
+    ],
+    "country_code": "me",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', 'Cattaro']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/48069998"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-173"
+    ],
+    "field": "destination",
+    "identified_name": "Campolaro",
+    "coordinates": [
+      46.4075167,
+      13.3070591
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', 'Canale del Ferro']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/12997351880"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-176",
+      "Moggio-223"
+    ],
+    "field": "destination",
+    "identified_name": "Bihać",
+    "coordinates": [
+      44.8146563,
+      15.86896
+    ],
+    "country_code": "ba",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', 'Una-Sana'], ['Una-Sana', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/13473176"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-177"
+    ],
+    "field": "destination",
+    "identified_name": "Genoa",
+    "coordinates": [
+      44.40726,
+      8.9338624
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Liguria', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/44875"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-179"
+    ],
+    "field": "destination",
+    "identified_name": "Niš",
+    "coordinates": [
+      43.3211301,
+      21.8959232
+    ],
+    "country_code": "rs",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Serbia centrale', 'Nišava']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/11538321"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-180"
+    ],
+    "field": "destination",
+    "identified_name": "Istanbul",
+    "coordinates": [
+      41.006381,
+      28.9758715
+    ],
+    "country_code": "tr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Marmara', 'Istanbul']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1882099475"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-181"
+    ],
+    "field": "destination",
+    "identified_name": "Tunis",
+    "coordinates": [
+      36.8002068,
+      10.1857757
+    ],
+    "country_code": "tn",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/8896976"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-182"
+    ],
+    "field": "destination",
+    "identified_name": "Bela Voda",
+    "coordinates": [
+      43.2214352,
+      21.5482263
+    ],
+    "country_code": "rs",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Toplica', 'Prokuplje']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/6970242"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-183"
+    ],
+    "field": "destination",
+    "identified_name": "Lissone",
+    "coordinates": [
+      45.6107705,
+      9.2408409
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Lombardia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/45467"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-184"
+    ],
+    "field": "destination",
+    "identified_name": "Braunau am Inn",
+    "coordinates": [
+      48.2534159,
+      13.0397862
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Alta Austria', 'Braunau am Inn']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/86330"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-186"
+    ],
+    "field": "destination",
+    "identified_name": "Ebersdorf",
+    "coordinates": [
+      47.1988466,
+      15.961603
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Hartberg-Fürstenfeld']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/37358"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-187"
+    ],
+    "field": "destination",
+    "identified_name": "Burgruine Prägrad",
+    "coordinates": [
+      46.6912103,
+      14.0775718
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Feldkirchen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/way/507581632"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-188"
+    ],
+    "field": "destination",
+    "identified_name": "Tschwarzen",
+    "coordinates": [
+      46.7337483,
+      14.1160019
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Feldkirchen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240085802"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-189",
+      "Dogna-93"
+    ],
+    "field": "destination",
+    "identified_name": "Pernegg an der Mur",
+    "coordinates": [
+      47.3594682,
+      15.3445055
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck-Mürzzuschlag']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/35086"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-190"
+    ],
+    "field": "destination",
+    "identified_name": "Venzone",
+    "coordinates": [
+      46.3337685,
+      13.1393483
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179252"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-191"
+    ],
+    "field": "destination",
+    "identified_name": "Heilbronn",
+    "coordinates": [
+      49.142291,
+      9.218655
+    ],
+    "country_code": "de",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Baden-Württemberg', 'Stoccarda']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/62751"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-193",
+      "Dogna-116",
+      "Dogna-117"
+    ],
+    "field": "destination",
+    "identified_name": "Scheifling",
+    "coordinates": [
+      47.1502827,
+      14.4100976
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Murau']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3865114"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-194",
+      "Moggio-215"
+    ],
+    "field": "destination",
+    "identified_name": "Ruse",
+    "coordinates": [
+      43.8480413,
+      25.9542057
+    ],
+    "country_code": "bg",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', 'Ruse'], ['Ruse', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/12629299"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-196"
+    ],
+    "field": "destination",
+    "identified_name": "Sankt Urban",
+    "coordinates": [
+      46.7502901,
+      14.168588
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Feldkirchen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106215"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-197"
+    ],
+    "field": "destination",
+    "identified_name": "Kirchbach",
+    "coordinates": [
+      46.6405556,
+      13.1869444
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Hermagor']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/377696"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-198",
+      "Dogna-101"
+    ],
+    "field": "destination",
+    "identified_name": "Langenwang",
+    "coordinates": [
+      47.5678089,
+      15.6222548
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bruck-Mürzzuschlag']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/50983"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-200"
+    ],
+    "field": "destination",
+    "identified_name": "Mengeš",
+    "coordinates": [
+      46.1632408,
+      14.5632057
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Slovenia centrale', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1675867"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-202"
+    ],
+    "field": "destination",
+    "identified_name": "Rottenmann",
+    "coordinates": [
+      47.524226,
+      14.3585643
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Liezen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3848706"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-203"
+    ],
+    "field": "destination",
+    "identified_name": "Pakrac",
+    "coordinates": [
+      45.4341899,
+      17.1999511
+    ],
+    "country_code": "hr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Požega e Slavonia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/19475544"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-207"
+    ],
+    "field": "destination",
+    "identified_name": "Maribor",
+    "coordinates": [
+      46.5576439,
+      15.6455854
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Oltredrava', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/36667529"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-209"
+    ],
+    "field": "destination",
+    "identified_name": "Glanegg",
+    "coordinates": [
+      46.7150055,
+      14.2109604
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Feldkirchen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106213"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-212",
+      "Moggio-213"
+    ],
+    "field": "destination",
+    "identified_name": "Opatija",
+    "coordinates": [
+      45.3384526,
+      14.3089991
+    ],
+    "country_code": "hr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Litoraneo-montana', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/18786913"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-214"
+    ],
+    "field": "destination",
+    "identified_name": "Resistencia",
+    "coordinates": [
+      -27.4511077,
+      -58.9865196
+    ],
+    "country_code": "ar",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Chaco', 'San Fernando']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1572779"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-221"
+    ],
+    "field": "destination",
+    "identified_name": "Vitez",
+    "coordinates": [
+      44.1507747,
+      17.7915356
+    ],
+    "country_code": "ba",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Bosnia Centrale', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/251286005"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-225"
+    ],
+    "field": "destination",
+    "identified_name": "Offenburg",
+    "coordinates": [
+      48.4695984,
+      7.9429235
+    ],
+    "country_code": "de",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Baden-Württemberg', 'Friburgo in Brisgovia']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/452988"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-228"
+    ],
+    "field": "destination",
+    "identified_name": "Pöls",
+    "coordinates": [
+      47.2208788,
+      14.5861141
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Murtal']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/170442422"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-6"
+    ],
+    "field": "destination",
+    "identified_name": "Bogovadja",
+    "coordinates": [
+      44.3279219,
+      20.2008667
+    ],
+    "country_code": "rs",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Kolubara', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/8672889"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-8"
+    ],
+    "field": "destination",
+    "identified_name": "Gaeta",
+    "coordinates": [
+      41.218312,
+      13.56281
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Lazio', 'Latina']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/41173"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-10"
+    ],
+    "field": "destination",
+    "identified_name": "Micheldorf",
+    "coordinates": [
+      46.914433,
+      14.4266404
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Sankt Veit an der Glan']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/105557"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-11",
+      "Dogna-86",
+      "Dogna-91"
+    ],
+    "field": "destination",
+    "identified_name": "Liemberg",
+    "coordinates": [
+      46.7512499,
+      14.2331965
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Sankt Veit an der Glan']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240059352"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-13"
+    ],
+    "field": "destination",
+    "identified_name": "Tuchów",
+    "coordinates": [
+      49.895219,
+      21.0538362
+    ],
+    "country_code": "pl",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Piccola Polonia', 'Tarnów']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2882316"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-14",
+      "Dogna-27"
+    ],
+    "field": "destination",
+    "identified_name": "Ettendorf",
+    "coordinates": [
+      46.671843,
+      14.9486041
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Wolfsberg']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240108616"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-16"
+    ],
+    "field": "destination",
+    "identified_name": "Gmünd in Kärnten",
+    "coordinates": [
+      46.9065611,
+      13.5359844
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Spittal an der Drau']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/409587"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-18"
+    ],
+    "field": "destination",
+    "identified_name": "Stall",
+    "coordinates": [
+      46.8866446,
+      13.0343034
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Spittal an der Drau']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/387667"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-21"
+    ],
+    "field": "destination",
+    "identified_name": "Deutsch-Griffen",
+    "coordinates": [
+      46.8548989,
+      14.0742413
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Sankt Veit an der Glan']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/105919"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-22"
+    ],
+    "field": "destination",
+    "identified_name": "Schüttbach",
+    "coordinates": [
+      46.7789433,
+      13.4985836
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Spittal an der Drau']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240046847"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-25",
+      "Dogna-68"
+    ],
+    "field": "destination",
+    "identified_name": "Eisenerz",
+    "coordinates": [
+      47.5420788,
+      14.8857099
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Leoben']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/49971"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-26"
+    ],
+    "field": "destination",
+    "identified_name": "Göß",
+    "coordinates": [
+      47.362206,
+      15.0965162
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Leoben']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240100102"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-31"
+    ],
+    "field": "destination",
+    "identified_name": "Martijanec",
+    "coordinates": [
+      46.2667778,
+      16.5423856
+    ],
+    "country_code": "hr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Varaždin', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/19002691"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-32"
+    ],
+    "field": "destination",
+    "identified_name": "Gams",
+    "coordinates": [
+      47.2781637,
+      15.2831292
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Bezirk Graz-Umgebung']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240052207"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-33"
+    ],
+    "field": "destination",
+    "identified_name": "Slovenj Gradec",
+    "coordinates": [
+      46.509144,
+      15.0790677
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/64001817"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-36",
+      "Dogna-103"
+    ],
+    "field": "destination",
+    "identified_name": "Spittal an der Drau",
+    "coordinates": [
+      46.7982211,
+      13.4963308
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Spittal an der Drau']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/108847"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-37"
+    ],
+    "field": "destination",
+    "identified_name": "Sebeș",
+    "coordinates": [
+      45.9575384,
+      23.5691574
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Transilvania', 'Alba']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/10630983"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-38"
+    ],
+    "field": "destination",
+    "identified_name": "Rădăuți",
+    "coordinates": [
+      47.8461055,
+      25.9181822
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Bukovina', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/10495792"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-39"
+    ],
+    "field": "destination",
+    "identified_name": "Techelsberg am Wörther See",
+    "coordinates": [
+      46.6464364,
+      14.0853314
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Klagenfurt-Land']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/105938"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-44"
+    ],
+    "field": "destination",
+    "identified_name": "Cluj-Napoca",
+    "coordinates": [
+      46.769379,
+      23.5899542
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Transilvania', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3277038"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-46"
+    ],
+    "field": "destination",
+    "identified_name": "Mszana Dolna",
+    "coordinates": [
+      49.6810782,
+      20.0764991
+    ],
+    "country_code": "pl",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Piccola Polonia', 'Limanowa']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2433341"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-47"
+    ],
+    "field": "destination",
+    "identified_name": "Dordolla",
+    "coordinates": [
+      46.4673956,
+      13.1926175
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', 'Canale del Ferro']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/884675942"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-50"
+    ],
+    "field": "destination",
+    "identified_name": "Palermo",
+    "coordinates": [
+      38.1112268,
+      13.3524434
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Sigilia', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/39513"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-52",
+      "Dogna-53"
+    ],
+    "field": "destination",
+    "identified_name": "Siret",
+    "coordinates": [
+      47.952066,
+      26.0718698
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Bucovina', 'Siceava']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/way/75510958"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-54",
+      "Dogna-55",
+      "Dogna-75",
+      "Dogna-83"
+    ],
+    "field": "destination",
+    "identified_name": "Oberzeiring",
+    "coordinates": [
+      47.2511386,
+      14.486749
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Murtal']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240033221"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-64"
+    ],
+    "field": "destination",
+    "identified_name": "Dordolla",
+    "coordinates": [
+      46.4673956,
+      13.1926175
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/884675942"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-65"
+    ],
+    "field": "destination",
+    "identified_name": "Seckau",
+    "coordinates": [
+      47.2818224,
+      14.7937863
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Murtal']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/38622"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-70"
+    ],
+    "field": "destination",
+    "identified_name": "Garanas",
+    "coordinates": [
+      46.7633514,
+      15.1421288
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Deutschlandsberg']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240078422"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-71"
+    ],
+    "field": "destination",
+    "identified_name": "Valvasone",
+    "coordinates": [
+      45.9961488,
+      12.8643951
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/66503077"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-72"
+    ],
+    "field": "destination",
+    "identified_name": "Verkhnia Rozhanka",
+    "coordinates": [
+      48.7816458,
+      23.513421
+    ],
+    "country_code": "ua",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Lviv Oblast', 'Stryi Raion']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/337585994"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-74"
+    ],
+    "field": "destination",
+    "identified_name": "Deutschfeistritz",
+    "coordinates": [
+      47.1990318,
+      15.335976
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Graz-Umgebung']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3799759"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-78"
+    ],
+    "field": "destination",
+    "identified_name": "Šumiac",
+    "coordinates": [
+      48.8401624,
+      20.1298621
+    ],
+    "country_code": "sk",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Banská Bystrica', 'Brezno']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2265951"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-80"
+    ],
+    "field": "destination",
+    "identified_name": "Campoformido",
+    "coordinates": [
+      46.0195268,
+      13.1601994
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Friuli', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179288"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-92"
+    ],
+    "field": "destination",
+    "identified_name": "Öblarn",
+    "coordinates": [
+      47.4611236,
+      13.9909816
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Liezen']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3846702"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-94"
+    ],
+    "field": "destination",
+    "identified_name": "Damascus",
+    "coordinates": [
+      33.5130695,
+      36.3095814
+    ],
+    "country_code": "sy",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Damasco', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1091272140"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-96"
+    ],
+    "field": "destination",
+    "identified_name": "Stift Viktring",
+    "coordinates": [
+      46.5894605,
+      14.2696719
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', '']]. Coordinates represent a locality, not an exact death address. Representative point at the former abbey complex, now used as a school; not evidence of an exact death building.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/357645"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-99"
+    ],
+    "field": "destination",
+    "identified_name": "Eberndorf",
+    "coordinates": [
+      46.6030806,
+      14.6685213
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Völkermarkt']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/67009"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-107"
+    ],
+    "field": "destination",
+    "identified_name": "Köflach",
+    "coordinates": [
+      47.0644882,
+      15.0850032
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Stiria', 'Voitsberg']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3872825"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-112"
+    ],
+    "field": "destination",
+    "identified_name": "Aifersdorf",
+    "coordinates": [
+      46.7183929,
+      13.6252384
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Carinzia', 'Villach Land']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240077576"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-113"
+    ],
+    "field": "destination",
+    "identified_name": "Toulon",
+    "coordinates": [
+      43.1257311,
+      5.9304919
+    ],
+    "country_code": "fr",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['', '']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/35280"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-115"
+    ],
+    "field": "destination",
+    "identified_name": "Roman",
+    "coordinates": [
+      46.92528,
+      26.9284165
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Locality matched against recorded country and administrative context: [['Moldavia', 'Neamț']]. Coordinates represent a locality, not an exact death address.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/10761211"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-90"
+    ],
+    "field": "destination",
+    "identified_name": "Kotlje",
+    "coordinates": [
+      46.5194249,
+      14.9855784
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Matricula explicitly identifies Kotelach as the former name of Kotlje. Historical Carinthia is compatible; current country is Slovenia, not the source value Austria.",
+    "sources": [
+      "https://www.openstreetmap.org/node/2441644887",
+      "https://data.matricula-online.eu/en/slovenia/maribor/kotlje/"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-260"
+    ],
+    "field": "destination",
+    "identified_name": "Marga",
+    "coordinates": [
+      45.5030229,
+      22.5185442
+    ],
+    "country_code": "ro",
+    "status": "probable",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Probable historical identification: Margo/Marga, near Ruszkabanya (Rusca Montana), agrees with the issuing office in the transcript. The named forest Valea Vermei is not located precisely. Modern country Romania; historical Hungary is retained in the source.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/10513826",
+      "https://pdf.bjt.ro/data/Calendarul_Romanului_1900-1945/Calendarul_Romanului_1907_7.713.pdf",
+      "https://www.banater-berglanddeutsche.de/home.php?adm=&id=a13b21c1de"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-17"
+    ],
+    "field": "destination",
+    "identified_name": "Siflitz",
+    "coordinates": [
+      46.7801721,
+      13.3825776
+    ],
+    "country_code": "at",
+    "status": "approximate",
+    "precision": "Settlement / municipality representative point",
+    "reason": "The transcript explicitly places the death in the Alps of Siflitz and burial at St Bartholomew in Lind near Sachsenburg. Siflitz locality represents that area, not the precise alpine death site; source Linz is not Linz in Upper Austria.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240062133",
+      "https://de.wikipedia.org/wiki/Pfarrkirche_Lind_im_Drautal"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-83"
+    ],
+    "field": "destination",
+    "identified_name": "Sanok",
+    "coordinates": [
+      49.5589528,
+      22.21176
+    ],
+    "country_code": "pl",
+    "status": "probable",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Probable transcription Savok = Sanok: Galicia, district/deanery and Przemysl diocese agree. Identification remains provisional pending inspection of the original certificate.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/2906318",
+      "https://pgsa.org/index-for-slownik-geograficzny-towns-and-villages-s/"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-66"
+    ],
+    "field": "destination",
+    "identified_name": "Roveredo",
+    "coordinates": [
+      46.39798,
+      13.24891
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Canal del Ferro context identifies Roveredo near Chiusaforte, not Rovereto in Trentino.",
+    "sources": [
+      "https://mapcarta.com/18683396",
+      "https://www.etpi.fvg.it/media/files/ETPI/attachment/progetto_marmorata.pdf"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-118"
+    ],
+    "field": "destination",
+    "identified_name": "Kannesberg",
+    "coordinates": [
+      47.102222,
+      15.001667
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Historical Kanesberg spelling is attested for Kannesberg in the Salla parish, Styria. Settlement representative point.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Kannesberg",
+      "https://data.matricula-online.eu/de/oesterreich/graz-seckau/salla/"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-42"
+    ],
+    "field": "destination",
+    "identified_name": "Schloßberg",
+    "coordinates": [
+      46.6590151,
+      15.4692637
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Former municipality in Leibnitz, Styria; representative point at the former municipal address, not the Graz mountain.",
+    "sources": [
+      "https://www.suedsteiermark.at/gemeinde-schlossberg/"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-199"
+    ],
+    "field": "destination",
+    "identified_name": "Dřevěné Mlýny",
+    "coordinates": [
+      49.4092883,
+      15.5934978
+    ],
+    "country_code": "cz",
+    "status": "approximate",
+    "precision": "Parish / historical area representative point",
+    "reason": "Historical settlement now absorbed into Jihlava. Approximate representative point at a documented landmark within the former village, not the death building.",
+    "sources": [
+      "https://jam.jihlava.cz/en/object/95-leo-mahler-s-vigogne-wool-spinning-mill",
+      "https://iispp.npu.cz/mis_public/documentDetail.htm?id=1270537"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-49"
+    ],
+    "field": "destination",
+    "identified_name": "Kryvorivnia",
+    "coordinates": [
+      48.174551,
+      24.897527
+    ],
+    "country_code": "ua",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Transliteration reconciled with the recorded Verkhovyna district and Ivano-Frankivsk region. Village representative point.",
+    "sources": [
+      "https://iftourism.com/en/places/krivorivnya"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-24"
+    ],
+    "field": "destination",
+    "identified_name": "Barcice (parish area)",
+    "coordinates": [
+      49.524669,
+      20.651984
+    ],
+    "country_code": "pl",
+    "status": "approximate",
+    "precision": "Parish / historical area representative point",
+    "reason": "Approximate parish-level placement: Barice/Barize agrees with Barcice in the Tarnow diocese and Stary Sacz deanery. The death village transcribed Stora is unresolved; this point is NOT a verified village-level death location.",
+    "sources": [
+      "https://malopolska.szlaki.pttk.pl/2703-pttk-malopolska-barcice",
+      "https://skanoteka.genealodzy.pl/opza-ar64"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-6"
+    ],
+    "field": "origin",
+    "identified_name": "Verzegnis",
+    "coordinates": [
+      46.385147,
+      12.9872016
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179228"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-27"
+    ],
+    "field": "origin",
+    "identified_name": "Monteforte d'Alpone",
+    "coordinates": [
+      45.4172539,
+      11.2836658
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1498841137"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-31"
+    ],
+    "field": "origin",
+    "identified_name": "Collelongo",
+    "coordinates": [
+      41.884856,
+      13.5642859
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/41595"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-81"
+    ],
+    "field": "origin",
+    "identified_name": "Catania",
+    "coordinates": [
+      37.5023612,
+      15.0873718
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/39230"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-110",
+      "Moggio-138",
+      "Moggio-182"
+    ],
+    "field": "origin",
+    "identified_name": "Ovedasso",
+    "coordinates": [
+      46.3995119,
+      13.2293222
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/node/946073545"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-158"
+    ],
+    "field": "origin",
+    "identified_name": "Hart bei Graz",
+    "coordinates": [
+      47.0468304,
+      15.5124018
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/34879"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-183"
+    ],
+    "field": "origin",
+    "identified_name": "Pontecurone",
+    "coordinates": [
+      44.9604747,
+      8.9336093
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/43834"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-26",
+      "Transylvania-27"
+    ],
+    "field": "origin",
+    "identified_name": "Forni di Sopra",
+    "coordinates": [
+      46.4202272,
+      12.5855959
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179114"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-37",
+      "Transylvania-38"
+    ],
+    "field": "origin",
+    "identified_name": "Wörgl",
+    "coordinates": [
+      47.4872718,
+      12.0637633
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/1016862"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-42",
+      "Transylvania-43",
+      "Transylvania-44"
+    ],
+    "field": "origin",
+    "identified_name": "Tuenno",
+    "coordinates": [
+      46.328909,
+      11.022972
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/node/64776685"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-45",
+      "Transylvania-51",
+      "Transylvania-62",
+      "Transylvania-74",
+      "Transylvania-84"
+    ],
+    "field": "origin",
+    "identified_name": "Auronzo di Cadore",
+    "coordinates": [
+      46.5511562,
+      12.4430387
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/47236"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-48",
+      "Transylvania-49",
+      "Transylvania-64"
+    ],
+    "field": "origin",
+    "identified_name": "Montaione",
+    "coordinates": [
+      43.5529373,
+      10.9127727
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/42477"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-50"
+    ],
+    "field": "origin",
+    "identified_name": "Milan",
+    "coordinates": [
+      45.4641943,
+      9.1896346
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/44915"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-52"
+    ],
+    "field": "origin",
+    "identified_name": "Longarone",
+    "coordinates": [
+      46.2683017,
+      12.2385791
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/47047"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-57",
+      "Dogna-62"
+    ],
+    "field": "origin",
+    "identified_name": "Paluzza",
+    "coordinates": [
+      46.5308146,
+      13.0182065
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179193"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-60",
+      "Transylvania-61",
+      "Transylvania-75",
+      "Transylvania-76"
+    ],
+    "field": "origin",
+    "identified_name": "Socchieve",
+    "coordinates": [
+      46.4048368,
+      12.829594
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179156"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-63",
+      "Transylvania-73"
+    ],
+    "field": "origin",
+    "identified_name": "Cerchio",
+    "coordinates": [
+      42.0443328,
+      13.5967537
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/41724"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-68"
+    ],
+    "field": "origin",
+    "identified_name": "Brixen - Bressanone",
+    "coordinates": [
+      46.716413,
+      11.657792
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/47300"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-69"
+    ],
+    "field": "origin",
+    "identified_name": "Cornedo Vicentino",
+    "coordinates": [
+      45.6178612,
+      11.3571262
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/45459"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-218"
+    ],
+    "field": "origin",
+    "identified_name": "Sarajevo",
+    "coordinates": [
+      43.8570713,
+      18.4126147
+    ],
+    "country_code": "ba",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/15445108"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-207"
+    ],
+    "field": "origin",
+    "identified_name": "Košaki",
+    "coordinates": [
+      46.5754547,
+      15.6644379
+    ],
+    "country_code": "si",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/node/1280262947"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-39",
+      "Transylvania-40",
+      "Transylvania-41",
+      "Transylvania-72"
+    ],
+    "field": "origin",
+    "identified_name": "Santa Giustina",
+    "coordinates": [
+      46.1007595,
+      12.0620786
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/46795"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-86"
+    ],
+    "field": "origin",
+    "identified_name": "Favaro Veneto",
+    "coordinates": [
+      45.5046266,
+      12.2820457
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace.",
+    "sources": [
+      "https://www.openstreetmap.org/node/697239111"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-196"
+    ],
+    "field": "origin",
+    "identified_name": "Liemberg",
+    "coordinates": [
+      46.7512499,
+      14.2331965
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin locality identified from source name and administrative context; coordinates are a representative locality point, not an exact birthplace. The full transcript explicitly reads Liemberg; Liebenfels/Sankt Veit in Carinthia, not the two Limberg alternatives suggested by the source note.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240059352"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-30",
+      "Moggio-52"
+    ],
+    "field": "origin",
+    "identified_name": "Dordolla",
+    "coordinates": [
+      46.4673956,
+      13.1926175
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/node/884675942"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-70"
+    ],
+    "field": "origin",
+    "identified_name": "Finkenstein am Faaker See",
+    "coordinates": [
+      46.5659297,
+      13.8713597
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106114"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-120"
+    ],
+    "field": "origin",
+    "identified_name": "Sofia",
+    "coordinates": [
+      42.6977028,
+      23.3217359
+    ],
+    "country_code": "bg",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/4283101"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-130"
+    ],
+    "field": "origin",
+    "identified_name": "Caneva",
+    "coordinates": [
+      46.4090707,
+      13.0016345
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/node/298240038"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-169"
+    ],
+    "field": "origin",
+    "identified_name": "Resiutta",
+    "coordinates": [
+      46.393086,
+      13.218578
+    ],
+    "country_code": "it",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/179165"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-189"
+    ],
+    "field": "origin",
+    "identified_name": "Pernegg an der Mur",
+    "coordinates": [
+      47.3594682,
+      15.3445055
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/35086"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-209"
+    ],
+    "field": "origin",
+    "identified_name": "Glanegg",
+    "coordinates": [
+      46.7150055,
+      14.2109604
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/106213"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-217"
+    ],
+    "field": "origin",
+    "identified_name": "Bucharest",
+    "coordinates": [
+      44.4361414,
+      26.102684
+    ],
+    "country_code": "ro",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/377733"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-116",
+      "Dogna-117"
+    ],
+    "field": "origin",
+    "identified_name": "Scheifling",
+    "coordinates": [
+      47.1502827,
+      14.4100976
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Origin matched to reviewed settlement. For Caneva, the infant record from Tolmezzo and Carnia supports Caneva di Tolmezzo, not the Pordenone municipality.",
+    "sources": [
+      "https://www.openstreetmap.org/relation/3865114"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-189",
+      "Pontebba-190"
+    ],
+    "field": "origin",
+    "identified_name": "Edling",
+    "coordinates": [
+      46.6095763,
+      13.5204125
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement / municipality representative point",
+    "reason": "The source note for Pontebba-189 explicitly locates Edling within Sankt Stefan im Gailtal; the related record shares the same parish and family context.",
+    "sources": [
+      "https://www.openstreetmap.org/node/240100467",
+      "https://de.wikipedia.org/wiki/Sankt_Stefan_im_Gailtal"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-77"
+    ],
+    "field": "origin",
+    "identified_name": "Vuhred",
+    "coordinates": [
+      46.5942732,
+      15.2306458
+    ],
+    "country_code": "si",
+    "status": "probable",
+    "precision": "Settlement / municipality representative point",
+    "reason": "Probable transcription Wurchern/Wurchen = historical Wuchern, modern Vuhred. The Mahrenberg/Radlje parish context supports this nearby locality. Original birth certificate should confirm the reading.",
+    "sources": [
+      "https://www.openstreetmap.org/node/290509491",
+      "https://www.vuhred.net/zanimivosti/PASTORALNA_DEJAVNOST_STEFANA_ZEMLICA_ZUPNIKA_V_VUHREDU_IN_PRI_SV_ANTONU_NA_POHORJU.pdf"
+    ],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-72"
+    ],
+    "field": "origin",
+    "identified_name": "Austria",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Only a country is recorded, not a locality. A country centroid would create a misleading migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-228"
+    ],
+    "field": "origin",
+    "identified_name": "Studena",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Studena is insufficient to distinguish Studena Alta and Studena Bassa; no unique settlement point assigned.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-299"
+    ],
+    "field": "origin",
+    "identified_name": "Birkstadt",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Historical birthplace reading not verified; the Passau/Mittenberg context suggests alternatives but does not establish one.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-315"
+    ],
+    "field": "origin",
+    "identified_name": "Madonna degli Angeli",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Widespread devotional toponym without enough municipality context to identify a unique birthplace.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-339"
+    ],
+    "field": "origin",
+    "identified_name": "Studena",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Studena is insufficient to distinguish Studena Alta and Studena Bassa; no unique settlement point assigned.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-375"
+    ],
+    "field": "origin",
+    "identified_name": "Austria",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Only a country is recorded, not a locality. A country centroid would create a misleading migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-131"
+    ],
+    "field": "origin",
+    "identified_name": "Kappel",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Several Austrian/Slovenian localities share this name; the origin field lacks sufficient district context.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-36"
+    ],
+    "field": "origin",
+    "identified_name": "Gelence – Zernyetelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Factory site within the Gelence area not precisely located. This record has an age-only destination and therefore cannot yield a place-to-place relation.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Transylvania-59"
+    ],
+    "field": "origin",
+    "identified_name": "\"Guggio\", Province of \"Aveno\" (reading uncertain), Italy",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Both locality and province readings are explicitly uncertain; no unique geographic match.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-68"
+    ],
+    "field": "destination",
+    "identified_name": "Piemia",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "No identifiable settlement. Source note itself leaves the reading and Styria attribution uncertain; archival image needs re-reading.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-97"
+    ],
+    "field": "destination",
+    "identified_name": "Humen",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Historical reading and district (Faas Oregni/Oregiri) remain unresolved; the Lavant/Styria context does not identify a unique settlement.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-261"
+    ],
+    "field": "destination",
+    "identified_name": "Herdat Iuravize",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Unresolved historical locality/forest name near Ruszkabanya; a district centre would not identify the death locality.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Pontebba-276"
+    ],
+    "field": "destination",
+    "identified_name": "Nauderhegg",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Source explicitly requires a new photograph; the possible Nograd reading is not a verified identification.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-39"
+    ],
+    "field": "destination",
+    "identified_name": "Pleolye",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Ambiguous archival reading (Pleshge/Pleslge); source notes propose different settlements. Bosnia attribution alone is insufficient.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-61"
+    ],
+    "field": "destination",
+    "identified_name": "Bilek",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Bilek can denote Bileca (Bosnia-Herzegovina) or Bilek in Czechia. Military context suggests the former, but the source flags the country; original certificate required.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-124"
+    ],
+    "field": "destination",
+    "identified_name": "Aussel",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "No country or district is recorded; search results are unrelated roads/stops. Possible Aussee reading is unconfirmed.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-185"
+    ],
+    "field": "destination",
+    "identified_name": "Pezmata",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Anatolian Railway context is available, but this historical spelling cannot yet be tied to a unique settlement.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-211"
+    ],
+    "field": "destination",
+    "identified_name": "Ansee",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "No country or district is recorded; possible Aussee reading remains unconfirmed.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Dogna-67"
+    ],
+    "field": "destination",
+    "identified_name": "Costa da Presa",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Local microtoponym in Canal del Ferro; insufficient evidence to locate the specific site.",
+    "sources": [],
+    "review_date": "2026-12-09"
+  }
+]

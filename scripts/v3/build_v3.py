@@ -146,6 +146,35 @@ for r in archive['records']:
  r['occupation_group']='Forestry / timber' if re.search(r'bosc|forest|woodcutt|sawmill|legnai|carbona|lumber',occ) else 'Construction / stonework' if re.search(r'murator|mason|costruz|construct|tagliapiet|scalpell|stone|edil',occ) else 'Unknown / not applicable' if occ in ['', 'not applicable','not recorded'] else 'Other recorded occupation'
  r['region_group']=r['region'] or ('Not specified (Transylvanian archive)' if not italian else 'Not specified')
  records.append(r)
+# A reviewed gazetteer adds coordinates without changing original workbook fields.
+review_path=ROOT/'geocoding-review.json'
+geocoding_review=json.loads(review_path.read_text(encoding='utf-8')) if review_path.exists() else []
+record_by_id={r['record_id']:r for r in records}
+for entry in geocoding_review:
+ for rid in entry['record_ids']:
+  assert rid in record_by_id, 'Unknown gazetteer record: '+rid
+  r=record_by_id[rid];field=entry['field']
+  r[field+'_geocoding']=entry
+  if entry['coordinates']:
+   lat,lon=entry['coordinates'];assert -90<=lat<=90 and -180<=lon<=180
+   r[field+'_coords']=[lat,lon]
+   # Retain shared place identifiers where already established. Otherwise use
+   # the reviewed locality, not the original misspelling, as the network key.
+   if r[field+'_id'].startswith(('uncertain:','origin:','destination:')):
+    r[field+'_id']='reviewed:'+norm(entry['identified_name'])+':'+entry['country_code']
+   if field=='destination':
+    r['destination_label']=entry['identified_name'];r['mapped_country_code']=entry['country_code']
+    r['mapping_reason']=entry['reason']
+   else:r['origin_mapping_reason']=entry['reason']
+  elif field=='destination' and not r['destination_coords']:r['mapping_reason']=entry['reason']
+  elif field=='origin' and not r['origin_coords']:r['origin_mapping_reason']=entry['reason']
+(OUT/'geocoding-review.json').write_text(json.dumps(geocoding_review,ensure_ascii=False,indent=2),encoding='utf-8')
+with (OUT/'geocoding-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
+ writer=csv.DictWriter(f,fieldnames=['record_id','field','original_place','identified_name','status','latitude','longitude','country_code','precision','reason','sources']);writer.writeheader()
+ for entry in geocoding_review:
+  for rid in entry['record_ids']:
+   coords=entry['coordinates'] or ['', '']
+   writer.writerow(dict(record_id=rid,field=entry['field'],original_place=record_by_id[rid][entry['field']],identified_name=entry['identified_name'],status=entry['status'],latitude=coords[0],longitude=coords[1],country_code=entry['country_code'],precision=entry['precision'],reason=entry['reason'],sources=' | '.join(entry['sources'])))
 people=collections.defaultdict(list)
 for r in records:
  if r['surname'] and r['name']:people[norm(r['surname']+' '+r['name'])].append(r)
@@ -162,6 +191,7 @@ for r in records:
  graph_reason=r['destination_exclusion_reason'] if not r['destination_usable'] else 'Origin missing or not recorded' if not r['origin_usable'] else ''
  surname_reason=r['destination_exclusion_reason'] if not r['destination_usable'] else 'Surname missing' if not r['surname_key'] else ''
  row=dict(record_id=r['record_id'],source=r['corpus'],archive='Included',map_point='Included' if not map_reason else 'Not included',map_point_reason=map_reason,map_line='Included' if not map_reason and r['origin_coords'] else 'Not included',map_line_reason=map_reason or ('Origin has no accepted coordinates; destination point remains visible' if not r['origin_coords'] else ''),place_network='Included' if not graph_reason else 'Not included',place_network_reason=graph_reason,surname_network='Included' if not surname_reason else 'Not included',surname_network_reason=surname_reason)
+ if not map_reason and not r['origin_coords'] and r.get('origin_mapping_reason'):row['map_line_reason']=r['origin_mapping_reason']+' Destination point remains visible.'
  audit.append(row)
 (OUT/'data-usage-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
 with (OUT/'data-usage-audit.csv').open('w',encoding='utf-8-sig',newline='') as f:
@@ -177,7 +207,7 @@ home=home.replace('Source collections and destinations','Origins and destination
 home=home.replace('Its links connect the collection (or a surname) to recorded workplaces and residences.','Its links connect the recorded or simplified origin to a workplace/residence; in the surname view, they connect a surname to that locality.')
 home=re.sub(r'<p><strong>What does Transylvania mean here\?</strong>.*?</p>','',home,flags=re.S)
 home=home.replace('<aside id="detail"','<section id="data-usage" class="unmapped"></section><aside id="detail"')
-for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=data-audit-1"')
+for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=geocoding-review-1"')
 (DOC/'index.html').write_text(home,encoding='utf-8')
 print('Records',len(records),'mapped death records',sum(bool(r['destination_coords']) for r in records if r['corpus']!='Transylvania'))
 print('Cross-source named-relative candidates',len(family_candidates))
