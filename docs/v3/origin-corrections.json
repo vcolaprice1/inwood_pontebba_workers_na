@@ -1,0 +1,416 @@
+[
+  {
+    "record": "Transylvania-2",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D2"
+  },
+  {
+    "record": "Transylvania-3",
+    "original": "Gelencze–Fűrésztelep, Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D3"
+  },
+  {
+    "record": "Transylvania-4",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D4"
+  },
+  {
+    "record": "Transylvania-5",
+    "original": "Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D5"
+  },
+  {
+    "record": "Transylvania-6",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D6"
+  },
+  {
+    "record": "Transylvania-7",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D7"
+  },
+  {
+    "record": "Transylvania-8",
+    "original": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D8"
+  },
+  {
+    "record": "Transylvania-9",
+    "original": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D9"
+  },
+  {
+    "record": "Transylvania-10",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D10"
+  },
+  {
+    "record": "Transylvania-11",
+    "original": "Moggio Udinese, Italy",
+    "origin": "Pontebba",
+    "cell": "D11"
+  },
+  {
+    "record": "Transylvania-12",
+    "original": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D12"
+  },
+  {
+    "record": "Transylvania-13",
+    "original": "Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D13"
+  },
+  {
+    "record": "Transylvania-14",
+    "original": "Gelencze–Gróf Mikes telep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D14"
+  },
+  {
+    "record": "Transylvania-15",
+    "original": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D15"
+  },
+  {
+    "record": "Transylvania-16",
+    "original": "Pontebba, Province of Udine, Italy (note: a reference to the Tolmezzo district – located in Carinthia, Austria-Hungary – appears, although the Austrian part of Pontebba, known as Pontafel, would have belonged to the Tarvis district).",
+    "origin": "Pontebba",
+    "cell": "D16"
+  },
+  {
+    "record": "Transylvania-17",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D17"
+  },
+  {
+    "record": "Transylvania-18",
+    "original": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D18"
+  },
+  {
+    "record": "Transylvania-19",
+    "original": "Dogna, Province of Udine, Italy",
+    "origin": "Dogna",
+    "cell": "D19"
+  },
+  {
+    "record": "Transylvania-20",
+    "original": "not recorded",
+    "origin": "Dogna",
+    "cell": "D20"
+  },
+  {
+    "record": "Transylvania-22",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D22"
+  },
+  {
+    "record": "Transylvania-23",
+    "original": "Dogna, Province of Udine, Italy",
+    "origin": "Dogna",
+    "cell": "D23"
+  },
+  {
+    "record": "Transylvania-24",
+    "original": "Dogna, Province of Udine, Italy",
+    "origin": "Dogna",
+    "cell": "D24"
+  },
+  {
+    "record": "Transylvania-25",
+    "original": "Dogna, Province of Udine, Italy",
+    "origin": "Dogna",
+    "cell": "D25"
+  },
+  {
+    "record": "Transylvania-26",
+    "original": "Terni de Sopra, Province of Udine, Italy",
+    "origin": "Forni di Sopra",
+    "cell": "D26"
+  },
+  {
+    "record": "Transylvania-27",
+    "original": "Terni de Sopra, Province of Udine, Italy",
+    "origin": "Forni di Sopra",
+    "cell": "D27"
+  },
+  {
+    "record": "Transylvania-28",
+    "original": "Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D28"
+  },
+  {
+    "record": "Transylvania-29",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D29"
+  },
+  {
+    "record": "Transylvania-30",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D30"
+  },
+  {
+    "record": "Transylvania-31",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D31"
+  },
+  {
+    "record": "Transylvania-32",
+    "original": "Gelencze – Putnatelep (Mikestelep), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D32"
+  },
+  {
+    "record": "Transylvania-33",
+    "original": "Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D33"
+  },
+  {
+    "record": "Transylvania-34",
+    "original": "Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary",
+    "origin": "Pontebba",
+    "cell": "D34"
+  },
+  {
+    "record": "Transylvania-35",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D35"
+  },
+  {
+    "record": "Transylvania-37",
+    "original": "Kufstein–Wörgl, Tyrol, Austria-Hungary",
+    "origin": "Wörgl",
+    "cell": "D37"
+  },
+  {
+    "record": "Transylvania-38",
+    "original": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "origin": "Wörgl",
+    "cell": "D38"
+  },
+  {
+    "record": "Transylvania-39",
+    "original": "Santa Giustina, Province of Belluno, Italy",
+    "origin": "Santa Giustina",
+    "cell": "D39"
+  },
+  {
+    "record": "Transylvania-40",
+    "original": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "origin": "Santa Giustina",
+    "cell": "D40"
+  },
+  {
+    "record": "Transylvania-41",
+    "original": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "origin": "Santa Giustina",
+    "cell": "D41"
+  },
+  {
+    "record": "Transylvania-42",
+    "original": "Fuenno/Fügen/Fuegen?, Tyrol, Austria-Hungary",
+    "origin": "Tuenno",
+    "cell": "D42"
+  },
+  {
+    "record": "Transylvania-43",
+    "original": "not recorded",
+    "origin": "Tuenno",
+    "cell": "D43"
+  },
+  {
+    "record": "Transylvania-44",
+    "original": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "origin": "Tuenno",
+    "cell": "D44"
+  },
+  {
+    "record": "Transylvania-45",
+    "original": "Felsőbánya, Szatmár County, Austria-Hungary",
+    "origin": "Auronzo di Cadore",
+    "cell": "D45"
+  },
+  {
+    "record": "Transylvania-46",
+    "original": "Dogna, Province of Udine, Italy",
+    "origin": "Dogna",
+    "cell": "D46"
+  },
+  {
+    "record": "Transylvania-47",
+    "original": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "origin": "Dogna",
+    "cell": "D47"
+  },
+  {
+    "record": "Transylvania-48",
+    "original": "Montaione, Province of Florence, Italy",
+    "origin": "Montaione",
+    "cell": "D48"
+  },
+  {
+    "record": "Transylvania-49",
+    "original": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "origin": "Montaione",
+    "cell": "D49"
+  },
+  {
+    "record": "Transylvania-50",
+    "original": "Milan, Italy",
+    "origin": "Milano",
+    "cell": "D50"
+  },
+  {
+    "record": "Transylvania-51",
+    "original": "not recorded",
+    "origin": "Auronzo di Cadore",
+    "cell": "D51"
+  },
+  {
+    "record": "Transylvania-52",
+    "original": "Longarone, Province of Belluno, Italy",
+    "origin": "Longarone",
+    "cell": "D52"
+  },
+  {
+    "record": "Transylvania-55",
+    "original": "not recorded",
+    "origin": "Moggio Udinese",
+    "cell": "D55"
+  },
+  {
+    "record": "Transylvania-57",
+    "original": "Paluzza, Province of Udine, Italy",
+    "origin": "Paluzza",
+    "cell": "D57"
+  },
+  {
+    "record": "Transylvania-58",
+    "original": "Dogna, Province of Udine, Italy",
+    "origin": "Dogna",
+    "cell": "D58"
+  },
+  {
+    "record": "Transylvania-60",
+    "original": "Socchieve (recorded as \"Svechieve\"), Province of Udine, Italy",
+    "origin": "Socchieve",
+    "cell": "D60"
+  },
+  {
+    "record": "Transylvania-61",
+    "original": "Socchieve?, Province of Udine, Italy",
+    "origin": "Socchieve",
+    "cell": "D61"
+  },
+  {
+    "record": "Transylvania-62",
+    "original": "Province of Belluno, Italy (recorded as \"Anozó\", possibly Auronzo di Cadore)",
+    "origin": "Auronzo di Cadore",
+    "cell": "D62"
+  },
+  {
+    "record": "Transylvania-63",
+    "original": "Cerchio, Province of L'Aquila (today Abruzzo), Italy",
+    "origin": "Cerchio",
+    "cell": "D63"
+  },
+  {
+    "record": "Transylvania-64",
+    "original": "Montaione, Province of Florence, Italy",
+    "origin": "Montaione",
+    "cell": "D64"
+  },
+  {
+    "record": "Transylvania-66",
+    "original": "Pontebba, Province of Udine, Italy",
+    "origin": "Pontebba",
+    "cell": "D66"
+  },
+  {
+    "record": "Transylvania-67",
+    "original": "Dogna, Province of Udine, Italy",
+    "origin": "Dogna",
+    "cell": "D67"
+  },
+  {
+    "record": "Transylvania-68",
+    "original": "Province of Tyrol, Austria - Bis? perhaps Brixen/Bressanone (place name uncertain)",
+    "origin": "Bressanone",
+    "cell": "D68"
+  },
+  {
+    "record": "Transylvania-69",
+    "original": "Cornedo Vicentino (recorded as Cernedo/Cornedo), Province of Vicenza, Italy",
+    "origin": "Cornedo Vicentino",
+    "cell": "D69"
+  },
+  {
+    "record": "Transylvania-70",
+    "original": "not recorded",
+    "origin": "Dogna",
+    "cell": "D70"
+  },
+  {
+    "record": "Transylvania-71",
+    "original": "not recorded",
+    "origin": "Dogna",
+    "cell": "D71"
+  },
+  {
+    "record": "Transylvania-72",
+    "original": "not recorded",
+    "origin": "Santa Giustina",
+    "cell": "D72"
+  },
+  {
+    "record": "Transylvania-73",
+    "original": "not recorded",
+    "origin": "Cerchio",
+    "cell": "D73"
+  },
+  {
+    "record": "Transylvania-74",
+    "original": "not recorded",
+    "origin": "Auronzo di Cadore",
+    "cell": "D74"
+  },
+  {
+    "record": "Transylvania-75",
+    "original": "not recorded",
+    "origin": "Socchieve",
+    "cell": "D75"
+  },
+  {
+    "record": "Transylvania-76",
+    "original": "not recorded",
+    "origin": "Socchieve",
+    "cell": "D76"
+  },
+  {
+    "record": "Transylvania-84",
+    "original": "not recorded",
+    "origin": "Auronzo di Cadore",
+    "cell": "D84"
+  }
+]

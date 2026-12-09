@@ -2,6 +2,10 @@
 
 ## Interface revision
 
+Latest correction: the supplied `con semplificazione origine` workbook inserts column D. All 89 rows are checked against the previous workbook with the one-column shift. Nonempty D values replace 69 analytical origins; 20 previous origins remain. The revised original workbook and all 15 columns remain downloadable/browsable. The prior origin and correction reference are retained. Birth/infant classifications are not reinterpreted as Italian birthplaces solely because a simplified family origin is provided.
+
+The legacy coordinate repertory contained both “Moggio” and “Moggio Udinese” with slightly different coordinates. Both now resolve to the existing Moggio Udinese municipal node. This restores missing origin-to-death lines without inventing destination coordinates. Unselected municipal markers use Leaflet marker opacity, rather than the path-only styling API. Both graphs now use stable radial layouts; the earlier two-column presentation described below is superseded.
+
 The public network selector now contains only collection–destination and surname–destination views. Fixed two-column coordinates keep labels separated; the initial view preserves legible scale and users pan vertically, filter, or use Fit graph for an overview. Physics is disabled. A legend distinguishes source colours, destination/surname nodes and the two evidence types. The Transylvania explanation identifies it as an archival corpus, not a birthplace.
 
 The map adds an in-map legend, three always-present municipal collection centres, markers for every drawn line endpoint, a municipal-collection filter and click highlighting. Region choices are restricted to mapped results under other active filters. English display labels leave all original data unchanged; uncertain regional spellings remain explicitly labelled. Regional totals continue to include unmapped evidence.

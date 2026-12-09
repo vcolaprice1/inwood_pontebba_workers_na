@@ -33,7 +33,8 @@ initMap=function(){if(map)return;
 };
 highlight=function(id,corpus=null){
  mapLines.forEach(x=>{const active=corpus?x.corpus===corpus:!id||x.id===id; x.line.setStyle({opacity:active?.9:.07,weight:active&&(id||corpus)?x.width+3:x.width});if(active)x.line.bringToFront();});
- mapMarkers.forEach(x=>{const active=x.municipal||(corpus?x.corpora.includes(corpus):!id||x.id===id); x.marker.setStyle?.({opacity:active?1:.25,fillOpacity:active?.9:.2});});
+ const connectedCorpora=id?new Set(mapLines.filter(x=>x.id===id).map(x=>x.corpus)):null;
+ mapMarkers.forEach(x=>{const active=corpus?x.corpora.includes(corpus):!id||(x.municipal?x.corpora.some(c=>connectedCorpora.has(c)):x.id===id);if(x.municipal)x.marker.setOpacity(active?1:.16);else x.marker.setStyle({opacity:active?1:.25,fillOpacity:active?.9:.2});});
 };
 drawMap=function(){
  initMap();map.invalidateSize();layer.clearLayers();mapLines=[];mapMarkers=[];mapBounds=[];
@@ -62,21 +63,22 @@ drawGraph=function(){
  });
  activeEdges=[...es.values()].filter(e=>e.refs.length>=min).map((e,i)=>({...e,id:i,width:1+Math.log2(e.refs.length),title:esc(e.kind+' | '+e.corpus+' | '+e.refs.length+' records'),dashes:e.kind.startsWith('Recorded')}));
  const ids=new Set(activeEdges.flatMap(e=>[e.from,e.to]));activeNodes=[...ns.values()].filter(n=>ids.has(n.id));activeEdges.forEach(e=>{ns.get(e.from).value+=e.refs.length;ns.get(e.to).value+=e.refs.length});
- // Deterministic two-column layout for collections; alphabetic label spacing and no moving hubs.
+ // Stable radial clusters; no ongoing physics and no long vertical columns.
  const left=activeNodes.filter(n=>!n.id.startsWith('dest:')).sort((a,b)=>a.label.localeCompare(b.label));
  const right=activeNodes.filter(n=>n.id.startsWith('dest:')).sort((a,b)=>{const ca=activeEdges.filter(e=>e.to===a.id).map(e=>e.corpus).sort()[0]||'',cb=activeEdges.filter(e=>e.to===b.id).map(e=>e.corpus).sort()[0]||'';return ca.localeCompare(cb)||a.label.localeCompare(b.label)});
+ const ring=(nodes,cx,cy,inner=200)=>{let offset=0,radius=inner;while(offset<nodes.length){const count=Math.min(nodes.length-offset,Math.max(8,Math.floor(2*Math.PI*radius/100)));for(let i=0;i<count;i++){const angle=2*Math.PI*i/count-Math.PI/2;const n=nodes[offset+i];n.x=cx+radius*Math.cos(angle);n.y=cy+radius*Math.sin(angle);}offset+=count;radius+=170;}};
  if(mode==='destination'){
-  const groups=Object.keys(colors).filter(c=>left.some(n=>n.id==='source:'+c));let y=0;
-  groups.forEach(c=>{const subset=right.filter(n=>(activeEdges.filter(e=>e.to===n.id).map(e=>e.corpus).sort()[0])===c);const start=y;subset.forEach(n=>{n.x=400;n.y=y;y+=46;});const n=ns.get('source:'+c);n.x=-400;n.y=(start+y-46)/2;n.font={size:26,color:'#fff',strokeWidth:0};y+=130;});
+  const groups=Object.keys(colors).filter(c=>left.some(n=>n.id==='source:'+c));const spacing=groups.length>1?1050:0;
+  groups.forEach((c,i)=>{const angle=2*Math.PI*i/groups.length-Math.PI/2,cx=spacing*Math.cos(angle),cy=spacing*Math.sin(angle);const subset=right.filter(n=>(activeEdges.filter(e=>e.to===n.id).map(e=>e.corpus).sort()[0])===c);ring(subset,cx,cy);const n=ns.get('source:'+c);n.x=cx;n.y=cy;n.font={size:26,color:'#fff',strokeWidth:0};});
  }else{
-  left.forEach((n,i)=>{n.x=-450;n.y=(i-(left.length-1)/2)*48});right.forEach((n,i)=>{n.x=450;n.y=(i-(right.length-1)/2)*48});
+  const neighbours=new Map(left.map(n=>[n.id,[]]));right.forEach(n=>{const edges=activeEdges.filter(e=>e.to===n.id).sort((a,b)=>b.refs.length-a.refs.length);if(edges[0])neighbours.get(edges[0].from).push(n);});
+  const ranked=[...left].sort((a,b)=>b.value-a.value||a.label.localeCompare(b.label));const radius=Math.max(700,Math.sqrt(activeNodes.length)*80);
+  ranked.forEach((n,i)=>{const angle=i*2.399963229728653,d=radius*Math.sqrt((i+.5)/ranked.length);n.x=d*Math.cos(angle);n.y=d*Math.sin(angle);ring(neighbours.get(n.id)||[],n.x,n.y,100);});
  }
- const options={nodes:{font:{size:18,strokeWidth:5,strokeColor:'#fff'},scaling:{min:6,max:26},borderWidth:1},edges:{smooth:{type:'cubicBezier',forceDirection:'horizontal',roundness:.35},color:{inherit:false,opacity:.35},selectionWidth:3},physics:{enabled:false},interaction:{hover:true,navigationButtons:true,hideEdgesOnDrag:true},layout:{improvedLayout:false}};
+ const options={nodes:{font:{size:18,strokeWidth:5,strokeColor:'#fff'},scaling:{min:6,max:26},borderWidth:1},edges:{smooth:{type:'continuous'},color:{inherit:false,opacity:.35},selectionWidth:3},physics:{enabled:false},interaction:{hover:true,navigationButtons:true,hideEdgesOnDrag:true},layout:{improvedLayout:false}};
  if(!graph){graph=new vis.Network($('graph'),{nodes:[],edges:[]},options);graph.on('click',p=>{const rs=p.edges.length?activeEdges.filter(e=>p.edges.includes(e.id)).flatMap(e=>e.refs):activeEdges.filter(e=>p.nodes.includes(e.from)||p.nodes.includes(e.to)).flatMap(e=>e.refs);if(rs.length)showRecords(rs);else $('detail').hidden=true;});}
  graph.setOptions(options);graph.setData({nodes:activeNodes,edges:activeEdges});graph.fit();
- // Fit width, not the entire very tall graph: maintain readable labels and allow vertical panning.
- if(activeNodes.length>45){const canvasWidth=$('graph').clientWidth||1000;graph.moveTo({position:{x:0,y:activeNodes.reduce((m,n)=>Math.min(m,n.y),Infinity)+300},scale:Math.min(.85,canvasWidth/1400)});}
- $('network-note').textContent=mode==='surname'?'Surnames are on the left and destinations on the right. Shared surnames do not establish kinship. Pan vertically to explore, zoom for labels, or use the filters to reduce the network.':'Source collections are on the left and destinations on the right, grouped by collection. Shared destinations have connections from multiple collections. Pan vertically to explore; use Fit graph for an overview.';
+ $('network-note').textContent=mode==='surname'?'Surnames and destinations form radial clusters. Shared surnames do not establish kinship. Zoom for labels or filter to explore a smaller network.':'Destinations are arranged radially around collection centres. Shared destinations connect to multiple collections. Zoom or filter to explore the links; Fit graph restores the overview.';
  $('graph-legend').innerHTML=(mode==='surname'?swatch('#8DB9F4','Surname'):Object.entries(colors).map(([c,color])=>swatch(color,c+' collection','square')).join(''))+swatch('#D65F5F','Destination')+'<div class="legend-lines">'+Object.entries(colors).map(([c,color])=>'<span style="border-color:'+color+'">'+esc(c)+' links</span>').join('')+'</div><p>Solid line: recorded death place. Dashed line: recorded workplace/residence (Transylvanian sources). Line width and node size reflect record counts. Click a node or line for its supporting records.</p>';
  $('metrics').textContent=activeNodes.length+' nodes; '+activeEdges.length+' source/type-specific links; '+activeEdges.reduce((s,e)=>s+e.refs.length,0)+' record–relation attestations.';
 };
