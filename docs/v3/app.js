@@ -89,6 +89,7 @@ drawGraph=function(){
  });
  activeEdges=[...es.values()].filter(e=>e.refs.length>=min).map((e,i)=>({...e,id:i,width:1+Math.log2(e.refs.length),title:esc(ns.get(e.from).label+' → '+ns.get(e.to).label+' | '+e.kind+' | '+e.corpus+' | '+e.refs.length+' records'+(e.from===e.to?' | Same-place attestation, not a movement':'')),dashes:e.kind.startsWith('Recorded'),arrows:mode==='destination'?{to:{enabled:true,scaleFactor:.6}}:{to:{enabled:false}}}));
  const ids=new Set(activeEdges.flatMap(e=>[e.from,e.to]));activeNodes=[...ns.values()].filter(n=>ids.has(n.id));activeEdges.forEach(e=>{ns.get(e.from).value+=e.refs.length;ns.get(e.to).value+=e.refs.length});
+ activeEdges.forEach(e=>{if(e.kind.startsWith('Child locality'))e.dashes=[2,6];});
  // Stable radial clusters; no ongoing physics and no long vertical columns.
  const outgoing=new Set(activeEdges.map(e=>e.from)),incoming=new Set(activeEdges.map(e=>e.to));
  const left=activeNodes.filter(n=>mode==='destination'?outgoing.has(n.id):!n.id.startsWith('dest:')).sort((a,b)=>b.value-a.value||a.label.localeCompare(b.label));
@@ -115,4 +116,28 @@ $('map-source').onchange=()=>{$('source').value='all';$('column-value').value=''
 const priorSourceChange=$('source').onchange;$('source').onchange=()=>{$('map-source').value='all';priorSourceChange();};
 $('fit').onclick=()=>{if(mapBounds.length)map.fitBounds(mapBounds,{padding:[35,35]});};
 const priorReset=$('reset').onclick;$('reset').onclick=()=>{$('map-source').value='all';priorReset();};
+function renderUsageAudit(){
+ const selected=new Set(filtered.map(r=>r.record_id)),used=new Set(activeEdges.flatMap(e=>e.refs));
+ const records=V3.records.map(r=>{
+  let status='Included',reason='';const a=V3.usage_audit.find(x=>x.record_id===r.record_id);
+  if(!selected.has(r.record_id)){status='Filtered out';reason='Current source, search, certainty, age, occupation, region or column filter';}
+  else if(view==='map'){
+   if(a.map_point!=='Included'){status='Not representable in this view';reason=a.map_point_reason;}
+   else if(!mapEligible(r)){status='Filtered out';reason=$('map-source').value!=='all'&&r.corpus!==$('map-source').value?'Municipal collection filter':'Deaths recorded in Italy are excluded by the current checkbox';}
+   else if(a.map_line!=='Included'){status='Point only';reason=a.map_line_reason;}
+   else reason='Destination point and origin–destination line';
+  }else if(view==='network'){
+   const field=$('mode').value==='surname'?'surname_network':'place_network';
+   if(a[field]!=='Included'){status='Not representable in this view';reason=a[field+'_reason'];}
+   else if(!used.has(r.record_id)){status='Filtered out';reason='Shared-place/surname filter and/or minimum edge-weight threshold';}
+   else reason=r.destination_type;
+  }else reason='All original fields retained in the source table and download';
+  return {record_id:r.record_id,source:r.corpus,status,reason};
+ });
+ const counts={};records.forEach(r=>counts[r.status]=(counts[r.status]||0)+1);
+ $('data-usage').innerHTML='<details><summary><strong>Data coverage and exclusions</strong></summary><p>All '+V3.records.length+' records remain in the archive. This panel accounts for every record in the current view, including filters. “Point only” means that a death place is shown but its origin cannot be mapped.</p><p>'+Object.entries(counts).map(([k,v])=>esc(k)+': '+v).join(' · ')+'</p><p><a href="v3/data-usage-audit.csv" download>Download full eligibility audit (CSV, before filters)</a> · <button id="usage-export">Download current-view audit (JSON)</button></p><p>Transcribed relatives, notes, residence fields and other source details remain searchable even when they are not used to draw an edge. A child locality is linked to family origin as an association, not evidence that the infant personally migrated; these graph links are dotted.</p><label>Find a record <input id="usage-search" placeholder="Record ID, source or exclusion reason"></label><div id="usage-rows"></div></details>';
+ const draw=()=>{const q=$('usage-search').value.toLowerCase(),rs=records.filter(r=>Object.values(r).join(' ').toLowerCase().includes(q));$('usage-rows').innerHTML='<p>'+rs.length+' matching records (showing the first 50; narrow the search or download the full audit).</p><div class="scroll"><table><tr><th>Record</th><th>Source</th><th>Status</th><th>Reason / use</th></tr>'+rs.slice(0,50).map(r=>'<tr><td>'+esc(r.record_id)+'</td><td>'+esc(r.source)+'</td><td>'+esc(r.status)+'</td><td>'+esc(r.reason)+'</td></tr>').join('')+'</table></div>';};
+ $('usage-search').oninput=draw;draw();$('usage-export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(records,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='inwood-current-view-audit.json';a.click();URL.revokeObjectURL(url);};
+}
+const updateWithAudit=update;update=function(){updateWithAudit();renderUsageAudit();};
 update();

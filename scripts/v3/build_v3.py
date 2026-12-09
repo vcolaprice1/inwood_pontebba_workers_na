@@ -1,6 +1,6 @@
 """Build a separate interpretative release; never change source workbooks or v2."""
 from pathlib import Path
-import json,re,shutil,collections,unicodedata,hashlib
+import json,re,shutil,collections,unicodedata,hashlib,csv
 import openpyxl
 ROOT=Path(__file__).resolve().parent
 DOC=ROOT.parents[1]/'docs' if (ROOT.parents[1]/'docs').exists() else ROOT/'network_dec2026_publish/docs'
@@ -89,8 +89,21 @@ for r in archive['records']:
  r=dict(r);italian=r['corpus']!='Transylvania';raworigin=r['birth_place'] if italian else r['origin_place']
  origin=raworigin or ({'Moggio':'Moggio Udinese'}.get(r['corpus'],r['corpus']) if italian else '')
  destination=r['death_place'] if italian else r['workplace_or_residence']
+ child_locality=False
+ if not italian and re.match(r'^.*?(?:newborn|infant)\s+-\s+\S',destination,re.I):
+  r['destination_original']=destination
+  destination=re.split(r'\s+-\s+',destination,maxsplit=1)[1].strip();child_locality=True
  a=match(origin);b=match(destination,r['current_country'] if italian else '')
  r.update(origin=origin,origin_basis='Explicit source field' if raworigin else 'Assumed from register municipality' if italian else 'Unknown',destination=destination,destination_type='Death place (plausible destination)' if italian else 'Recorded workplace/residence',origin_id=a['id'] if a else 'origin:'+norm(origin),destination_id=b['id'] if b else 'destination:'+norm(destination),origin_coords=a.get('coords') if a else None,destination_coords=b.get('coords') if b and not r['uncertain'] else None,destination_label=b['label'] if b else destination)
+ if child_locality:r['destination_type']='Child locality: family-origin association, not individual migration'
+ if r['corpus']=='Pontebba':
+  supplied_origin=parse_coords(rawcell(r,'Q'))
+  origin_flag=any(c+str(r['row']) in r['highlighted_cells'].split('; ') for c in ['Q','T'])
+  if supplied_origin and not origin_flag and not r['origin_coords']:
+   r['origin_coords']=supplied_origin;r['origin_mapping_reason']='Coordinates supplied in original birth/origin record (Q)'
+   if not a:
+    exact_origin=match(str(rawcell(r,'T') or origin))
+    if exact_origin and exact_origin.get('coords')==supplied_origin:r['origin_id']=exact_origin['id']
  if italian:
   r['death_place_uncertain']=death_flag(r)
   r['destination_coords']=b.get('coords') if b and not r['death_place_uncertain'] else None
@@ -119,13 +132,15 @@ for r in archive['records']:
  try:age=float(r['age_years'])
  except (ValueError,TypeError):pass
  if age is None and (r['age_months'] or r['age_days']):age=0
- baby=bool(re.search(r'newborn|infant|neonat|stillborn|young child', ' '.join([destination,r['occupation'],r['notes']]),re.I))
+ baby=child_locality or bool(re.search(r'newborn|infant|neonat|stillborn|young child', ' '.join([destination,r['occupation'],r['notes']]),re.I))
  child=baby or (age is not None and age<18)
  same=a and b and a['id']==b['id']
  locally_born=child and (same or (not italian and baby and bool(re.search(r'date of birth',r['notes'],re.I))))
  r['life_stage']='Child born at recorded destination' if locally_born else 'Child / infant (under 18)' if child else 'Adult (18+)' if age is not None and age>=18 else 'Age unknown'
  if r.get('death_place_uncertain',r['uncertain']):r['destination_id']='uncertain:'+r['record_id']
  r['destination_usable']=bool(destination) and not bool(re.search(r'newborn|infant|young child|not applicable|not recorded|\(1912\);',destination,re.I))
+ r['destination_exclusion_reason']='' if r['destination_usable'] else 'Missing destination field' if not destination else 'Several dated localities in one field: requires event-by-event transcription' if '(1912);' in destination else 'Field describes age/status, not a destination locality'
+ r['origin_usable']=bool(origin.strip()) and not bool(re.fullmatch(r'not recorded|unknown|not applicable|\?',origin.strip(),re.I))
  r['surname_key']=norm(r['surname'])
  occ=norm(r['occupation'])
  r['occupation_group']='Forestry / timber' if re.search(r'bosc|forest|woodcutt|sawmill|legnai|carbona|lumber',occ) else 'Construction / stonework' if re.search(r'murator|mason|costruz|construct|tagliapiet|scalpell|stone|edil',occ) else 'Unknown / not applicable' if occ in ['', 'not applicable','not recorded'] else 'Other recorded occupation'
@@ -140,7 +155,18 @@ for r in records:
   if not (r[role+'_surname'] and r[role+'_name']):continue
   for other in people[norm(full)]:
    if other['corpus']!=r['corpus']:family_candidates.append(dict(record=r['record_id'],candidate=other['record_id'],role=role,name=full,status='Exact-name candidate only; identity and chronology require review'))
-payload=dict(records=records,manifest=archive['manifest'],nodes=data['nodes'],family_candidates=family_candidates)
+audit=[]
+for r in records:
+ death=r['corpus']!='Transylvania'
+ map_reason='Not a death-place source: workplace/residence or child-locality evidence' if not death else r['destination_exclusion_reason'] if not r['destination_usable'] else r.get('mapping_reason','No destination coordinates') if not r['destination_coords'] else ''
+ graph_reason=r['destination_exclusion_reason'] if not r['destination_usable'] else 'Origin missing or not recorded' if not r['origin_usable'] else ''
+ surname_reason=r['destination_exclusion_reason'] if not r['destination_usable'] else 'Surname missing' if not r['surname_key'] else ''
+ row=dict(record_id=r['record_id'],source=r['corpus'],archive='Included',map_point='Included' if not map_reason else 'Not included',map_point_reason=map_reason,map_line='Included' if not map_reason and r['origin_coords'] else 'Not included',map_line_reason=map_reason or ('Origin has no accepted coordinates; destination point remains visible' if not r['origin_coords'] else ''),place_network='Included' if not graph_reason else 'Not included',place_network_reason=graph_reason,surname_network='Included' if not surname_reason else 'Not included',surname_network_reason=surname_reason)
+ audit.append(row)
+(OUT/'data-usage-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
+with (OUT/'data-usage-audit.csv').open('w',encoding='utf-8-sig',newline='') as f:
+ writer=csv.DictWriter(f,fieldnames=list(audit[0]));writer.writeheader();writer.writerows(audit)
+payload=dict(records=records,manifest=archive['manifest'],nodes=data['nodes'],family_candidates=family_candidates,usage_audit=audit)
 (OUT/'data.js').write_text('const V3='+json.dumps(payload,ensure_ascii=False).replace('</','<\\/')+';',encoding='utf-8')
 (OUT/'analysis.json').write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
 (OUT/'app.js').write_text((ROOT/'v3-app.js').read_text(encoding='utf-8')+'\n'+(ROOT/'v3-refine.js').read_text(encoding='utf-8'),encoding='utf-8')
@@ -150,7 +176,8 @@ for url,local in [('https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css','m
 home=home.replace('Source collections and destinations','Origins and destinations across sources').replace('Only destinations / surnames attested in multiple sources','Only links involving shared places / surnames')
 home=home.replace('Its links connect the collection (or a surname) to recorded workplaces and residences.','Its links connect the recorded or simplified origin to a workplace/residence; in the surname view, they connect a surname to that locality.')
 home=re.sub(r'<p><strong>What does Transylvania mean here\?</strong>.*?</p>','',home,flags=re.S)
-for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=death-coordinates-1"')
+home=home.replace('<aside id="detail"','<section id="data-usage" class="unmapped"></section><aside id="detail"')
+for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=data-audit-1"')
 (DOC/'index.html').write_text(home,encoding='utf-8')
 print('Records',len(records),'mapped death records',sum(bool(r['destination_coords']) for r in records if r['corpus']!='Transylvania'))
 print('Cross-source named-relative candidates',len(family_candidates))
