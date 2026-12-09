@@ -1,5 +1,13 @@
 # Version 3: source collections, death destinations and cross-source associations
 
+## Interface revision
+
+The public network selector now contains only collection–destination and surname–destination views. Fixed two-column coordinates keep labels separated; the initial view preserves legible scale and users pan vertically, filter, or use Fit graph for an overview. Physics is disabled. A legend distinguishes source colours, destination/surname nodes and the two evidence types. The Transylvania explanation identifies it as an archival corpus, not a birthplace.
+
+The map adds an in-map legend, three always-present municipal collection centres, markers for every drawn line endpoint, a municipal-collection filter and click highlighting. Region choices are restricted to mapped results under other active filters. English display labels leave all original data unchanged; uncertain regional spellings remain explicitly labelled. Regional totals continue to include unmapped evidence.
+
+Dataset browsing has no bottom evidence panel. The separate closable panel on map/network views describes only records supporting the current selection and is cleared when filters or views change. The refinement test checks endpoint coverage, three municipal centres, collection filtering and highlighting, legends, region choices, fixed layout and removal of the two unwanted graph options. Browser visual verification remains unavailable in this environment.
+
 The home page is the new three-view release. `docs/version-2/` is the frozen previous site, including its graph and map. Its homepage's external map link is redirected to its own archived map. Existing `december-2026/` URLs are retained for compatibility.
 
 ## Evidence rules

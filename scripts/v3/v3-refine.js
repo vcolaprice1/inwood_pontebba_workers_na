@@ -1,0 +1,87 @@
+// Presentation refinements. Original records and the version-2 snapshot stay unchanged.
+const regionNames={'Alta Austria':'Upper Austria','Alta Franconia':'Upper Franconia','Banato':'Banat','Basilea':'Basel','Bassa Austria':'Lower Austria','Basso Reno':'Lower Rhine','Baviera':'Bavaria','Bjelovar e Bilogora':'Bjelovar-Bilogora','Boemia meridionale':'South Bohemia','Bosnia Centrale':'Central Bosnia','Bosnia centrale':'Central Bosnia','Bucovina':'Bukovina','Carinzia':'Carinthia','Costantina':'Constantine','Damasco':'Damascus','Dubrigia':'Dobruja [source: Dubrigia]','Emilia Romagna':'Emilia-Romagna','Erzegovina-Narenta':'Herzegovina-Neretva','Galizia':'Galicia','Glarona':'Glarus',"Homel'":'Gomel',"Ivano-Frankivs'k":'Ivano-Frankivsk','Jambol':'Yambol','Leopoli':'Lviv','Litorale-Carso':'Coastal–Karst','Litoraneo-montana':'Primorje-Gorski Kotar','Lombardia':'Lombardy','Macedonia Centrale':'Central Macedonia','Mar Rosso Settentrionale':'Northern Red Sea','Moldavia':'Moldavia','Oltredrava':'Drava','Parigi':'Paris','Pazardžik':'Pazardzhik','Pensilvania':'Pennsylvania','Piccola Polonia':'Lesser Poland','Piemonte':'Piedmont','Plzeň':'Pilsen','Požega e Slavonia':'Požega-Slavonia','Puglia':'Apulia','Renania Settentrionale-Vestfalia':'North Rhine-Westphalia','Rutenia subcarpatica':'Subcarpathian Ruthenia','Salisburghese':'Salzburg','San Gallo':'St Gallen','Serbia Centrale':'Central Serbia','Serbia centrale':'Central Serbia','Sicilia':'Sicily','Sigilia':'Unresolved region [source: Sigilia]','Slovenia centrale':'Central Slovenia','Stiria':'Styria',"Ternopil'":'Ternopil','Tirolo':'Tyrol','Transcarpazia':'Transcarpathia','Transdanubio occidentale':'Western Transdanubia','Transilvania':'Transylvania','Ungheria Settentrionale':'Northern Hungary','Užhorod':'Uzhhorod','Valcanale':'Canal Valley','Venezia Giulia':'Julian March','Zagabria':'Zagreb','Zurigo':'Zurich','Černivci':'Chernivtsi'};
+const regionEnglish=r=>regionNames[r]||r;
+const municipalNames={Pontebba:'Pontebba',Dogna:'Dogna',Moggio:'Moggio Udinese'};
+const municipalNodes=Object.fromEntries(Object.entries(municipalNames).map(([c,label])=>[c,V3.nodes.find(n=>n.label===label&&n.coords)]));
+const swatch=(color,label,shape='circle')=>`<span class="legend-item"><i class="swatch ${shape}" style="background:${color}"></i>${esc(label)}</span>`;
+let mapMarkers=[],mapBounds=[];
+const originalShowRecords=showRecords;
+showRecords=function(ids){if(view==='archive')return;originalShowRecords(ids);$('detail').hidden=false;$('detail').innerHTML='<div class="evidence-heading"><h3>Records supporting your selection</h3><button id="close-evidence">Close</button></div><p>These are the original records behind the selected point, line or network node. They are not excluded or unused connections. Open a record to inspect its fields and source reference.</p>'+$('detail').innerHTML;$('close-evidence').onclick=()=>{$('detail').hidden=true};};
+const originalTables=tables;
+tables=function(){originalTables();$('tables').querySelectorAll('[data-record]').forEach(button=>{const span=document.createElement('span');span.textContent=button.textContent;button.replaceWith(span)});};
+function mapEligible(r){return r.corpus!=='Transylvania'&&r.destination_usable&&($('map-source').value==='all'||r.corpus===$('map-source').value)&&(!$('outside').checked||!['italia','italy'].includes(r.current_country.toLowerCase()));}
+function baseFilter(ignoreRegion=false){const q=$('search').value.toLowerCase();return V3.records.filter(r=>($('source').value==='all'||r.corpus===$('source').value)&&(view!=='archive'||!$('column-value').value||String(r.raw[$('column').value]??'').toLowerCase().includes($('column-value').value.toLowerCase()))&&($('certainty').value==='all'||Boolean(r.uncertain)===($('certainty').value==='uncertain'))&&($('age').value==='all'||r.life_stage===$('age').value)&&($('occupation').value==='all'||r.occupation_group===$('occupation').value)&&(ignoreRegion||$('region').value==='all'||regionEnglish(r.region_group)===$('region').value)&&(!q||JSON.stringify(r.raw).toLowerCase().includes(q)));}
+update=function(){
+ const prior=$('region').value;
+ const pool=baseFilter(true).filter(r=>view!=='map'||(mapEligible(r)&&r.destination_coords));
+ const values=[...new Set(pool.map(r=>regionEnglish(r.region_group)))].sort();
+ $('region').innerHTML='<option value="all">All regions</option>'+values.map(r=>'<option>'+esc(r)+'</option>').join('');
+ $('region').value=values.includes(prior)?prior:'all';
+ filtered=baseFilter();$('detail').hidden=true;$('detail').innerHTML='';
+ $('stats').textContent=(view==='map'?filtered.filter(mapEligible).length:filtered.length)+' archival records selected / '+V3.records.length+' total';
+ if(view==='archive')tables();else if(view==='map')drawMap();else drawGraph();
+};
+initMap=function(){if(map)return;
+ map=L.map('map').setView([46,20],5);
+ for(const [name,z] of [['europe',350],['empire',360],['flows',410],['places',430],['origins',450]]){map.createPane(name);map.getPane(name).style.zIndex=z;}
+ const natural=L.maplibreGL({style:new URL('december-2026/assets/natural-style.json',location.href).href,attribution:'© OpenStreetMap contributors · OpenFreeMap · OpenMapTiles'}).addTo(map);
+ const europe=L.geoJSON(json_Europe_1900,{pane:'europe',interactive:false,style:{fillColor:'#fff',fillOpacity:1,color:'#111',weight:1}}).addTo(map);
+ const empire=L.geoJSON(json_AustriaHungary_Lands,{pane:'empire',interactive:false,style:{fillColor:'#e1e7de',fillOpacity:1,color:'#40503d',weight:1.2}}).addTo(map);
+ L.control.layers({'Natural OSM':natural},{'Europe 1900':europe,'Austria-Hungary lands 1910':empire}).addTo(map);
+ const legend=L.control({position:'bottomright'});legend.onAdd=()=>{const el=L.DomUtil.create('div','map-legend');el.innerHTML='<strong>Collections and places</strong>'+Object.entries(municipalNames).map(([c,label])=>swatch(colors[c],label)).join('')+swatch('#40503d','Destination shared by collections')+swatch('#fff','Other recorded origin','ring')+'<hr>'+swatch('#555','Municipal collection centre','square')+'<small>Circles: death destinations; size = records.<br>Square centres stay visible in every filter.<br>Lines: origin → death place; colour = collection.<br>Dashed lines: assumed origin.<br>Click a centre to emphasise its collection.</small>';L.DomEvent.disableClickPropagation(el);return el;};legend.addTo(map);
+ layer=L.layerGroup().addTo(map);map.on('click',()=>highlight(null));
+};
+highlight=function(id,corpus=null){
+ mapLines.forEach(x=>{const active=corpus?x.corpus===corpus:!id||x.id===id; x.line.setStyle({opacity:active?.9:.07,weight:active&&(id||corpus)?x.width+3:x.width});if(active)x.line.bringToFront();});
+ mapMarkers.forEach(x=>{const active=x.municipal||(corpus?x.corpora.includes(corpus):!id||x.id===id); x.marker.setStyle?.({opacity:active?1:.25,fillOpacity:active?.9:.2});});
+};
+drawMap=function(){
+ initMap();map.invalidateSize();layer.clearLayers();mapLines=[];mapMarkers=[];mapBounds=[];
+ const rs=filtered.filter(mapEligible),groups=new Map(),points=new Map(),origins=new Map();let mapped=0;
+ rs.forEach(r=>{const key=[r.corpus,r.origin_id,r.destination_id,r.origin_basis].join('|');if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r);});
+ groups.forEach(gr=>{const r=gr[0];if(!r.destination_coords)return;mapped+=gr.length;const k=r.destination_id;mapBounds.push(r.destination_coords);if(!points.has(k))points.set(k,[]);points.get(k).push(...gr);
+  if(r.origin_coords){mapBounds.push(r.origin_coords);const width=1+Math.sqrt(gr.length);const line=L.polyline([r.origin_coords,r.destination_coords],{pane:'flows',color:colors[r.corpus],weight:width,opacity:.65,dashArray:r.origin_basis.startsWith('Assumed')?'6 5':null,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(r.corpus+': '+r.origin+' → '+r.destination_label+' ('+gr.length+' records)'));line.on('click',()=>{showRecords(gr.map(x=>x.record_id));highlight(k)});mapLines.push({line,id:k,width,corpus:r.corpus});if(!origins.has(r.origin_id))origins.set(r.origin_id,[]);origins.get(r.origin_id).push(...gr);}
+ });
+ origins.forEach((gr,id)=>{if(Object.values(municipalNodes).some(n=>n.id===id)||points.has(id))return;const r=gr[0],cs=[...new Set(gr.map(r=>r.corpus))];const marker=L.circleMarker(r.origin_coords,{pane:'places',radius:6,color:cs.length===1?colors[cs[0]]:'#40503d',weight:3,fillColor:'#fff',fillOpacity:1,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(r.origin)+' — recorded origin');marker.on('click',()=>showRecords(gr.map(r=>r.record_id)));mapMarkers.push({marker,id,corpora:cs});});
+ points.forEach((gr,id)=>{const cs=[...new Set(gr.map(r=>r.corpus))],r=gr[0];const marker=L.circleMarker(r.destination_coords,{pane:'places',radius:4+2*Math.sqrt(gr.length),color:'#222',weight:1.5,fillColor:cs.length===1?colors[cs[0]]:'#40503d',fillOpacity:.9,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(r.destination_label),{permanent:false}).bindPopup('<b>'+esc(r.destination_label)+'</b><br>'+gr.length+' death records<br>'+esc(cs.join(', ')));marker.on('click',()=>{highlight(id);showRecords(gr.map(x=>x.record_id))});mapMarkers.push({marker,id,corpora:cs});});
+ Object.entries(municipalNodes).forEach(([corpus,n])=>{mapBounds.push(n.coords);const marker=L.marker(n.coords,{pane:'origins',icon:L.divIcon({className:'municipality-icon',html:'<span style="background:'+colors[corpus]+'"></span>',iconSize:[18,18],iconAnchor:[9,9]}),zIndexOffset:1000,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(municipalNames[corpus])+' — collection centre',{permanent:false});marker.on('click',()=>{highlight(null,corpus);showRecords(rs.filter(r=>r.corpus===corpus).map(r=>r.record_id))});mapMarkers.push({marker,id:n.id,corpora:[corpus],municipal:true});});
+ $('coverage').textContent=rs.length+' eligible death records; '+mapped+' with mapped destinations; '+(rs.length-mapped)+' unlocated or uncertain. Regional totals include both mapped and unmapped records. Region choices above show only regions with mapped results under the current filters. Transylvanian workplace/residence records are not included in this death map.';
+ const counts={};rs.forEach(r=>{const key=regionEnglish(r.region_group);counts[key]??={};counts[key][r.corpus]=(counts[key][r.corpus]||0)+1});
+ $('regions').innerHTML='<table><tr><th>Recorded region</th><th>Pontebba</th><th>Dogna</th><th>Moggio Udinese</th><th>Total</th></tr>'+Object.entries(counts).sort((a,b)=>Object.values(b[1]).reduce((s,v)=>s+v,0)-Object.values(a[1]).reduce((s,v)=>s+v,0)).map(([k,c])=>'<tr><td>'+esc(k)+'</td>'+['Pontebba','Dogna','Moggio'].map(s=>'<td>'+(c[s]||0)+'</td>').join('')+'<td>'+Object.values(c).reduce((s,v)=>s+v,0)+'</td></tr>').join('')+'</table><details class="unmapped"><summary><strong>Unmapped evidence</strong></summary><p>These records have no reliable destination coordinates or contain an uncertain place identification. They remain in the totals but are not drawn as points on the map.</p><p>Click a reference below to open its original fields in “Records supporting your selection”, then check the place name, notes and source reference.</p>'+rs.filter(r=>!r.destination_coords).map(r=>'<button data-record="'+r.record_id+'">'+esc(r.record_id+': '+r.destination)+'</button> ').join('')+'</details>';
+ $('regions').querySelectorAll('[data-record]').forEach(b=>b.onclick=()=>showRecords([b.dataset.record]));
+};
+drawGraph=function(){
+ const mode=$('mode').value,shared=$('shared').checked,min=Math.max(1,Number($('weight').value)||1),ns=new Map(),es=new Map(),sources=new Map();
+ const eligible=filtered.filter(r=>r.destination_usable&&(mode!=='surname'||r.surname_key));
+ eligible.forEach(r=>{const key=mode==='surname'?r.surname_key:r.destination_id;if(!sources.has(key))sources.set(key,new Set());sources.get(key).add(r.corpus)});
+ eligible.forEach(r=>{if(shared&&(sources.get(mode==='surname'?r.surname_key:r.destination_id)?.size||0)<2)return;
+  const a=mode==='destination'?'source:'+r.corpus:'surname:'+r.surname_key,b='dest:'+r.destination_id;
+  if(!ns.has(a))ns.set(a,{id:a,label:mode==='destination'?r.corpus:r.surname,color:mode==='destination'?colors[r.corpus]:'#8DB9F4',value:0,shape:mode==='destination'?'box':'dot'});
+  if(!ns.has(b))ns.set(b,{id:b,label:r.destination_label,color:'#D65F5F',value:0,shape:'dot'});
+  const key=[a,b,r.destination_type,r.corpus].join('|');if(!es.has(key))es.set(key,{from:a,to:b,kind:r.destination_type,corpus:r.corpus,refs:[],color:colors[r.corpus]});es.get(key).refs.push(r.record_id);
+ });
+ activeEdges=[...es.values()].filter(e=>e.refs.length>=min).map((e,i)=>({...e,id:i,width:1+Math.log2(e.refs.length),title:esc(e.kind+' | '+e.corpus+' | '+e.refs.length+' records'),dashes:e.kind.startsWith('Recorded')}));
+ const ids=new Set(activeEdges.flatMap(e=>[e.from,e.to]));activeNodes=[...ns.values()].filter(n=>ids.has(n.id));activeEdges.forEach(e=>{ns.get(e.from).value+=e.refs.length;ns.get(e.to).value+=e.refs.length});
+ // Deterministic two-column layout for collections; alphabetic label spacing and no moving hubs.
+ const left=activeNodes.filter(n=>!n.id.startsWith('dest:')).sort((a,b)=>a.label.localeCompare(b.label));
+ const right=activeNodes.filter(n=>n.id.startsWith('dest:')).sort((a,b)=>{const ca=activeEdges.filter(e=>e.to===a.id).map(e=>e.corpus).sort()[0]||'',cb=activeEdges.filter(e=>e.to===b.id).map(e=>e.corpus).sort()[0]||'';return ca.localeCompare(cb)||a.label.localeCompare(b.label)});
+ if(mode==='destination'){
+  const groups=Object.keys(colors).filter(c=>left.some(n=>n.id==='source:'+c));let y=0;
+  groups.forEach(c=>{const subset=right.filter(n=>(activeEdges.filter(e=>e.to===n.id).map(e=>e.corpus).sort()[0])===c);const start=y;subset.forEach(n=>{n.x=400;n.y=y;y+=46;});const n=ns.get('source:'+c);n.x=-400;n.y=(start+y-46)/2;n.font={size:26,color:'#fff',strokeWidth:0};y+=130;});
+ }else{
+  left.forEach((n,i)=>{n.x=-450;n.y=(i-(left.length-1)/2)*48});right.forEach((n,i)=>{n.x=450;n.y=(i-(right.length-1)/2)*48});
+ }
+ const options={nodes:{font:{size:18,strokeWidth:5,strokeColor:'#fff'},scaling:{min:6,max:26},borderWidth:1},edges:{smooth:{type:'cubicBezier',forceDirection:'horizontal',roundness:.35},color:{inherit:false,opacity:.35},selectionWidth:3},physics:{enabled:false},interaction:{hover:true,navigationButtons:true,hideEdgesOnDrag:true},layout:{improvedLayout:false}};
+ if(!graph){graph=new vis.Network($('graph'),{nodes:[],edges:[]},options);graph.on('click',p=>{const rs=p.edges.length?activeEdges.filter(e=>p.edges.includes(e.id)).flatMap(e=>e.refs):activeEdges.filter(e=>p.nodes.includes(e.from)||p.nodes.includes(e.to)).flatMap(e=>e.refs);if(rs.length)showRecords(rs);else $('detail').hidden=true;});}
+ graph.setOptions(options);graph.setData({nodes:activeNodes,edges:activeEdges});graph.fit();
+ // Fit width, not the entire very tall graph: maintain readable labels and allow vertical panning.
+ if(activeNodes.length>45){const canvasWidth=$('graph').clientWidth||1000;graph.moveTo({position:{x:0,y:activeNodes.reduce((m,n)=>Math.min(m,n.y),Infinity)+300},scale:Math.min(.85,canvasWidth/1400)});}
+ $('network-note').textContent=mode==='surname'?'Surnames are on the left and destinations on the right. Shared surnames do not establish kinship. Pan vertically to explore, zoom for labels, or use the filters to reduce the network.':'Source collections are on the left and destinations on the right, grouped by collection. Shared destinations have connections from multiple collections. Pan vertically to explore; use Fit graph for an overview.';
+ $('graph-legend').innerHTML=(mode==='surname'?swatch('#8DB9F4','Surname'):Object.entries(colors).map(([c,color])=>swatch(color,c+' collection','square')).join(''))+swatch('#D65F5F','Destination')+'<div class="legend-lines">'+Object.entries(colors).map(([c,color])=>'<span style="border-color:'+color+'">'+esc(c)+' links</span>').join('')+'</div><p>Solid line: recorded death place. Dashed line: recorded workplace/residence (Transylvanian sources). Line width and node size reflect record counts. Click a node or line for its supporting records.</p>';
+ $('metrics').textContent=activeNodes.length+' nodes; '+activeEdges.length+' source/type-specific links; '+activeEdges.reduce((s,e)=>s+e.refs.length,0)+' record–relation attestations.';
+};
+$('map-source').onchange=()=>{$('source').value='all';$('column-value').value='';columns();update();};
+const priorSourceChange=$('source').onchange;$('source').onchange=()=>{$('map-source').value='all';priorSourceChange();};
+$('fit').onclick=()=>{if(mapBounds.length)map.fitBounds(mapBounds,{padding:[35,35]});};
+const priorReset=$('reset').onclick;$('reset').onclick=()=>{$('map-source').value='all';priorReset();};
+update();
