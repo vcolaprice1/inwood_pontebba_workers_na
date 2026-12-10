@@ -1,0 +1,793 @@
+{
+  "date": "2026-12-10",
+  "rows": 834,
+  "sources": {
+    "Pontebba": {
+      "rows": 405,
+      "mapped_deaths": 401,
+      "death_origin_lines": 395,
+      "geographic_destinations": 405,
+      "missing_destination": 0,
+      "outside_current_italy_known": 275,
+      "transylvania_recorded_region": 53,
+      "transylvania_among_known_outside": 53,
+      "occupation_groups": {
+        "Other recorded occupation": 125,
+        "Unknown / not applicable": 173,
+        "Forestry / timber": 65,
+        "Construction / stonework": 42
+      },
+      "outside_occupation_groups": {
+        "Other recorded occupation": 70,
+        "Forestry / timber": 53,
+        "Unknown / not applicable": 117,
+        "Construction / stonework": 35
+      },
+      "regions": [
+        [
+          "Friuli",
+          96
+        ],
+        [
+          "Transilvania",
+          53
+        ],
+        [
+          "Banato",
+          53
+        ],
+        [
+          "Carinzia",
+          44
+        ],
+        [
+          "Stiria",
+          20
+        ],
+        [
+          "Unknown",
+          10
+        ],
+        [
+          "Transcarpazia",
+          10
+        ],
+        [
+          "Moldavia",
+          9
+        ],
+        [
+          "Salisburghese",
+          8
+        ],
+        [
+          "Veneto",
+          7
+        ]
+      ],
+      "destinations": [
+        [
+          "Udine",
+          49
+        ],
+        [
+          "Oțelu Roșu",
+          19
+        ],
+        [
+          "Nădrag",
+          17
+        ],
+        [
+          "Livezeni",
+          10
+        ],
+        [
+          "Gemona del Friuli",
+          9
+        ],
+        [
+          "Tury Remety",
+          8
+        ],
+        [
+          "Villach",
+          8
+        ],
+        [
+          "Petroșani",
+          7
+        ],
+        [
+          "Dogna",
+          5
+        ],
+        [
+          "San Daniele del Friuli",
+          5
+        ]
+      ],
+      "assumed_origins": 7,
+      "child_rows": 97
+    },
+    "Moggio": {
+      "rows": 223,
+      "mapped_deaths": 215,
+      "death_origin_lines": 214,
+      "geographic_destinations": 218,
+      "missing_destination": 5,
+      "outside_current_italy_known": 158,
+      "transylvania_recorded_region": 1,
+      "transylvania_among_known_outside": 1,
+      "occupation_groups": {
+        "Other recorded occupation": 71,
+        "Unknown / not applicable": 83,
+        "Construction / stonework": 67,
+        "Forestry / timber": 2
+      },
+      "outside_occupation_groups": {
+        "Unknown / not applicable": 63,
+        "Construction / stonework": 62,
+        "Other recorded occupation": 32,
+        "Forestry / timber": 1
+      },
+      "regions": [
+        [
+          "Friuli",
+          48
+        ],
+        [
+          "Carinzia",
+          45
+        ],
+        [
+          "Stiria",
+          34
+        ],
+        [
+          "Unknown",
+          31
+        ],
+        [
+          "Veneto",
+          5
+        ],
+        [
+          "Litoraneo-montana",
+          3
+        ],
+        [
+          "Tuzla",
+          3
+        ],
+        [
+          "Alta Austria",
+          2
+        ],
+        [
+          "Ungheria Settentrionale",
+          2
+        ],
+        [
+          "Zurigo",
+          2
+        ]
+      ],
+      "destinations": [
+        [
+          "Udine",
+          14
+        ],
+        [
+          "Klagenfurt",
+          8
+        ],
+        [
+          "Tiffen",
+          8
+        ],
+        [
+          "Graz",
+          6
+        ],
+        [
+          "Gemona del Friuli",
+          5
+        ],
+        [
+          "Venezia",
+          4
+        ],
+        [
+          "Pontebba",
+          4
+        ],
+        [
+          "Sofia",
+          4
+        ],
+        [
+          "Dogna",
+          3
+        ],
+        [
+          "Amaro",
+          3
+        ]
+      ],
+      "assumed_origins": 6,
+      "child_rows": 31
+    },
+    "Dogna": {
+      "rows": 117,
+      "mapped_deaths": 116,
+      "death_origin_lines": 116,
+      "geographic_destinations": 117,
+      "missing_destination": 0,
+      "outside_current_italy_known": 85,
+      "transylvania_recorded_region": 7,
+      "transylvania_among_known_outside": 7,
+      "occupation_groups": {
+        "Unknown / not applicable": 63,
+        "Forestry / timber": 15,
+        "Other recorded occupation": 29,
+        "Construction / stonework": 10
+      },
+      "outside_occupation_groups": {
+        "Unknown / not applicable": 45,
+        "Forestry / timber": 15,
+        "Other recorded occupation": 16,
+        "Construction / stonework": 9
+      },
+      "regions": [
+        [
+          "Carinzia",
+          26
+        ],
+        [
+          "Friuli",
+          23
+        ],
+        [
+          "Stiria",
+          22
+        ],
+        [
+          "Unknown",
+          19
+        ],
+        [
+          "Transilvania",
+          7
+        ],
+        [
+          "Piccola Polonia",
+          2
+        ],
+        [
+          "Bucovina",
+          2
+        ],
+        [
+          "Kolubara",
+          1
+        ],
+        [
+          "Lazio",
+          1
+        ],
+        [
+          "Varaždin",
+          1
+        ]
+      ],
+      "destinations": [
+        [
+          "Trieste",
+          4
+        ],
+        [
+          "Udine",
+          4
+        ],
+        [
+          "Oberzeiring",
+          4
+        ],
+        [
+          "Liemberg",
+          3
+        ],
+        [
+          "Gemona del Friuli",
+          3
+        ],
+        [
+          "Chiusaforte",
+          3
+        ],
+        [
+          "Friesach",
+          3
+        ],
+        [
+          "Pontebba",
+          3
+        ],
+        [
+          "San Gallo",
+          3
+        ],
+        [
+          "Feldkirchen",
+          3
+        ]
+      ],
+      "assumed_origins": 2,
+      "child_rows": 32
+    },
+    "Transylvania": {
+      "rows": 89,
+      "mapped_deaths": null,
+      "death_origin_lines": null,
+      "geographic_destinations": 68,
+      "missing_destination": 0,
+      "outside_current_italy_known": 67,
+      "transylvania_recorded_region": 0,
+      "transylvania_among_known_outside": 0,
+      "occupation_groups": {
+        "Forestry / timber": 26,
+        "Unknown / not applicable": 37,
+        "Other recorded occupation": 23,
+        "Construction / stonework": 3
+      },
+      "outside_occupation_groups": {
+        "Forestry / timber": 25,
+        "Other recorded occupation": 22,
+        "Unknown / not applicable": 17,
+        "Construction / stonework": 3
+      },
+      "regions": [
+        [
+          "Unknown",
+          89
+        ]
+      ],
+      "destinations": [
+        [
+          "Zernyefűrész (Mikes factory colony)",
+          13
+        ],
+        [
+          "Nagytalmács factory site",
+          12
+        ],
+        [
+          "Riuszád (Rîul Sadului)",
+          12
+        ],
+        [
+          "Mikestelep (Putna)",
+          7
+        ],
+        [
+          "Vesztény (Veștem)",
+          3
+        ],
+        [
+          "Vesztény II. district",
+          2
+        ],
+        [
+          "Czód (Sadu) no. 393",
+          2
+        ],
+        [
+          "Czód (Sadu)",
+          2
+        ],
+        [
+          "Sebeș",
+          1
+        ],
+        [
+          "Resinár (Rășinari)-Riuszád (Rîul Sadului) no. 175",
+          1
+        ]
+      ],
+      "assumed_origins": 0,
+      "child_rows": 37
+    }
+  },
+  "graphs": {
+    "destination": {
+      "nodes": 448,
+      "edges": 521,
+      "weight": 791,
+      "unique_directed_nonloop_pairs": 496,
+      "loops": 24,
+      "loop_weight": 35,
+      "components": 21,
+      "largest_component": 409,
+      "component_sizes": [
+        409,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "density": 0.002476829658037712,
+      "partition_sizes": [
+        92,
+        390
+      ],
+      "bipartite_density": null,
+      "weight_at_least_2_edges": 102,
+      "weight_at_least_2_records": 372,
+      "top_in_strength": [
+        [
+          "Udine",
+          67
+        ],
+        [
+          "Oțelu Roșu",
+          19
+        ],
+        [
+          "Nădrag",
+          18
+        ],
+        [
+          "Gemona del Friuli",
+          17
+        ],
+        [
+          "Zernyefűrész (Mikes factory colony)",
+          12
+        ],
+        [
+          "Graz",
+          11
+        ],
+        [
+          "Klagenfurt",
+          10
+        ],
+        [
+          "Livezeni",
+          10
+        ],
+        [
+          "Tury Remety",
+          9
+        ],
+        [
+          "Trieste",
+          9
+        ],
+        [
+          "Tiffen",
+          9
+        ],
+        [
+          "Riuszád (Rîul Sadului)",
+          9
+        ]
+      ],
+      "top_out_strength": [
+        [
+          "Pontebba",
+          343
+        ],
+        [
+          "Moggio Udinese",
+          194
+        ],
+        [
+          "Dogna",
+          120
+        ],
+        [
+          "Pietratagliata",
+          8
+        ],
+        [
+          "Nădrag",
+          4
+        ],
+        [
+          "Auronzo di Cadore",
+          4
+        ],
+        [
+          "Socchieve",
+          4
+        ],
+        [
+          "Udine",
+          3
+        ],
+        [
+          "Livezeni",
+          3
+        ],
+        [
+          "Ragla",
+          3
+        ],
+        [
+          "Trieste",
+          3
+        ],
+        [
+          "Ovedasso",
+          3
+        ]
+      ]
+    },
+    "surname": {
+      "nodes": 616,
+      "edges": 703,
+      "weight": 808,
+      "unique_directed_nonloop_pairs": 699,
+      "loops": 0,
+      "loop_weight": 0,
+      "components": 56,
+      "largest_component": 476,
+      "component_sizes": [
+        476,
+        18,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "density": 0.0018451061133987964,
+      "partition_sizes": [
+        218,
+        398
+      ],
+      "bipartite_density": 0.008056336729519156,
+      "weight_at_least_2_edges": 70,
+      "weight_at_least_2_records": 175,
+      "top_in_strength": [
+        [
+          "Udine",
+          67
+        ],
+        [
+          "Oțelu Roșu",
+          19
+        ],
+        [
+          "Nădrag",
+          18
+        ],
+        [
+          "Gemona del Friuli",
+          17
+        ],
+        [
+          "Zernyefűrész (Mikes factory colony)",
+          13
+        ],
+        [
+          "Graz",
+          11
+        ],
+        [
+          "Nagytalmács factory site",
+          11
+        ],
+        [
+          "Klagenfurt",
+          10
+        ],
+        [
+          "Livezeni",
+          10
+        ],
+        [
+          "Riuszád (Rîul Sadului)",
+          10
+        ],
+        [
+          "Tury Remety",
+          9
+        ],
+        [
+          "Trieste",
+          9
+        ]
+      ],
+      "top_out_strength": [
+        [
+          "Buzzi",
+          84
+        ],
+        [
+          "Pittino",
+          41
+        ],
+        [
+          "Vuerich",
+          27
+        ],
+        [
+          "Di Gallo",
+          19
+        ],
+        [
+          "Di Gaspero",
+          17
+        ],
+        [
+          "Tolazzi",
+          15
+        ],
+        [
+          "Bulfon",
+          15
+        ],
+        [
+          "Gallizia",
+          15
+        ],
+        [
+          "Zanin",
+          14
+        ],
+        [
+          "Faleschini",
+          14
+        ],
+        [
+          "Filaferro",
+          14
+        ],
+        [
+          "Cecon",
+          14
+        ]
+      ]
+    }
+  },
+  "coverage": {
+    "death_mapped": 732,
+    "death_lines": 725,
+    "context_mapped": 69
+  },
+  "unmapped_deaths": [
+    {
+      "id": "Pontebba-68",
+      "place": "Piemia",
+      "reason": "No identifiable settlement. Source note itself leaves the reading and Styria attribution uncertain; archival image needs re-reading."
+    },
+    {
+      "id": "Pontebba-97",
+      "place": "Humen",
+      "reason": "Historical reading and district (Faas Oregni/Oregiri) remain unresolved; the Lavant/Styria context does not identify a unique settlement."
+    },
+    {
+      "id": "Pontebba-261",
+      "place": "Herdat Iuravize",
+      "reason": "Unresolved historical locality/forest name near Ruszkabanya; a district centre would not identify the death locality."
+    },
+    {
+      "id": "Pontebba-276",
+      "place": "Nauderhegg",
+      "reason": "Source explicitly requires a new photograph; the possible Nograd reading is not a verified identification."
+    },
+    {
+      "id": "Moggio-39",
+      "place": "Pleolye",
+      "reason": "Ambiguous archival reading (Pleshge/Pleslge); source notes propose different settlements. Bosnia attribution alone is insufficient."
+    },
+    {
+      "id": "Moggio-61",
+      "place": "Bilek",
+      "reason": "Bilek can denote Bileca (Bosnia-Herzegovina) or Bilek in Czechia. Military context suggests the former, but the source flags the country; original certificate required."
+    },
+    {
+      "id": "Moggio-147",
+      "place": "",
+      "reason": "Missing destination field"
+    },
+    {
+      "id": "Moggio-148",
+      "place": "",
+      "reason": "Missing destination field"
+    },
+    {
+      "id": "Moggio-149",
+      "place": "",
+      "reason": "Missing destination field"
+    },
+    {
+      "id": "Moggio-164",
+      "place": "",
+      "reason": "Missing destination field"
+    },
+    {
+      "id": "Moggio-165",
+      "place": "",
+      "reason": "Missing destination field"
+    },
+    {
+      "id": "Moggio-185",
+      "place": "Pezmata",
+      "reason": "Anatolian Railway context is available, but this historical spelling cannot yet be tied to a unique settlement."
+    },
+    {
+      "id": "Dogna-67",
+      "place": "Costa da Presa",
+      "reason": "Local microtoponym in Canal del Ferro; insufficient evidence to locate the specific site."
+    }
+  ]
+}

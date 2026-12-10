@@ -4062,20 +4062,6 @@
   },
   {
     "record_ids": [
-      "Moggio-124"
-    ],
-    "field": "destination",
-    "identified_name": "Aussel",
-    "coordinates": null,
-    "country_code": "",
-    "status": "unresolved",
-    "precision": "Not assigned",
-    "reason": "No country or district is recorded; search results are unrelated roads/stops. Possible Aussee reading is unconfirmed.",
-    "sources": [],
-    "review_date": "2026-12-09"
-  },
-  {
-    "record_ids": [
       "Moggio-185"
     ],
     "field": "destination",
@@ -4085,20 +4071,6 @@
     "status": "unresolved",
     "precision": "Not assigned",
     "reason": "Anatolian Railway context is available, but this historical spelling cannot yet be tied to a unique settlement.",
-    "sources": [],
-    "review_date": "2026-12-09"
-  },
-  {
-    "record_ids": [
-      "Moggio-211"
-    ],
-    "field": "destination",
-    "identified_name": "Ansee",
-    "coordinates": null,
-    "country_code": "",
-    "status": "unresolved",
-    "precision": "Not assigned",
-    "reason": "No country or district is recorded; possible Aussee reading remains unconfirmed.",
     "sources": [],
     "review_date": "2026-12-09"
   },
@@ -4115,5 +4087,1925 @@
     "reason": "Local microtoponym in Canal del Ferro; insufficient evidence to locate the specific site.",
     "sources": [],
     "review_date": "2026-12-09"
+  },
+  {
+    "record_ids": [
+      "Moggio-124"
+    ],
+    "field": "destination",
+    "identified_name": "Bad Aussee",
+    "coordinates": [
+      47.61,
+      13.78278
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement representative point",
+    "reason": "The parish chronology identifies Simon Hammer as priest of Aussee in 1868–1892 (certificate 1890), matching the named signatory in the original transcript. Aussel/Ansee are reconciled to Aussee, now Bad Aussee. Parish/town reference point, not the precise death address.",
+    "sources": [
+      "https://www.salzkammergut.graz-seckau.at/dl/OOluJmMJkKMkMJqx4KJK/Pfarrerliste_pdf",
+      "https://de.wikipedia.org/wiki/Bad_Aussee"
+    ],
+    "review_date": "2026-12-10"
+  },
+  {
+    "record_ids": [
+      "Moggio-211"
+    ],
+    "field": "destination",
+    "identified_name": "Bad Aussee",
+    "coordinates": [
+      47.61,
+      13.78278
+    ],
+    "country_code": "at",
+    "status": "identified",
+    "precision": "Settlement representative point",
+    "reason": "The parish chronology identifies Anton Marx as priest of Aussee in 1892–1912 (certificate 1898), matching the named signatory in the original transcript. Aussel/Ansee are reconciled to Aussee, now Bad Aussee. Parish/town reference point, not the precise death address.",
+    "sources": [
+      "https://www.salzkammergut.graz-seckau.at/dl/OOluJmMJkKMkMJqx4KJK/Pfarrerliste_pdf",
+      "https://de.wikipedia.org/wiki/Bad_Aussee"
+    ],
+    "review_date": "2026-12-10"
+  },
+  {
+    "record_ids": [
+      "Transylvania-2"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-3"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-4"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-5"
+    ],
+    "field": "destination",
+    "identified_name": "20-day-old newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-6"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-7"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-8"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-9"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-10"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-11"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-12"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-13"
+    ],
+    "field": "destination",
+    "identified_name": "one-day-old newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-14"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-15"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-16"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-17"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-18"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-19"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-21"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-22"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-23"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-24"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-25"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-26"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-27"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-28"
+    ],
+    "field": "destination",
+    "identified_name": "28-day-old newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-29"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-30"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-31"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-32"
+    ],
+    "field": "destination",
+    "identified_name": "5-month-old infant",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-33"
+    ],
+    "field": "destination",
+    "identified_name": "young child",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-34"
+    ],
+    "field": "destination",
+    "identified_name": "16-month-old infant",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-35"
+    ],
+    "field": "destination",
+    "identified_name": "Gelence / Ghelința",
+    "coordinates": [
+      45.95,
+      26.233
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Zernye and Putna/Mikes are distinct outlying sites; they must not be interpreted as the village centre or as one industrial establishment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghelin%C8%9Ba",
+      "https://www.gelence.info/hu/fooldal-2/bemutatkozas/gazdasag-es-megelhetes",
+      "https://neptanc.ro/egyuttesek/zernyealji-neptancegyuttes/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Gelence / Ghelința (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-36"
+    ],
+    "field": "destination",
+    "identified_name": "2-month-old infant",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-37"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-38"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-39"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-40"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-41"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-42"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-43"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-44"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-45"
+    ],
+    "field": "destination",
+    "identified_name": "Czód (1912); Nagytalmács factory site (1914), Sibiu County, Austria-Hungary",
+    "coordinates": null,
+    "country_code": "ro",
+    "status": "multiple dated localities",
+    "precision": "Not assigned",
+    "reason": "Two explicit dated attestations (Sadu 1912; Talmaciu 1914) are mapped separately in the optional layer. No direct journey between them is inferred. The network still excludes the compound field pending event-level modelling.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf",
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-46"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-47"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-48"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-49"
+    ],
+    "field": "destination",
+    "identified_name": "newborn",
+    "coordinates": null,
+    "country_code": "",
+    "status": "unresolved",
+    "precision": "Not assigned",
+    "reason": "Destination field gives only age/status (newborn/infant/child), not a geographic destination. A parish register title alone is not proof of the birth address. Retained in the archive; no invented migration endpoint.",
+    "sources": [],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true
+  },
+  {
+    "record_ids": [
+      "Transylvania-50"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-51"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-52"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-53"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-54"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-55"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-56"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-57"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-58"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Detailed sublocality/compound attribution remains unresolved; use only at the broader locality scale.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-59"
+    ],
+    "field": "destination",
+    "identified_name": "Vesztény / Veștem",
+    "coordinates": [
+      45.71806,
+      24.23864
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://mapcarta.com/13671726",
+      "https://biblioteca-digitala.ro/reviste/COLLEGIUM-MEDIENSE/09_COLLEGIUM-MEDIENSE-IX-2019.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Vesztény / Veștem (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-60"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-61"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Detailed sublocality/compound attribution remains unresolved; use only at the broader locality scale.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-62"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-63"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-64"
+    ],
+    "field": "destination",
+    "identified_name": "Vesztény / Veștem",
+    "coordinates": [
+      45.71806,
+      24.23864
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://mapcarta.com/13671726",
+      "https://biblioteca-digitala.ro/reviste/COLLEGIUM-MEDIENSE/09_COLLEGIUM-MEDIENSE-IX-2019.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Vesztény / Veștem (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-65"
+    ],
+    "field": "destination",
+    "identified_name": "Nagytalmács / Tălmaciu",
+    "coordinates": [
+      45.66667,
+      24.26111
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+      "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Nagytalmács / Tălmaciu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-66"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-67"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Detailed sublocality/compound attribution remains unresolved; use only at the broader locality scale.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-68"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Detailed sublocality/compound attribution remains unresolved; use only at the broader locality scale.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-69"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-70"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-71"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-72"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved. Detailed sublocality/compound attribution remains unresolved; use only at the broader locality scale.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-73"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-74"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-75"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-76"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-77"
+    ],
+    "field": "destination",
+    "identified_name": "Resinár / Rășinari",
+    "coordinates": [
+      45.7,
+      24.067
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R%C4%83%C8%99inari"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Resinár / Rășinari (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-78"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-79"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-80"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-81"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-82"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-83"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-84"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-85"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-86"
+    ],
+    "field": "destination",
+    "identified_name": "Riuszád / Râu Sadului",
+    "coordinates": [
+      45.61667,
+      24.06667
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://www.geonames.org/668809/rau-sadului.html",
+      "https://riusadului.ro/info/prezentare/"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Riuszád / Râu Sadului (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-87"
+    ],
+    "field": "destination",
+    "identified_name": "Czód / Sadu",
+    "coordinates": [
+      45.667,
+      24.183
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadu",
+      "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Czód / Sadu (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-88"
+    ],
+    "field": "destination",
+    "identified_name": "Vesztény / Veștem",
+    "coordinates": [
+      45.71806,
+      24.23864
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://mapcarta.com/13671726",
+      "https://biblioteca-digitala.ro/reviste/COLLEGIUM-MEDIENSE/09_COLLEGIUM-MEDIENSE-IX-2019.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Vesztény / Veștem (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-89"
+    ],
+    "field": "destination",
+    "identified_name": "Vesztény / Veștem",
+    "coordinates": [
+      45.71806,
+      24.23864
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://mapcarta.com/13671726",
+      "https://biblioteca-digitala.ro/reviste/COLLEGIUM-MEDIENSE/09_COLLEGIUM-MEDIENSE-IX-2019.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Vesztény / Veștem (municipal reference)"
+  },
+  {
+    "record_ids": [
+      "Transylvania-90"
+    ],
+    "field": "destination",
+    "identified_name": "Vesztény / Veștem",
+    "coordinates": [
+      45.71806,
+      24.23864
+    ],
+    "country_code": "ro",
+    "status": "approximate",
+    "precision": "Municipality / parish reference; exact site not located",
+    "reason": "Historical and modern locality names reconciled. This is a municipal reference point, NOT a geolocated factory, mountain, colony or historical house number. The full source place string and network site identity are preserved.",
+    "sources": [
+      "https://mapcarta.com/13671726",
+      "https://biblioteca-digitala.ro/reviste/COLLEGIUM-MEDIENSE/09_COLLEGIUM-MEDIENSE-IX-2019.pdf"
+    ],
+    "review_date": "2026-12-10",
+    "preserve_place_id": true,
+    "preserve_label": true,
+    "map_label": "Vesztény / Veștem (municipal reference)"
   }
 ]

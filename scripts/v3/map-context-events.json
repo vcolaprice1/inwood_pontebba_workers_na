@@ -1,0 +1,32 @@
+{
+  "Transylvania-45": [
+    {
+      "label": "Czód / Sadu",
+      "coords": [
+        45.667,
+        24.183
+      ],
+      "year": 1912,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sadu",
+        "https://www.kia.hu/kiakonyvtar/konyvtar/erdely/erdstat/hnevtar.pdf"
+      ],
+      "precision": "Municipality reference; factory address unlocated",
+      "kind": "Recorded workplace/residence"
+    },
+    {
+      "label": "Nagytalmács / Tălmaciu",
+      "coords": [
+        45.66667,
+        24.26111
+      ],
+      "year": 1914,
+      "sources": [
+        "https://en.wikipedia.org/wiki/T%C4%83lmaciu",
+        "https://www.varak.hu/latnivalo/index/3232-Nagytalmacs-templom/"
+      ],
+      "precision": "Municipality reference; factory address unlocated",
+      "kind": "Recorded workplace/residence"
+    }
+  ]
+}

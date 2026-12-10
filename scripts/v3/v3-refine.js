@@ -5,6 +5,8 @@ const municipalNames={Pontebba:'Pontebba',Dogna:'Dogna',Moggio:'Moggio Udinese'}
 const municipalNodes=Object.fromEntries(Object.entries(municipalNames).map(([c,label])=>[c,V3.nodes.find(n=>n.label===label&&n.coords)]));
 const swatch=(color,label,shape='circle')=>`<span class="legend-item"><i class="swatch ${shape}" style="background:${color}"></i>${esc(label)}</span>`;
 let mapMarkers=[],mapBounds=[];
+// Fixed pixel scale: identical record counts have identical widths in every filter.
+function mapLineWidth(n){return Math.min(7.5,1.3+1.4*Math.log2(1+Math.max(1,n)));}
 const originalShowRecords=showRecords;
 showRecords=function(ids){if(view==='archive')return;originalShowRecords(ids);$('detail').hidden=false;$('detail').innerHTML='<div class="evidence-heading"><h3>Records supporting your selection</h3><button id="close-evidence">Close</button></div><p>These are the original records behind the selected point, line or network node. They are not excluded or unused connections. Open a record to inspect its fields and source reference.</p>'+$('detail').innerHTML;$('close-evidence').onclick=()=>{$('detail').hidden=true};};
 const originalTables=tables;
@@ -17,7 +19,7 @@ function mapEligible(r){return r.corpus!=='Transylvania'&&r.destination_usable&&
 function baseFilter(ignoreRegion=false){const q=$('search').value.toLowerCase();return V3.records.filter(r=>($('source').value==='all'||r.corpus===$('source').value)&&(view!=='archive'||!$('column-value').value||String(r.raw[$('column').value]??'').toLowerCase().includes($('column-value').value.toLowerCase()))&&($('certainty').value==='all'||Boolean(r.uncertain)===($('certainty').value==='uncertain'))&&($('age').value==='all'||r.life_stage===$('age').value)&&($('occupation').value==='all'||r.occupation_group===$('occupation').value)&&(ignoreRegion||$('region').value==='all'||regionEnglish(r.region_group)===$('region').value)&&(!q||JSON.stringify(r.raw).toLowerCase().includes(q)));}
 update=function(){
  const prior=$('region').value;
- const pool=baseFilter(true).filter(r=>view!=='map'||(mapEligible(r)&&r.destination_coords));
+ const pool=baseFilter(true).filter(r=>view!=='map'||(mapEligible(r)&&r.destination_coords)||contextEligible(r));
  const values=[...new Set(pool.map(r=>regionEnglish(r.region_group)))].sort();
  $('region').innerHTML='<option value="all">All regions</option>'+values.map(r=>'<option>'+esc(r)+'</option>').join('');
  $('region').value=values.includes(prior)?prior:'all';
@@ -36,16 +38,16 @@ initMap=function(){if(map)return;
  layer=L.layerGroup().addTo(map);map.on('click',()=>highlight(null));
 };
 highlight=function(id,corpus=null){
- mapLines.forEach(x=>{const active=corpus?x.corpus===corpus:!id||x.id===id; x.line.setStyle({opacity:active?.9:.07,weight:active&&(id||corpus)?x.width+3:x.width});if(active)x.line.bringToFront();});
+ mapLines.forEach(x=>{const active=corpus?x.corpus===corpus:!id||x.id===id; x.line.setStyle({opacity:active?.9:.07,weight:x.width});if(active)x.line.bringToFront();});
  const connectedCorpora=id?new Set(mapLines.filter(x=>x.id===id).map(x=>x.corpus)):null;
- mapMarkers.forEach(x=>{const active=corpus?x.corpora.includes(corpus):!id||(x.municipal?x.corpora.some(c=>connectedCorpora.has(c)):x.id===id);if(x.municipal)x.marker.setOpacity(active?1:.16);else x.marker.setStyle({opacity:active?1:.25,fillOpacity:active?.9:.2});});
+ mapMarkers.forEach(x=>{const active=corpus?x.corpora.includes(corpus):!id||(x.municipal?x.corpora.some(c=>connectedCorpora.has(c)):x.id===id);if(x.municipal||x.symbol)x.marker.setOpacity(active?1:.16);else x.marker.setStyle({opacity:active?1:.25,fillOpacity:active?.9:.2});});
 };
 drawMap=function(){
  initMap();map.invalidateSize();layer.clearLayers();mapLines=[];mapMarkers=[];mapBounds=[];
  const rs=filtered.filter(mapEligible),groups=new Map(),points=new Map(),origins=new Map();let mapped=0;
- rs.forEach(r=>{const key=[r.corpus,r.origin_id,r.destination_id,r.origin_basis].join('|');if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r);});
+ rs.forEach(r=>{const key=[r.corpus,r.origin_id,r.destination_id].join('|');if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r);});
  groups.forEach(gr=>{const r=gr[0];if(!r.destination_coords)return;mapped+=gr.length;const k=r.destination_id;mapBounds.push(r.destination_coords);if(!points.has(k))points.set(k,[]);points.get(k).push(...gr);
-  if(r.origin_coords){mapBounds.push(r.origin_coords);const width=1+Math.sqrt(gr.length);const line=L.polyline([r.origin_coords,r.destination_coords],{pane:'flows',color:colors[r.corpus],weight:width,opacity:.65,dashArray:r.origin_basis.startsWith('Assumed')?'6 5':null,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(r.corpus+': '+r.origin+' → '+r.destination_label+' ('+gr.length+' records)'));line.on('click',()=>{showRecords(gr.map(x=>x.record_id));highlight(k)});mapLines.push({line,id:k,width,corpus:r.corpus});if(!origins.has(r.origin_id))origins.set(r.origin_id,[]);origins.get(r.origin_id).push(...gr);}
+  if(r.origin_coords){mapBounds.push(r.origin_coords);const width=mapLineWidth(gr.length);const line=L.polyline([r.origin_coords,r.destination_coords],{pane:'flows',color:colors[r.corpus],weight:width,opacity:.65,dashArray:gr.every(x=>x.origin_basis.startsWith('Assumed'))?'6 5':null,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(r.corpus+': '+r.origin+' → '+r.destination_label+' ('+gr.length+' records)'));line.on('click',()=>{showRecords(gr.map(x=>x.record_id));highlight(k)});mapLines.push({line,id:k,width,count:gr.length,origin:r.origin_id,corpus:r.corpus});if(!origins.has(r.origin_id))origins.set(r.origin_id,[]);origins.get(r.origin_id).push(...gr);}
  });
  origins.forEach((gr,id)=>{if(Object.values(municipalNodes).some(n=>n.id===id)||points.has(id))return;const r=gr[0],cs=[...new Set(gr.map(r=>r.corpus))];const marker=L.circleMarker(r.origin_coords,{pane:'places',radius:6,color:cs.length===1?colors[cs[0]]:'#40503d',weight:3,fillColor:'#fff',fillOpacity:1,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(r.origin)+' — recorded origin');marker.on('click',()=>showRecords(gr.map(r=>r.record_id)));mapMarkers.push({marker,id,corpora:cs});});
  points.forEach((gr,id)=>{const cs=[...new Set(gr.map(r=>r.corpus))],r=gr[0];const marker=L.circleMarker(r.destination_coords,{pane:'places',radius:4+2*Math.sqrt(gr.length),color:'#222',weight:1.5,fillColor:cs.length===1?colors[cs[0]]:'#40503d',fillOpacity:.9,bubblingMouseEvents:false}).addTo(layer).bindTooltip(esc(r.destination_label),{permanent:false}).bindPopup('<b>'+esc(r.destination_label)+'</b><br>'+gr.length+' death records<br>'+esc(cs.join(', ')));marker.on('click',()=>{highlight(id);showRecords(gr.map(x=>x.record_id))});mapMarkers.push({marker,id,corpora:cs});});
@@ -108,7 +110,9 @@ function renderUsageAudit(){
   let status='Included',reason='';const a=V3.usage_audit.find(x=>x.record_id===r.record_id);
   if(!selected.has(r.record_id)){status='Filtered out';reason='Current source, search, certainty, age, occupation, region or column filter';}
   else if(view==='map'){
-   if(a.map_point!=='Included'){status='Not representable in this view';reason=a.map_point_reason;}
+   if(r.corpus==='Transylvania'&&!$('context-layer').checked){status='Outside active map layer';reason='Non-death evidence. Enable the Transylvanian workplace / residence layer; this is not a missing-coordinate classification.';}
+   else if(r.corpus==='Transylvania'&&a.context_map_point==='Included'){status=r.origin_coords?'Included':'Point only';reason='Optional non-death evidence; municipality reference, not an exact industrial site. '+(r.origin_coords?'Origin association shown.':'No accepted origin coordinates.');}
+   else if(a.map_point!=='Included'){status='Not representable in this view';reason=r.corpus==='Transylvania'?a.context_map_reason:a.map_point_reason;}
    else if(!mapEligible(r)){status='Filtered out';reason=$('map-source').value!=='all'&&r.corpus!==$('map-source').value?'Municipal collection filter':'Deaths recorded in Italy are excluded by the current checkbox';}
    else if(a.map_line!=='Included'){status='Point only';reason=a.map_line_reason;}
    else reason='Destination point and origin–destination line';
