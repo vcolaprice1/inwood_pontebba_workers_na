@@ -198,8 +198,8 @@ for r in records:
  row=dict(record_id=r['record_id'],source=r['corpus'],archive='Included',map_point='Included' if not map_reason else 'Not included',map_point_reason=map_reason,map_line='Included' if not map_reason and r['origin_coords'] else 'Not included',map_line_reason=map_reason or ('Origin has no accepted coordinates; destination point remains visible' if not r['origin_coords'] else ''),place_network='Included' if not graph_reason else 'Not included',place_network_reason=graph_reason,surname_network='Included' if not surname_reason else 'Not included',surname_network_reason=surname_reason)
  if not map_reason and not r['origin_coords'] and r.get('origin_mapping_reason'):row['map_line_reason']=r['origin_mapping_reason']+' Destination point remains visible.'
  context_ok=not death and (bool(r.get('map_events')) or (r['destination_usable'] and bool(r['destination_coords'])))
- row['context_map_point']='Included' if context_ok else 'Not included'
- row['context_map_reason']='Optional non-death layer: workplace/residence or child-locality association; not a death destination' if context_ok else 'Death evidence belongs to the death layer' if death else r['destination_exclusion_reason'] or r.get('mapping_reason','No accepted coordinates')
+ row['context_map_point']='Not included'
+ row['context_map_reason']='Non-death map layer removed; evidence retained in datasets and networks' if not death else 'Death evidence belongs to the death layer'
  audit.append(row)
 (OUT/'data-usage-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
 with (OUT/'data-usage-audit.csv').open('w',encoding='utf-8-sig',newline='') as f:
@@ -207,7 +207,7 @@ with (OUT/'data-usage-audit.csv').open('w',encoding='utf-8-sig',newline='') as f
 payload=dict(records=records,manifest=archive['manifest'],nodes=data['nodes'],family_candidates=family_candidates,usage_audit=audit)
 (OUT/'data.js').write_text('const V3='+json.dumps(payload,ensure_ascii=False).replace('</','<\\/')+';',encoding='utf-8')
 (OUT/'analysis.json').write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
-(OUT/'app.js').write_text('\n'.join((ROOT/name).read_text(encoding='utf-8') for name in ['v3-app.js','v3-refine.js','v3-map-context.js']),encoding='utf-8')
+(OUT/'app.js').write_text('\n'.join((ROOT/name).read_text(encoding='utf-8') for name in ['v3-app.js','v3-refine.js','v3-map-weights.js']),encoding='utf-8')
 (OUT/'style.css').write_text((ROOT/'v3-style.css').read_text(encoding='utf-8')+'\n'+(ROOT/'v3-refine.css').read_text(encoding='utf-8'),encoding='utf-8')
 home=(ROOT/'v3-index.html').read_text(encoding='utf-8')
 for url,local in [('https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css','maplibre-gl.css'),('https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js','maplibre-gl.js'),('https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js','leaflet-maplibre-gl.js'),('https://unpkg.com/vis-network@9.1.9/dist/vis-network.min.js','vis-network.min.js')]:home=home.replace(url,'december-2026/assets/'+local)
@@ -215,8 +215,7 @@ home=home.replace('Source collections and destinations','Origins and destination
 home=home.replace('Its links connect the collection (or a surname) to recorded workplaces and residences.','Its links connect the recorded or simplified origin to a workplace/residence; in the surname view, they connect a surname to that locality.')
 home=re.sub(r'<p><strong>What does Transylvania mean here\?</strong>.*?</p>','',home,flags=re.S)
 home=home.replace('<aside id="detail"','<section id="data-usage" class="unmapped"></section><aside id="detail"')
-home=home.replace('<button id="fit">Fit map</button>','<label><input id="context-layer" type="checkbox"> Show Transylvanian workplace / residence evidence (not deaths)</label><button id="fit">Fit map</button>')
-for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=map-review-20261210"')
+for asset in ['app.js','data.js','style.css']:home=home.replace('v3/'+asset+'"','v3/'+asset+'?v=death-map-only-20261210"')
 (DOC/'index.html').write_text(home,encoding='utf-8')
 print('Records',len(records),'mapped death records',sum(bool(r['destination_coords']) for r in records if r['corpus']!='Transylvania'))
 print('Cross-source named-relative candidates',len(family_candidates))

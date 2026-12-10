@@ -721,7 +721,7 @@
   "coverage": {
     "death_mapped": 732,
     "death_lines": 725,
-    "context_mapped": 69
+    "context_mapped": 0
   },
   "unmapped_deaths": [
     {

@@ -19,7 +19,7 @@ function mapEligible(r){return r.corpus!=='Transylvania'&&r.destination_usable&&
 function baseFilter(ignoreRegion=false){const q=$('search').value.toLowerCase();return V3.records.filter(r=>($('source').value==='all'||r.corpus===$('source').value)&&(view!=='archive'||!$('column-value').value||String(r.raw[$('column').value]??'').toLowerCase().includes($('column-value').value.toLowerCase()))&&($('certainty').value==='all'||Boolean(r.uncertain)===($('certainty').value==='uncertain'))&&($('age').value==='all'||r.life_stage===$('age').value)&&($('occupation').value==='all'||r.occupation_group===$('occupation').value)&&(ignoreRegion||$('region').value==='all'||regionEnglish(r.region_group)===$('region').value)&&(!q||JSON.stringify(r.raw).toLowerCase().includes(q)));}
 update=function(){
  const prior=$('region').value;
- const pool=baseFilter(true).filter(r=>view!=='map'||(mapEligible(r)&&r.destination_coords)||contextEligible(r));
+ const pool=baseFilter(true).filter(r=>view!=='map'||(mapEligible(r)&&r.destination_coords));
  const values=[...new Set(pool.map(r=>regionEnglish(r.region_group)))].sort();
  $('region').innerHTML='<option value="all">All regions</option>'+values.map(r=>'<option>'+esc(r)+'</option>').join('');
  $('region').value=values.includes(prior)?prior:'all';
@@ -110,8 +110,7 @@ function renderUsageAudit(){
   let status='Included',reason='';const a=V3.usage_audit.find(x=>x.record_id===r.record_id);
   if(!selected.has(r.record_id)){status='Filtered out';reason='Current source, search, certainty, age, occupation, region or column filter';}
   else if(view==='map'){
-   if(r.corpus==='Transylvania'&&!$('context-layer').checked){status='Outside active map layer';reason='Non-death evidence. Enable the Transylvanian workplace / residence layer; this is not a missing-coordinate classification.';}
-   else if(r.corpus==='Transylvania'&&a.context_map_point==='Included'){status=r.origin_coords?'Included':'Point only';reason='Optional non-death evidence; municipality reference, not an exact industrial site. '+(r.origin_coords?'Origin association shown.':'No accepted origin coordinates.');}
+   if(r.corpus==='Transylvania'){status='Outside map scope';reason='Non-death evidence, retained in the datasets and networks. This map shows death destinations only; exclusion does not mean missing coordinates.';}
    else if(a.map_point!=='Included'){status='Not representable in this view';reason=r.corpus==='Transylvania'?a.context_map_reason:a.map_point_reason;}
    else if(!mapEligible(r)){status='Filtered out';reason=$('map-source').value!=='all'&&r.corpus!==$('map-source').value?'Municipal collection filter':'Deaths recorded in Italy are excluded by the current checkbox';}
    else if(a.map_line!=='Included'){status='Point only';reason=a.map_line_reason;}
